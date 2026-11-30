@@ -25,7 +25,7 @@ Papers are grouped by the least-advanced status among their listed definitions a
 
 ## Bottleneck: partly in code
 
-23 papers.
+25 papers.
 
 - <a id="202019114"></a>**[2020·191(1)·4]** Minimal surfaces and the Allen--Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates, Chodosh, Mantoulidis. https://doi.org/10.4007/annals.2020.191.1.4  
   #49 Second fundamental form, principal curvatures and mean curvature of a hypersurface (Partly in code), #52 Minimal hypersurface in a Riemannian manifold (Partly in code)
@@ -45,6 +45,8 @@ Papers are grouped by the least-advanced status among their listed definitions a
   #1 Real rank of a semisimple Lie group (Partly in code), #4 Parabolic subgroups of a real semisimple Lie group (minimal and standard parabolics) (Partly in code)
 - <a id="202219632"></a>**[2022·196(3)·2]** Invariant measures and measurable projective factors for actions of higher-rank lattices on manifolds, Brown, Hertz, Wang. https://doi.org/10.4007/annals.2022.196.3.2  
   #1 Real rank of a semisimple Lie group (Partly in code), #4 Parabolic subgroups of a real semisimple Lie group (minimal and standard parabolics) (Partly in code)
+- <a id="202319712"></a>**[2023·197(1)·2]** Smooth mixing Anosov flows in dimension three are exponentially mixing, Tsujii, Zhang. https://doi.org/10.4007/annals.2023.197.1.2  
+  #32 The spaces $C^k(M)$ and $C^{k,\alpha}(M)$ on a compact manifold (Partly in code), #91 Anosov flow (In Tau Ceti), #96 Equilibrium state (measure) of a Hölder potential (In Tau Ceti)
 - <a id="202319731"></a>**[2023·197(3)·1]** Existence of infinitely many minimal hypersurfaces in closed manifolds, Song. https://doi.org/10.4007/annals.2023.197.3.1  
   #52 Minimal hypersurface in a Riemannian manifold (Partly in code)
 - <a id="202319734"></a>**[2023·197(3)·4]** Stable minimal hypersurfaces in ℝ^N+1+ℓ with singular set an arbitrary closed K⊂{0}×ℝ^ℓ, Simon. https://doi.org/10.4007/annals.2023.197.3.4  
@@ -71,12 +73,14 @@ Papers are grouped by the least-advanced status among their listed definitions a
   #49 Second fundamental form, principal curvatures and mean curvature of a hypersurface (Partly in code), #52 Minimal hypersurface in a Riemannian manifold (Partly in code)
 - <a id="202520221"></a>**[2025·202(2)·1]** The interior of dynamical vacuum black holes I: The $C^0$-stability of the Kerr Cauchy horizon, Dafermos, Luk. https://doi.org/10.4007/annals.2025.202.2.1  
   #50 Lorentzian manifold, time orientation and spacetime (Partly in code)
+- <a id="202620314"></a>**[2026·203(1)·4]** Symmetric power functoriality for Hilbert modular forms, Newton, Thorne. https://doi.org/10.4007/annals.2026.203.1.4  
+  #7 Discrete series representations of $\mathrm{GL}_2(\mathbb{R})$ (Partly in code), #67 Local components of an automorphic representation (restricted tensor product) (Partly in code), #72 CM automorphic representation (Partly in code), #86 Symmetric power of a Weil--Deligne representation (Partly in code)
 - <a id="202620333"></a>**[2026·203(3)·3]** Quantum variance on quaternion algebras, III, Nelson. https://doi.org/10.4007/annals.2026.203.3.3  
   #5 Infinitesimal character (and Casimir eigenvalue) of a representation of a real reductive group (Partly in code), #7 Discrete series representations of $\mathrm{GL}_2(\mathbb{R})$ (Partly in code)
 
 ## Bottleneck: merged roadmap
 
-36 papers.
+34 papers.
 
 - <a id="202019121"></a>**[2020·191(2)·1]** A converse to a theorem of Gross, Zagier, and Kolyvagin, Skinner. https://doi.org/10.4007/annals.2020.191.2.1  
   #67 Local components of an automorphic representation (restricted tensor product) (Partly in code), #69 Galois representation attached to a cuspidal Hecke eigenform (Merged roadmap), #71 Abelian variety $A_f$ attached to a weight-2 newform (Merged roadmap), #76 The cuspidal automorphic representation $\pi_f$ attached to a newform (Merged roadmap), #87 Tate--Shafarevich group of an abelian variety over a number field (Merged roadmap)
@@ -106,20 +110,18 @@ Papers are grouped by the least-advanced status among their listed definitions a
   #81 The prismatic site and prismatic cohomology (Merged roadmap)
 - <a id="202319711"></a>**[2023·197(1)·1]** There is no Enriques surface over the integers, Schröer. https://doi.org/10.4007/annals.2023.197.1.1  
   #19 Enriques surface over an algebraically closed field (Merged roadmap), #20 Families of Enriques surfaces and the moduli stack $\mathscr{M}_{\mathrm{Enr}}$ (Merged roadmap)
-- <a id="202319712"></a>**[2023·197(1)·2]** Smooth mixing Anosov flows in dimension three are exponentially mixing, Tsujii, Zhang. https://doi.org/10.4007/annals.2023.197.1.2  
-  #32 The spaces $C^k(M)$ and $C^{k,\alpha}(M)$ on a compact manifold (Partly in code), #91 Anosov flow (Merged roadmap), #96 Equilibrium state (measure) of a Hölder potential (In Tau Ceti)
 - <a id="202319713"></a>**[2023·197(1)·3]** Special subvarieties of non-arithmetic ball quotients and Hodge theory, Baldi, Ullmo. https://doi.org/10.4007/annals.2023.197.1.3  
   #15 Ball quotients as quasi-projective varieties (Merged roadmap), #31 Totally geodesic subvariety of a ball quotient (Merged roadmap), #68 Arithmetic lattice in a semisimple Lie group (Partly in code)
 - <a id="202319716"></a>**[2023·197(1)·6]** Infinite volume and infinite injectivity radius, Fraczyk, Gelander. https://doi.org/10.4007/annals.2023.197.1.6  
   #1 Real rank of a semisimple Lie group (Partly in code), #62 Riemannian symmetric space of a semisimple Lie group (Merged roadmap)
 - <a id="202319812"></a>**[2023·198(1)·2]** Transversality and super-rigidity for multiply covered holomorphic curves, Wendl. https://doi.org/10.4007/annals.2023.198.1.2  
-  #56 Linearized Cauchy–Riemann operator at a J-holomorphic curve (Merged roadmap), #60 Normal Cauchy–Riemann operator of a J-holomorphic curve (Merged roadmap), #63 Space of compatible almost complex structures (In Tau Ceti)
+  #56 Linearized Cauchy–Riemann operator at a J-holomorphic curve (Partly in code), #60 Normal Cauchy–Riemann operator of a J-holomorphic curve (Merged roadmap), #63 Space of compatible almost complex structures (In Tau Ceti)
 - <a id="202319835"></a>**[2023·198(3)·5]** Schur multipliers in Schatten-von Neumann classes, Conde-Alonso, González-Pérez, Parcet, Tablate. https://doi.org/10.4007/annals.2023.198.3.5  
   #46 Schur multiplier on Schatten classes (Merged roadmap)
 - <a id="202419921"></a>**[2024·199(2)·1]** On the generic part of the cohomology of non-compact unitary Shimura varieties, Caraiani, Scholze. https://doi.org/10.4007/annals.2024.199.2.1  
   #82 The quasi-split unitary group of a self-dual hermitian lattice (Merged roadmap)
 - <a id="202419926"></a>**[2024·199(2)·6]** Canonical representations of surface groups, Landesman, Litt. https://doi.org/10.4007/annals.2024.199.2.6  
-  #58 MCG-finite representation of a surface group (Merged roadmap), #59 Mapping class group of a punctured surface (Partly in code), #61 Outer action of the mapping class group on the fundamental group (Partly in code)
+  #58 MCG-finite representation of a surface group (Merged roadmap), #59 Mapping class group of a punctured surface (In Tau Ceti), #61 Outer action of the mapping class group on the fundamental group (Partly in code)
 - <a id="202420024"></a>**[2024·200(2)·4]** Brauer's Height Zero Conjecture, Malle, Navarro, Schaeffer Fry, Tiep. https://doi.org/10.4007/annals.2024.200.2.4  
   #2 p-block (Brauer block) of a finite group (Partly in code), #3 Defect group of a block (Partly in code), #9 Height zero characters of a block (Merged roadmap)
 - <a id="202420031"></a>**[2024·200(3)·1]** A general Cayley correspondence and higher rank Teichmüller spaces, Bradlow, Collier, García-Prada, Gothen, Oliveira. https://doi.org/10.4007/annals.2024.200.3.1  
@@ -144,8 +146,6 @@ Papers are grouped by the least-advanced status among their listed definitions a
   #30 Theta divisor of a Jacobian (Merged roadmap), #80 The Néron–Tate (canonical) height on an abelian variety (Merged roadmap), #85 Stable Faltings height of an abelian variety (Merged roadmap)
 - <a id="202620313"></a>**[2026·203(1)·3]** On locally analytic vectors of the completed cohomology of modular curves II, Pan. https://doi.org/10.4007/annals.2026.203.1.3  
   #69 Galois representation attached to a cuspidal Hecke eigenform (Merged roadmap), #77 Emerton's completed cohomology of modular curves (Merged roadmap)
-- <a id="202620314"></a>**[2026·203(1)·4]** Symmetric power functoriality for Hilbert modular forms, Newton, Thorne. https://doi.org/10.4007/annals.2026.203.1.4  
-  #7 Discrete series representations of $\mathrm{GL}_2(\mathbb{R})$ (Partly in code), #67 Local components of an automorphic representation (restricted tensor product) (Partly in code), #72 CM automorphic representation (Merged roadmap), #86 Symmetric power of a Weil--Deligne representation (Partly in code)
 - <a id="202620321"></a>**[2026·203(2)·1]** Bethe–Sommerfeld Conjecture and absolutely continuous spectrum of multi-dimensional quasi-periodic Schrödinger operators, Karpeshina, Parnovski, Shterenberg. https://doi.org/10.4007/annals.2026.203.2.1  
   #35 Absolutely continuous spectrum of a self-adjoint operator (Merged roadmap), #45 Schrödinger operator $-\Delta+V$ on $L^2(\mathbb{R}^d)$ (Merged roadmap)
 - <a id="202620327"></a>**[2026·203(2)·7]** Nash blowup fails to resolve singularities in dimensions four and higher, Castillo, Duarte, Leyton-Álvarez, Liendo. https://doi.org/10.4007/annals.2026.203.2.7  
