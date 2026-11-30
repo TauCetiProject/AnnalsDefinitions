@@ -71,10 +71,12 @@ Papers are grouped by the least-advanced status among their listed definitions a
 
 ## Bottleneck: merged roadmap
 
-39 papers.
+40 papers.
 
 - <a id="202019121"></a>**[2020·191(2)·1]** A converse to a theorem of Gross, Zagier, and Kolyvagin, Skinner. https://doi.org/10.4007/annals.2020.191.2.1  
   #67 Local components of an automorphic representation (restricted tensor product) (Partly in code), #69 Galois representation attached to a cuspidal Hecke eigenform (Merged roadmap), #71 Abelian variety $A_f$ attached to a weight-2 newform (Merged roadmap), #76 The cuspidal automorphic representation $\pi_f$ attached to a newform (Merged roadmap), #87 Tate--Shafarevich group of an abelian variety over a number field (Merged roadmap)
+- <a id="202019123"></a>**[2020·191(2)·3]** A $k$-linear triangulated category without a model, Rizzardo, Van den Bergh. https://doi.org/10.4007/annals.2020.191.2.3<br>
+  #10 Hochschild--Kostant--Rosenberg antisymmetrisation map (Merged roadmap)
 - <a id="202019127"></a>**[2020·191(2)·7]** Abelian varieties isogenous to no Jacobian, Masser, Zannier. https://doi.org/10.4007/annals.2020.191.2.7  
   #12 The Hodge structure on $H^1$ of a complex abelian variety (Partly in code), #13 Mumford--Tate group of a rational Hodge structure (In Tau Ceti), #23 Hodge-generic abelian variety (Merged roadmap)
 - <a id="202019131"></a>**[2020·191(3)·1]** A Luna étale slice theorem for algebraic stacks, Alper, Hall, Rydh. https://doi.org/10.4007/annals.2020.191.3.1\
@@ -98,7 +100,7 @@ Papers are grouped by the least-advanced status among their listed definitions a
 - <a id="202319711"></a>**[2023·197(1)·1]** There is no Enriques surface over the integers, Schröer. https://doi.org/10.4007/annals.2023.197.1.1  
   #19 Enriques surface over an algebraically closed field (Merged roadmap), #20 Families of Enriques surfaces and the moduli stack $\mathscr{M}_{\mathrm{Enr}}$ (Merged roadmap)
 - <a id="202319712"></a>**[2023·197(1)·2]** Smooth mixing Anosov flows in dimension three are exponentially mixing, Tsujii, Zhang. https://doi.org/10.4007/annals.2023.197.1.2\
-  #32 The spaces $C^k(M)$ and $C^{k,\alpha}(M)$ on a compact manifold (Partly in code), #91 Anosov flow (Merged roadmap), #96 Equilibrium state (measure) of a Hölder potential (Partly in code)
+  #32 The spaces $C^k(M)$ and $C^{k,\alpha}(M)$ on a compact manifold (Partly in code), #91 Anosov flow (Merged roadmap), #96 Equilibrium state (measure) of a Hölder potential (In code)
 - <a id="202319713"></a>**[2023·197(1)·3]** Special subvarieties of non-arithmetic ball quotients and Hodge theory, Baldi, Ullmo. https://doi.org/10.4007/annals.2023.197.1.3  
   #15 Ball quotients as quasi-projective varieties (Merged roadmap), #31 Totally geodesic subvariety of a ball quotient (Merged roadmap), #68 Arithmetic lattice in a semisimple Lie group (Partly in code)
 - <a id="202319716"></a>**[2023·197(1)·6]** Infinite volume and infinite injectivity radius, Fraczyk, Gelander. https://doi.org/10.4007/annals.2023.197.1.6  
@@ -152,10 +154,8 @@ Papers are grouped by the least-advanced status among their listed definitions a
 
 ## Bottleneck: open roadmap PR
 
-6 papers.
+5 papers.
 
-- <a id="202019123"></a>**[2020·191(2)·3]** A $k$-linear triangulated category without a model, Rizzardo, Van den Bergh. https://doi.org/10.4007/annals.2020.191.2.3  
-  #10 Hochschild--Kostant--Rosenberg antisymmetrisation map (Roadmap PR)
 - <a id="202119413"></a>**[2021·194(1)·3]** Marginal triviality of the scaling limits of critical 4D Ising and $\lambda\phi_4^4$ models, Aizenman, Duminil-Copin. https://doi.org/10.4007/annals.2021.194.1.3  
   #99 Scaling limit of lattice $\phi^4$ fields (reachable random field) (Roadmap PR)
 - <a id="202119431"></a>**[2021·194(3)·1]** Polynomial structure of Gromov–Witten potential of quintic 3-folds, Chang, Guo, Li. https://doi.org/10.4007/annals.2021.194.3.1  
@@ -163,6 +163,6 @@ Papers are grouped by the least-advanced status among their listed definitions a
 - <a id="202419912"></a>**[2024·199(1)·2]** Purity for flat cohomology, Česnavičius, Scholze. https://doi.org/10.4007/annals.2024.199.1.2  
   #21 Fppf cohomology with supports in a closed subset (Roadmap PR)
 - <a id="202520222"></a>**[2025·202(2)·2]** On the stability of multi-dimensional rarefaction waves I: the energy estimates, Luo, Yu. https://doi.org/10.4007/annals.2025.202.2.2  
-  #33 Domain of dependence and development of initial data for the compressible Euler equations (Roadmap PR), #50 Lorentzian manifold, time orientation and spacetime (Partly in code), #51 Null (characteristic) hypersurface of a Lorentzian manifold (Roadmap PR)
+  #33 Domain of dependence and development of initial data for the compressible Euler equations (Roadmap PR), #50 Lorentzian manifold, time orientation and spacetime (Partly in code), #51 Null (characteristic) hypersurface of a Lorentzian manifold (Merged roadmap)
 - <a id="202520223"></a>**[2025·202(2)·3]** On the stability of multi-dimensional rarefaction waves II: existence of solutions and applications to the Riemann problem, Luo, Yu. https://doi.org/10.4007/annals.2025.202.2.3  
-  #33 Domain of dependence and development of initial data for the compressible Euler equations (Roadmap PR), #50 Lorentzian manifold, time orientation and spacetime (Partly in code), #51 Null (characteristic) hypersurface of a Lorentzian manifold (Roadmap PR)
+  #33 Domain of dependence and development of initial data for the compressible Euler equations (Roadmap PR), #50 Lorentzian manifold, time orientation and spacetime (Partly in code), #51 Null (characteristic) hypersurface of a Lorentzian manifold (Merged roadmap)

@@ -8,9 +8,9 @@ A roadmap is *merged* when the census links its folder on TauCetiRoadmap `main`,
 
 | Group | Count |
 | --- | --- |
-| [Merged roadmaps](#merged-roadmaps) | 202 |
-| [Roadmaps in open PRs](#roadmaps-in-open-prs) | 27 |
-| [Other cited PRs](#other-cited-prs) | 2 |
+| [Merged roadmaps](#merged-roadmaps) | 209 |
+| [Roadmaps in open PRs](#roadmaps-in-open-prs) | 20 |
+| [Other cited PRs](#other-cited-prs) | 1 |
 
 
 ## Merged roadmaps
@@ -149,8 +149,8 @@ Develops the excision theory of the arc-topology from valuation algebra and the 
 
 Develops the arithmetic of iterated maps, especially rational maps of the projective line: preperiodic points, canonical heights, local escape functions and invariant measures, dynatomic curves, and Galois actions on trees of iterated preimages. Main results include equidistribution of small points and of periodic points, the facts that z² + c over ℚ has at most one rational 3-cycle and no rational 4- or 5-cycles, Stoll's surjective arboreal representations, Ritt's classification of polynomials with equal iterates, uniform common torsion images for Legendre curves, and dynamical Mordell–Lang for étale maps.
 
-- [#96 Equilibrium state (measure) of a Hölder potential](census/096.md): §§2.6–2.7
-- [#97 Measure of maximal entropy](census/097.md): §§2.6–2.7
+- [#96 Equilibrium state (measure) of a Hölder potential](census/096.md): §§2.6–2.7 (Kolmogorov–Sinai entropy)
+- [#97 Measure of maximal entropy](census/097.md): §§2.6–2.7. Natural extensions preserve entropy ([Tau Ceti #7897](https://github.com/TauCetiProject/TauCeti/commit/e3c4427f440ad2c1048d268291ac29afd6661bb5))
 - Also cited in the evidence for [#95 Dynamical degree of a dominant rational self-map](census/095.md).
 
 ### [ArithmeticFuchsianGroups](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/ArithmeticFuchsianGroups/README.md)
@@ -205,7 +205,7 @@ Develops Eisenstein congruences on unitary groups that produce Galois extension 
 Builds the analytic and representation-theoretic setting for automorphic forms on a connected reductive group over a number field: smooth, Schwartz and moderate-growth functions on the adelic group, Harish-Chandra modules of the real group with infinitesimal characters, discrete series and archimedean Langlands parameters, automorphic representations with their local components, and constant terms and cuspidality. It ends with cohomological and coherent representations and with explicit dictionaries for GL₁, GL₂ and GSp₄, including the passage from classical modular forms to adelic ones.
 
 - [#4 Parabolic subgroups of a real semisimple Lie group (minimal and standard parabolics)](census/004.md): §2.3a
-- [#5 Infinitesimal character (and Casimir eigenvalue) of a representation of a real reductive group](census/005.md): §2.2
+- [#5 Infinitesimal character (and Casimir eigenvalue) of a representation of a real reductive group](census/005.md): §2.2. Locally convex compact-finite density and isotypic decomposition are in [open Tau Ceti #7763](https://git.taucetiproject.org/TauCetiProject/TauCeti/pulls/7763). Joint continuity of the lifted action is in [open Tau Ceti #49567](https://github.com/TauCetiProject/TauCeti/pull/49567). Compact convergence of the orbit derivatives is in [open Tau Ceti #49571](https://github.com/TauCetiProject/TauCeti/pull/49571). The chart-derivative topology is in [open Tau Ceti #49574](https://github.com/TauCetiProject/TauCeti/pull/49574). The scalarwise smoothness of lifted orbit maps is in [open Tau Ceti #49581](https://github.com/TauCetiProject/TauCeti/pull/49581). The lift of intertwiners is in [open Tau Ceti #49586](https://github.com/TauCetiProject/TauCeti/pull/49586). Smoothness reflection through closed submodules is in [open Tau Ceti #49593](https://github.com/TauCetiProject/TauCeti/pull/49593)
 - [#7 Discrete series representations of $\mathrm{GL}_2(\mathbb{R})$](census/007.md): §§2.1–2.6 (`D_k(μ)` in §2.6)
 - [#67 Local components of an automorphic representation (restricted tensor product)](census/067.md): §§3.4–3.5
 - [#72 CM automorphic representation](census/072.md): §3.2 (`twist`, `centralCharacter`)
@@ -269,7 +269,7 @@ Studies the critical values of L-functions of algebraic Hecke characters of a to
 
 Constructs the spectral decomposition of the space of square-integrable functions on the automorphic quotient of a reductive group over a number field, by Eisenstein series and their residues. Arthur truncation and the Maass–Selberg relations then lead to the coarse, fine and invariant trace formulas, with applications to GLₙ such as solvable base change.
 
-- [#43 SU(1,1) non-linear Fourier transform of an $L^2$ function on the half-line](census/043.md): §0.5 (existence, uniqueness, the resolvent specialization and Checks in code)
+- [#43 SU(1,1) non-linear Fourier transform of an $L^2$ function on the half-line](census/043.md): §0.5 (existence, uniqueness, the resolvent specialization and Checks in code). The finite-time Plancherel formula is in [open Tau Ceti #49580](https://github.com/TauCetiProject/TauCeti/pull/49580). The upper-half-plane square-integrable transmission limit is in code. [Tau Ceti #49077](https://github.com/TauCetiProject/TauCeti/commit/1c7e1801beb9ad18e7cc2cc1d149debbb0394f9f). The logarithmic cross-term bound is in [open Tau Ceti #49592](https://github.com/TauCetiProject/TauCeti/pull/49592)
 - Also cited in the evidence for [#5 Infinitesimal character (and Casimir eigenvalue) of a representation of a real reductive group](census/005.md), [#7 Discrete series representations of $\mathrm{GL}_2(\mathbb{R})$](census/007.md), [#40 The Laplace–Beltrami operator on $L^2$ of a complete Riemannian manifold](census/040.md), [#46 Schur multiplier on Schatten classes](census/046.md), [#67 Local components of an automorphic representation (restricted tensor product)](census/067.md), [#72 CM automorphic representation](census/072.md), [#83 Schwartz (Hecke) algebra of an adelic reductive group](census/083.md), [#90 The $\pi$-nearly isotypic cuspidal subspace](census/090.md).
 
 ### [AutomorphicSpectralTheoryPartII](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/AutomorphicSpectralTheoryPartII/README.md)
@@ -356,10 +356,10 @@ Builds integral Faltings traces and local almost Poincaré duality on admissible
 
 Builds classical ergodic theory for measure-preserving maps, group actions and flows: factors and joinings, the mixing hierarchy and its spectral characterisations, Kolmogorov–Sinai entropy, topological entropy and pressure, and the variational principle. It defines equilibrium states and measures of maximal entropy, and proves Bowen's uniqueness theorem for expansive systems with specification and the Ruelle–Perron–Frobenius theorem.
 
-- [#39 Hard sphere dynamics on the torus](census/039.md): §3.5
-- [#91 Anosov flow](census/091.md): §3.6
+- [#39 Hard sphere dynamics on the torus](census/039.md): §3.5. The transverse collision derivative is in [Tau Ceti #49577](https://github.com/TauCetiProject/TauCeti/commit/6dbc5a278a6ae121895d5d49b2c842aad44fe2ca). Nullity of grazing and prescribed-time contacts is in [open Tau Ceti #49599](https://github.com/TauCetiProject/TauCeti/pull/49599). Momentum and energy invariants for simultaneous finite collision matchings are in code. [Tau Ceti #49078](https://github.com/TauCetiProject/TauCeti/commit/f6129ebf9486996ecbc9efbe871ff237b3416569)
+- [#91 Anosov flow](census/091.md): §3.6. Compact comparison of Riemannian fiber norms is in [open Tau Ceti #49587](https://github.com/TauCetiProject/TauCeti/pull/49587)
 - [#93 Billiard flow in a polygon](census/093.md): §1.0, §3.2 (`WeakMixingVAdd`)
-- [#96 Equilibrium state (measure) of a Hölder potential](census/096.md): §§5.4–5.5 (pressure), §§7.1, 7.3, §8.1 `IsEquilibriumState`, `IsFlowEquilibriumState`, §§8.4–8.6, KS entropy §4.0
+- [#96 Equilibrium state (measure) of a Hölder potential](census/096.md): §§5.4–5.5, 7.1, 7.3 and 8.1
 - [#97 Measure of maximal entropy](census/097.md): §§4.0, 7.2, 8.1–8.2
 
 ### [CohomologyComparisons](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/CohomologyComparisons/README.md)
@@ -439,6 +439,15 @@ Develops complex multiplication starting from CM types and reflex norms: abelian
 Extends the theory of complex multiplication to arithmetic heights of CM abelian varieties. It proves the averaged Colmez formula for their Faltings heights by two independent routes, through arithmetic intersection theory on orthogonal Shimura varieties and through isogenies and quaternionic CM points, and deduces subpolynomial bounds for individual CM heights and power-type lower bounds for Galois orbits of CM points in terms of their discriminants. With a height bound for CM lifts this gives finiteness of CM points of bounded degree, while the individual Colmez conjecture is only formulated.
 
 - Also cited in the evidence for [#74 Complex CM periods of a CM abelian scheme](census/074.md).
+
+### [CompressibleEulerEquations](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/CompressibleEulerEquations/README.md)
+
+*Compressible Euler equations, symmetric hyperbolic systems and maximal developments.* Merged.
+
+Develops the classical theory of the compressible Euler equations of a perfect fluid on ℝ × ℝⁿ: the barotropic and full systems, their symmetric hyperbolic form, sound cones and domains of dependence. Main results are local well-posedness in Sobolev spaces for data without vacuum, uniqueness on domains of dependence, and the theory of developments of initial data, including the existence of maximal developments and the fact that their regular boundary is null for the acoustical metric.
+
+- [#33 Domain of dependence and development of initial data for the compressible Euler equations](census/033.md): §§1.2, 3.1–3.3 (Euler, acoustical form, `D⁺_D(S)`), §§8.1–8.4 (developments of type (i) data, maximal developments, null boundary)
+- Also cited in the evidence for [#50 Lorentzian manifold, time orientation and spacetime](census/050.md), [#51 Null (characteristic) hypersurface of a Lorentzian manifold](census/051.md).
 
 ### [CongruenceSpectralGap](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/CongruenceSpectralGap/README.md)
 
@@ -732,7 +741,7 @@ Builds perimeter with respect to a positive density on Euclidean space, clusters
 Builds currents on Riemannian manifolds: mass, integer-rectifiable and integral currents, boundary, pushforward and slicing, and the homology of integral currents with its comparison to singular homology. It then proves deformation and compactness theorems, treats the Plateau problem and mass minimisation in a homology class, and proves interior regularity of area-minimising hypersurfaces in ambient dimension at most seven. The Lipschitz singular chain theory includes Hausdorff mass with multiplicity and filling volume on extended metric spaces.
 
 - [#53 Stationary varifold](census/053.md): G6
-- [#57 Lipschitz singular chains and their mass](census/057.md): §G3a (Lipschitz chains, mass, filling volume)
+- [#57 Lipschitz singular chains and their mass](census/057.md): §G3a (Lipschitz chains, mass, weighted integration and filling volume are in code)
 
 ### [GeometricMeasureTheory](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/GeometricMeasureTheory/README.md)
 
@@ -742,7 +751,7 @@ Builds Euclidean geometric measure theory: rectifiable curves and arclength, rec
 
 - [#53 Stationary varifold](census/053.md): G2
 - [#55 Gaussian $q$-cluster](census/055.md): G5
-- [#57 Lipschitz singular chains and their mass](census/057.md): G2
+- [#57 Lipschitz singular chains and their mass](census/057.md): G2. The Riemannian area formula with fibre multiplicity is in code. [Tau Ceti #49042](https://github.com/TauCetiProject/TauCeti/commit/0a9ed2a8ab8a33dd7d7c430d56efc1df69fda4de). The chart-current bound by simplex volume is in [open Tau Ceti #49590](https://github.com/TauCetiProject/TauCeti/pull/49590). The restricted Čech column comparison is in [open Tau Ceti #49602](https://github.com/TauCetiProject/TauCeti/pull/49602)
 
 ### [GeometricTopology](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/GeometricTopology/README.md)
 
@@ -750,7 +759,7 @@ Builds Euclidean geometric measure theory: rectifiable curves and arclength, rec
 
 Builds the geometric topology of manifolds from the smooth level upwards: manifolds with boundary, gluing, handles and tubular neighbourhoods, locally flat embeddings, diffeomorphism groups, knots and links, Dehn surgery, hyperbolic structures, decompositions of three-manifolds, Heegaard splittings, foliations and triangulations. It states the theorems these make available, among them the annulus theorem, Mostow rigidity, the JSJ theorem and geometrization.
 
-- [#66 Strictly convex boundary of a Riemannian manifold](census/066.md): 1.1, 1.3
+- [#66 Strictly convex boundary of a Riemannian manifold](census/066.md): 1.1, 1.3. The separation theorem by crossing periods is in [open Tau Ceti #49582](https://github.com/TauCetiProject/TauCeti/pull/49582)
 - Also cited in the evidence for [#91 Anosov flow](census/091.md).
 
 ### [GeometryOfNumbersAndQuadraticArithmetic](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/GeometryOfNumbersAndQuadraticArithmetic/README.md)
@@ -759,7 +768,7 @@ Builds the geometric topology of manifolds from the smooth level upwards: manifo
 
 Develops the geometry of numbers and the arithmetic of integral quadratic and hermitian lattices: covolumes and successive minima, genera and spinor genera, representation densities and the mass of a genus, and Siegel's mean value theorem. It includes the homogeneous dynamics behind Margulis's theorem on values of indefinite quadratic forms and Duke's equidistribution theorem, with the entropy of measure-preserving maps, as well as LLL-reduced bases and the hermitian K-theory of exact categories.
 
-- [#96 Equilibrium state (measure) of a Hölder potential](census/096.md): §4.2
+- [#96 Equilibrium state (measure) of a Hölder potential](census/096.md): §4.2 (Kolmogorov–Sinai entropy)
 - [#97 Measure of maximal entropy](census/097.md): §4.2
 - Also cited in the evidence for [#82 The quasi-split unitary group of a self-dual hermitian lattice](census/082.md).
 
@@ -781,6 +790,14 @@ Builds the local and adelic representation theory of GL₂ that links classical 
 - [#72 CM automorphic representation](census/072.md): R16.4.6 (non-CM self-twist), R17.4.16 (quadratic automorphic induction)
 - [#76 The cuspidal automorphic representation $\pi_f$ attached to a newform](census/076.md): R16.6.1
 - Also cited in the evidence for [#67 Local components of an automorphic representation (restricted tensor product)](census/067.md), [#73 Central character of an automorphic representation](census/073.md), [#86 Symmetric power of a Weil--Deligne representation](census/086.md).
+
+### [GlaubermanZStar](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/GlaubermanZStar/README.md)
+
+*Isolated involutions and Glauberman's Z\* theorem.* Merged.
+
+Proves Glauberman's Z\* theorem: in a finite group, an involution that commutes with none of its other conjugates is central modulo the largest normal subgroup of odd order. It develops isolated involutions and their fusion, the reduction of a minimal counterexample, the Brauer–Suzuki theorem for groups with generalized quaternion Sylow 2-subgroups, constancy of principal 2-block characters on involution sections, and the character-value argument that completes the proof.
+
+- Also cited in the evidence for [#2 p-block (Brauer block) of a finite group](census/002.md), [#8 Glauberman correspondence](census/008.md).
 
 ### [GromovWittenTheory](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/GromovWittenTheory/README.md)
 
@@ -812,7 +829,7 @@ Builds the dynamics of finitely many hard spheres in Euclidean space or on a fla
 
 Builds integral Morse homology, the Fredholm and Cauchy–Riemann analysis of pseudoholomorphic curves with compactness and gluing, Lagrangian Floer homology in the exact case, and Heegaard Floer homology defined by holomorphic curves. Results along the way include the nonsqueezing theorem, invariance of Floer homology, and knot Floer homology with its comparison to combinatorial descriptions.
 
-- [#60 Normal Cauchy–Riemann operator of a J-holomorphic curve](census/060.md): F2.6e
+- [#60 Normal Cauchy–Riemann operator of a J-holomorphic curve](census/060.md): F2.6e. The smooth complex bundle induced by a smooth fibrewise complex structure is in code. [Tau Ceti #49067](https://github.com/TauCetiProject/TauCeti/commit/2aff4c026032a3cd97b668f134835d1998de053b)
 - [#63 Space of compatible almost complex structures](census/063.md): §4.1 (F2.1)
 - [#64 Spin$^c$ structure on an oriented manifold](census/064.md): §6.2 (3-manifolds, Turaev model)
 
@@ -833,6 +850,14 @@ Develops uniform results for small points and rational points on subvarieties of
 
 - Also cited in the evidence for [#80 The Néron–Tate (canonical) height on an abelian variety](census/080.md), [#85 Stable Faltings height of an abelian variety](census/085.md).
 
+### [HigherHidaAndColemanTheory](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/HigherHidaAndColemanTheory/README.md)
+
+*Higher Hida and Coleman theory.* Merged.
+
+Extends p-adic families of modular forms to coherent cohomology of Shimura varieties in every degree. It constructs perfect ordinary Iwasawa complexes for Siegel modular varieties of every genus and higher Coleman theory for abelian-type Shimura varieties quasi-split at p, with analytic weight families, finite-slope complexes and cohomological eigenvarieties. Main results are derived Hida control and integral Serre duality for Siegel varieties, geometric classicality, deformation of interior eigenpackets, amplitude and sharp slope bounds, and a two-term control theorem for the singular Klingen family.
+
+- Also cited in the evidence for [#77 Emerton's completed cohomology of modular curves](census/077.md).
+
 ### [HilbertModularVarietiesAndShimuraCurves](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/HilbertModularVarietiesAndShimuraCurves/README.md)
 
 *Hilbert modular varieties and quaternionic Shimura curves.* Merged.
@@ -840,6 +865,14 @@ Develops uniform results for small points and rational points on subvarieties of
 Constructs Hilbert modular varieties of a totally real field with Deligne–Pappas integral models, and Shimura curves attached to quaternion algebras split at exactly one real place, with the Drinfeld half-plane, integral model towers, cohomology and Hecke actions. Main results are Čerednik–Drinfeld uniformisation at a ramified prime, the Ihara lemma for Shimura curves with integral saturation, the Ihara lemma for definite quaternion algebras over every totally real field, and twisted moduli of Hilbert–Blumenthal abelian varieties with paired torsion having prescribed real and local points.
 
 - Also cited in the evidence for [#7 Discrete series representations of $\mathrm{GL}_2(\mathbb{R})$](census/007.md), [#69 Galois representation attached to a cuspidal Hecke eigenform](census/069.md), [#77 Emerton's completed cohomology of modular curves](census/077.md).
+
+### [HochschildHomologyAndHKR](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/HochschildHomologyAndHKR/README.md)
+
+*Hochschild homology and the Hochschild–Kostant–Rosenberg theorem.* Merged.
+
+Builds Hochschild homology and cohomology of an associative algebra over a commutative ring with coefficients in a bimodule: the complexes and their normalisation, the low degrees, the bar resolution with the comparison to Ext and Tor, and the cup product. Its main result is the cohomological Hochschild–Kostant–Rosenberg theorem, which identifies the Hochschild cohomology of an algebra that is smooth and projective over the base ring with its polyvector fields; polynomial algebras are computed by the Koszul resolution.
+
+- [#10 Hochschild--Kostant--Rosenberg antisymmetrisation map](census/010.md): §§7.4–7.5 (polyvector fields, `detCochain`, `Φ^n_HKR`), §9.2 (`cohomological_hkr`)
 
 ### [HolderMapsBetweenManifolds](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/HolderMapsBetweenManifolds/README.md)
 
@@ -856,7 +889,7 @@ Defines maps of class C^{k,α} between smooth manifolds, possibly with boundary 
 Builds the theory of uniformly hyperbolic diffeomorphisms and flows on manifolds: hyperbolic sets and Anosov systems, stable and unstable manifolds, local product structure, expansivity and specification. It joins this to the thermodynamic formalism, proving that a Hölder potential on a basic set has exactly one equilibrium state (the theorems of Bowen and of Bowen and Ruelle), the uniqueness of the measure of maximal entropy, and the description of the SRB measure of a hyperbolic attractor of a flow.
 
 - [#91 Anosov flow](census/091.md): §7.2 (`IsFlowHyperbolicSet`, Anosov flows), §§7.3–7.6, Layer 8
-- [#96 Equilibrium state (measure) of a Hölder potential](census/096.md): §10.3
+- [#96 Equilibrium state (measure) of a Hölder potential](census/096.md): §10.3 (Bowen–Ruelle theorem 96.5)
 - Also cited in the evidence for [#32 The spaces $C^k(M)$ and $C^{k,\alpha}(M)$ on a compact manifold](census/032.md), [#97 Measure of maximal entropy](census/097.md).
 
 ### [IgusaVarietiesAndTorsionConcentration](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/IgusaVarietiesAndTorsionConcentration/README.md)
@@ -866,6 +899,14 @@ Builds the theory of uniformly hyperbolic diffeomorphisms and flows on manifolds
 Proves Koshikawa's vanishing theorem for unitary Shimura varieties: at a prime split completely in the CM field, with hyperspecial level, localization at a generic maximal ideal of the spherical Hecke algebra confines mod-ℓ cohomology to one side of the middle degree, with integral and boundary consequences (Caraiani–Newton in the form needed when `F⁺ = ℚ`). The route is Mantovan's filtration through Igusa varieties and local Shimura varieties, Koshikawa's semiperversity theorem for the local factor, and partial toroidal and minimal compactifications of central leaves and Igusa varieties identified with the fibres of the Hodge–Tate period map. Layer 0 sets up the quasi-split unitary similitude datum over a CM field with a self-dual lattice, its Hecke algebras, `p`-divisible groups with extra structure, Rapoport–Zink spaces and central leaves.
 
 - [#82 The quasi-split unitary group of a self-dual hermitian lattice](census/082.md): §§0.3–0.4
+
+### [IgusaVarietiesAndTorsionConcentrationPartII](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/IgusaVarietiesAndTorsionConcentrationPartII/README.md)
+
+*Igusa varieties and torsion concentration, Part II: compact unitary Shimura varieties.* Merged.
+
+Proves the Caraiani–Scholze theorem on the generic part of the mod ℓ cohomology of compact unitary PEL Shimura varieties, both Kottwitz's simple Shimura varieties and those attached to hermitian spaces quasi-split at all finite places. If the Galois representation of a maximal ideal of the spherical Hecke algebra is decomposed generic at a suitable auxiliary prime, the localized cohomology is concentrated in the middle degree. The proof compares the cohomology of Igusa varieties with automorphic representations through the trace formula, and the results include integral and twisted-coefficient forms.
+
+- Also cited in the evidence for [#5 Infinitesimal character (and Casimir eigenvalue) of a representation of a real reductive group](census/005.md).
 
 ### [ImplicitAtlases](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/ImplicitAtlases/README.md)
 
@@ -991,6 +1032,17 @@ Develops locally analytic functions and distributions on ℤₚ, on products of 
 
 - Also cited in the evidence for [#77 Emerton's completed cohomology of modular curves](census/077.md).
 
+### [LorentzianGeometry](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LorentzianGeometry/README.md)
+
+*Lorentzian geometry and causality.* Merged.
+
+Specializes the semi-Riemannian foundations to Lorentzian geometry: Lorentzian scalar products and time cones, time orientations and spacetimes, causal curves, spacelike and null hypersurfaces with optical functions and null generators, and acoustical metrics as the model. It develops the causal ladder, global hyperbolicity, Cauchy surfaces and domains of dependence, also inside subsets of manifolds with boundary and for metrics of low regularity, and ends with focusing and the singularity theorems of Hawking and Penrose.
+
+- [#33 Domain of dependence and development of initial data for the compressible Euler equations](census/033.md): §2.3, §7.6
+- [#50 Lorentzian manifold, time orientation and spacetime](census/050.md): §§1.1–1.2, 2.1, 3.1–3.2 (Lorentzian scalar products, metrics, time orientations, causal curves)
+- [#51 Null (characteristic) hypersurface of a Lorentzian manifold](census/051.md): §1.3, §4.2 (optical functions), §4.3 (null generators)
+- Also cited in the evidence for [#49 Second fundamental form, principal curvatures and mean curvature of a hypersurface](census/049.md).
+
 ### [MaassForms](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/MaassForms/README.md)
 
 *Maass forms: the hyperbolic Laplacian on Γ₀(N)\ℍ, Hecke–Maass newforms, and their invariants.* Merged.
@@ -1058,6 +1110,15 @@ Extends modularity results to Artin representations, potential automorphy, symme
 - [#88 Weak functorial transfer to $\mathrm{GL}_N$](census/088.md): §1.6
 - Also cited in the evidence for [#72 CM automorphic representation](census/072.md), [#86 Symmetric power of a Weil--Deligne representation](census/086.md).
 
+### [ModularityAndLanglandsExtensionsPartII](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/ModularityAndLanglandsExtensionsPartII/README.md)
+
+*Modularity and Langlands extensions, part II: the proof of symmetric power functoriality.* Merged.
+
+Carries out the proof of symmetric power functoriality for holomorphic modular forms: analytic continuation along eigenvarieties, level raising on unitary groups, automorphy lifting for symmetric powers, and functoriality for tensor products. The final results are the existence of every symmetric power lift of a non-CM newform of weight at least 2, and the holomorphy of the symmetric power L-functions of such newforms away from the level and of level-one eigenforms.
+
+- [#72 CM automorphic representation](census/072.md): §14.5
+- Also cited in the evidence for [#82 The quasi-split unitary group of a self-dual hermitian lattice](census/082.md), [#86 Symmetric power of a Weil--Deligne representation](census/086.md), [#88 Weak functorial transfer to $\mathrm{GL}_N$](census/088.md).
+
 ### [ModularSymbolsPadicLFunctions](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/ModularSymbolsPadicLFunctions/README.md)
 
 *Modular symbols and analytic p-adic L-functions of modular forms.* Merged.
@@ -1074,7 +1135,7 @@ Proves Faltings's theorem, that a curve of genus at least two over a number fiel
 
 - [#58 MCG-finite representation of a surface group](census/058.md): §5.9
 - [#59 Mapping class group of a punctured surface](census/059.md): §5.1 (punctured surfaces), §5.9 (`Mod(S)`)
-- [#61 Outer action of the mapping class group on the fundamental group](census/061.md): §5.9
+- [#61 Outer action of the mapping class group on the fundamental group](census/061.md): §5.9. The ambient action on the marked-complement representation quotient is in code. [Tau Ceti #49064](https://github.com/TauCetiProject/TauCeti/commit/3ad16335918a607b9564957aa22d38664e42e17c)
 - Also cited in the evidence for [#54 Character variety of a surface group in a real reductive group](census/054.md), [#75 Critical infinity types $\mathrm{Crit}_L(\Gamma)$ and the attached CM type](census/075.md).
 
 ### [MordellLawrenceVenkateshPartII](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/MordellLawrenceVenkateshPartII/README.md)
@@ -1399,7 +1460,7 @@ Develops the mathematics linking Lorentzian field equations and Fock space model
 Builds the correspondence between Lie groups and Lie algebras: the exponential map, the adjoint representation, the closed-subgroup theorem, the Lie functor and Lie's third theorem. It continues with the structure of compact and reductive groups: maximal tori and the Weyl integration formula, complexification and real forms, the Borel–Weil theorem, and the Cartan, Iwasawa and KAK decompositions with restricted roots.
 
 - [#1 Real rank of a semisimple Lie group](census/001.md): L7, L9
-- [#54 Character variety of a surface group in a real reductive group](census/054.md): L7, L9
+- [#54 Character variety of a surface group in a real reductive group](census/054.md): L7, L9. The mapping-class action on representation conjugacy classes is in code. [Tau Ceti #49064](https://github.com/TauCetiProject/TauCeti/commit/3ad16335918a607b9564957aa22d38664e42e17c)
 - [#62 Riemannian symmetric space of a semisimple Lie group](census/062.md): L7, L9
 - [#79 Minimal parabolic subgroups and the Langlands decomposition (real rank one)](census/079.md): L9
 
@@ -1419,7 +1480,7 @@ Develops the modular representation theory of a finite group at a prime p: p-mod
 
 - [#2 p-block (Brauer block) of a finite group](census/002.md): §§1.1, 1.3 (splitting `p`-modular system, lifting projectives; lifting idempotents in code), §§2.1–2.2 (Brauer characters `brauerCharacter` and the count of `p`-regular classes in code), §§4.2–4.3 (`Irr(B)`, `IBr(B)`, `SameBlock`, principal block; `SameBlock` on complex characters and the principal block idempotent in code)
 - [#3 Defect group of a block](census/003.md): §6.1 (relative traces, `brauerHom` with its kernel and Rosenberg's lemma in code), §6.2 (`IsDefectGroup`, conjugacy, defect groups over `O`, scalar extension, direct products, `O_p(G) ≤ D`, the defect `blockDefect`, central characters `λ_B`, defect classes `IsDefectClass` with the Sylow description of defect groups through them and the defect-zero criterion over an algebraically closed field in code), §7.1 (`brauer_first_main`; the correspondent idempotent `brauerCorrespondent`, block induction `IsInducedBlock` and Brauer's formula for `Br_P(e_B)` in code)
-- [#9 Height zero characters of a block](census/009.md): §§4.2, 6.2, 7.1
+- [#9 Height zero characters of a block](census/009.md): §§4.2, 6.2, 7.1. Brauer character induction is in [open Tau Ceti #49572](https://github.com/TauCetiProject/TauCeti/pull/49572)
 
 ### [RepresentationTheory/SpinRepresentations](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/RepresentationTheory/SpinRepresentations/README.md)
 
@@ -1464,7 +1525,7 @@ Develops Riemannian geometry from curvature onwards: Jacobi fields and index for
 
 Develops the theory of smooth minimal hypersurfaces in Riemannian manifolds and of minimal surfaces in three-manifolds. Main results include the half-space theorem, ε-regularity and local compactness, the Morse index and stability, the curvature estimate for stable surfaces, removable singularities, Frankel's theorem and the Choi–Schoen compactness theorem. Weighted strict stability uses ambient test functions across the singular set. The cone criterion uses the link eigenvalue and the sharp radial Hardy inequality.
 
-- [#52 Minimal hypersurface in a Riemannian manifold](census/052.md): MS6.1–MS6.3 (index, nullity)
+- [#52 Minimal hypersurface in a Riemannian manifold](census/052.md): MS6.1–MS6.3 (index, nullity). The separation theorem by crossing periods is in [open Tau Ceti #49582](https://github.com/TauCetiProject/TauCeti/pull/49582)
 - [#65 Strict stability of a minimal cone/hypersurface (Simon's inequality)](census/065.md): §7.8 (strict stability and the cone criterion)
 - Also cited in the evidence for [#49 Second fundamental form, principal curvatures and mean curvature of a hypersurface](census/049.md), [#66 Strictly convex boundary of a Riemannian manifold](census/066.md).
 
@@ -1474,7 +1535,7 @@ Develops the theory of smooth minimal hypersurfaces in Riemannian manifolds and 
 
 Treats the boundary of a Riemannian manifold with boundary as a hypersurface: boundary defining functions, the second fundamental form, and strictly convex, convex and strictly concave boundaries with their characterisation by Hessians. It goes on to geodesics at the boundary, boundary normal coordinates, and the exit time and scattering relation of compact non-trapping manifolds.
 
-- [#49 Second fundamental form, principal curvatures and mean curvature of a hypersurface](census/049.md): §§1.4–1.6, §§2.1–2.2 (§§1.1–1.3, the boundary `II`, the Weingarten map, principal curvatures and mean curvature of the boundary with their conformal change laws, and the convexity predicates with their Hessian characterisation in code)
+- [#49 Second fundamental form, principal curvatures and mean curvature of a hypersurface](census/049.md): §§1.4–1.6, §§2.1–2.2 (§§1.1–1.3, the boundary `II`, the Weingarten map, principal curvatures and mean curvature of the boundary with their conformal change laws, and the convexity predicates with their Hessian characterisation in code). The separation theorem by crossing periods is in [open Tau Ceti #49582](https://github.com/TauCetiProject/TauCeti/pull/49582)
 - [#66 Strictly convex boundary of a Riemannian manifold](census/066.md): §§4.2, 4.4
 
 ### [SatoTateGroups](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SatoTateGroups/README.md)
@@ -1673,7 +1734,7 @@ Develops the local structure of an algebraic stack at a point, in the convention
 Constructs the outer action of the mapping class group of a punctured surface on its fundamental group, the representation scheme of a finitely generated group, and the character variety of such a group in a real reductive group, the space of reductive representations modulo conjugation. Main results are that the character variety is Hausdorff, locally compact and second countable, that for complex groups it is homeomorphic to the complex points of the affine quotient, and that the mapping class group acts on it by homeomorphisms.
 
 - [#54 Character variety of a surface group in a real reductive group](census/054.md): §§4.3, 5.2, 6.1, 6.7, 7.1
-- [#58 MCG-finite representation of a surface group](census/058.md): §3.5
+- [#58 MCG-finite representation of a surface group](census/058.md): §3.5. Finite orbits under subgroups of finite index can be compared in code. [Tau Ceti #49065](https://github.com/TauCetiProject/TauCeti/commit/22c009390a1ab0c736e5fcaf64d612648fa9c3e4)
 - [#59 Mapping class group of a punctured surface](census/059.md): §§2.2–2.3 (extension over punctures, `Sym(P)`)
 - [#61 Outer action of the mapping class group on the fundamental group](census/061.md): §§1.3, 3.1–3.3, 3.5 (`Ψ_x : Mod^±(X) → Out(π₁)`)
 
@@ -1683,7 +1744,7 @@ Constructs the outer action of the mapping class group of a punctured surface on
 
 Develops the classical theory of linear first-order systems on ℝ × ℝⁿ that are symmetric hyperbolic in the sense of Friedrichs, by Friedrichs' energy method and his finite difference scheme, without Fourier analysis or Sobolev spaces. For smooth coefficients with bounded derivatives and smooth compactly supported data, main results are existence of a C¹ solution of the Cauchy problem, uniqueness with a domain of dependence and explicit propagation speed, the L² energy estimate, and convergence of the scheme under the Courant–Friedrichs–Lewy condition.
 
-- [#33 Domain of dependence and development of initial data for the compressible Euler equations](census/033.md): §§1.2, 2.1
+- [#33 Domain of dependence and development of initial data for the compressible Euler equations](census/033.md): §§1.2, 2.1. The linear symmetric hyperbolic system prerequisites are in [open Tau Ceti #49575](https://github.com/TauCetiProject/TauCeti/pull/49575). The matrix quadratic-form derivative is in [open Tau Ceti #49576](https://github.com/TauCetiProject/TauCeti/pull/49576). The strict smoothed-radius gradient bound is in [open Tau Ceti #49591](https://github.com/TauCetiProject/TauCeti/pull/49591)
 
 ### [SymplecticGeometry/CotangentLagrangian](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian/README.md)
 
@@ -1761,7 +1822,7 @@ Carries out the construction of Behrend and Fantechi: the intrinsic normal cone 
 Extends the Chow theory of Deligne–Mumford stacks to integral coefficients and to stacks that need not be separated, with the intersection ring of a smooth stack, the comparison with the moduli space, and the degree of the residual gerbe at a closed point. It defines the virtual class without the resolution property, proves deformation invariance of virtual counts, and constructs the perfect obstruction theory of spaces of maps from curves.
 
 - [#16 Rational Chow groups of a Deligne--Mumford stack and the degree of zero-cycles](census/016.md): §§1.0, 2.2, 5.2, 5.4
-- [#27 Perfect obstruction theory and virtual fundamental class](census/027.md): Layer 9; §6.2
+- [#27 Perfect obstruction theory and virtual fundamental class](census/027.md): Layer 9; §6.2. The small étale fold counterexample is in [open Tau Ceti #49585](https://github.com/TauCetiProject/TauCeti/pull/49585)
 - Also cited in the evidence for [#24 Moduli stack of stable maps $\overline{\mathcal{M}}_{g,n}(X,\beta)$](census/024.md), [#29 Residual gerbe at a point of an algebraic stack](census/029.md).
 
 ### [VonNeumannAlgebras](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/VonNeumannAlgebras/README.md)
@@ -1787,7 +1848,7 @@ Connects weight theorems to the arithmetic representations that occur in good re
 Relates point counts over finite fields to the zeta function and its cohomological factors, and assembles the Weil conjectures for a smooth proper scheme over a finite field: integral factors independent of ℓ, the absolute values of the reciprocal roots, and the functional equation. It also contains explicit calculations for curves and surfaces, among them the definition and numerical invariants of Enriques surfaces.
 
 - [#19 Enriques surface over an algebraically closed field](census/019.md): §7.12 (Enriques condition over any field)
-- [#20 Families of Enriques surfaces and the moduli stack $\mathscr{M}_{\mathrm{Enr}}$](census/020.md): §7.12
+- [#20 Families of Enriques surfaces and the moduli stack $\mathscr{M}_{\mathrm{Enr}}$](census/020.md): §7.12. The singleton Čech differential in affine tensor coordinates is in code. [Tau Ceti #49059](https://github.com/TauCetiProject/TauCeti/commit/6164762ed73017a8681627d41b3206c43a223950). Affine Čech–Amitsur exactness is in [open Tau Ceti #49594](https://github.com/TauCetiProject/TauCeti/pull/49594). The affine-source étale adjunction is in [open Tau Ceti #49603](https://github.com/TauCetiProject/TauCeti/pull/49603)
 
 ### [YangMillsConnectionsAndCaloricGauge](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/YangMillsConnectionsAndCaloricGauge/README.md)
 
@@ -1827,15 +1888,6 @@ Constructs algebraic Gromov–Witten theory for a smooth projective variety over
 - [#27 Perfect obstruction theory and virtual fundamental class](census/027.md): Layer 4
 - Also cited in the evidence for [#16 Rational Chow groups of a Deligne--Mumford stack and the degree of zero-cycles](census/016.md).
 
-### [CompressibleEulerEquations](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2442)
-
-*Compressible Euler equations, symmetric hyperbolic systems and maximal developments.* Open PR #2442.
-
-Develops the classical theory of the compressible Euler equations of a perfect fluid on ℝ × ℝⁿ: the barotropic and full systems, their symmetric hyperbolic form, sound cones and domains of dependence. Main results are local well-posedness in Sobolev spaces for data without vacuum, uniqueness on domains of dependence, and the theory of developments of initial data, including the existence of maximal developments and the fact that their regular boundary is null for the acoustical metric.
-
-- [#33 Domain of dependence and development of initial data for the compressible Euler equations](census/033.md): §§1.2, 3.1–3.3 (Euler, acoustical form, `D⁺_D(S)`), §§8.1–8.4 (developments of type (i) data, maximal developments, null boundary)
-- Also cited in the evidence for [#50 Lorentzian manifold, time orientation and spacetime](census/050.md), [#51 Null (characteristic) hypersurface of a Lorentzian manifold](census/051.md).
-
 ### [CompressibleEulerEquationsPartII](https://github.com/TauCetiProject/TauCetiRoadmap/pull/3010)
 
 *Compressible Euler equations, part II: acoustical geometry and characteristic data.* Open PR #3010.
@@ -1861,14 +1913,6 @@ Applies Floer homology with coefficients in DG local systems to further theorems
 
 - Also cited in the evidence for [#62 Riemannian symmetric space of a semisimple Lie group](census/062.md).
 
-### [GlaubermanZStar](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1778)
-
-*Isolated involutions and Glauberman's Z\* theorem.* Open PR #1778.
-
-Proves Glauberman's Z\* theorem: in a finite group, an involution that commutes with none of its other conjugates is central modulo the largest normal subgroup of odd order. It develops isolated involutions and their fusion, the reduction of a minimal counterexample, the Brauer–Suzuki theorem for groups with generalized quaternion Sylow 2-subgroups, constancy of principal 2-block characters on involution sections, and the character-value argument that completes the proof.
-
-- Also cited in the evidence for [#2 p-block (Brauer block) of a finite group](census/002.md), [#8 Glauberman correspondence](census/008.md).
-
 ### [GrossZagierAndArithmeticHeightsPartII](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2457)
 
 *Gross–Zagier formulas and arithmetic heights, part II: unitary special cycles and the arithmetic fundamental lemma.* Open PR #2457.
@@ -1876,30 +1920,6 @@ Proves Glauberman's Z\* theorem: in a finite group, an involution that commutes 
 Builds the arithmetic intersection theory of special cycles on unitary Rapoport–Zink spaces and unitary Shimura varieties of signature (n−1,1). Main results are the Kudla–Rapoport identities in four unramified and ramified local settings, the arithmetic Siegel–Weil formulas, and Zhang's arithmetic fundamental lemma for strongly regular elements when p is large relative to n. In the ramified Krämer setting the identity is proved in rank at most three and stated in higher rank under an explicit hypothesis, as is the ramified Siegel–Weil formula in dimension at least four.
 
 - Also cited in the evidence for [#82 The quasi-split unitary group of a self-dual hermitian lattice](census/082.md).
-
-### [HigherHidaAndColemanTheory](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2342)
-
-*Higher Hida and Coleman theory.* Open PR #2342.
-
-Extends p-adic families of modular forms to coherent cohomology of Shimura varieties in every degree. It constructs perfect ordinary Iwasawa complexes for Siegel modular varieties of every genus and higher Coleman theory for abelian-type Shimura varieties quasi-split at p, with analytic weight families, finite-slope complexes and cohomological eigenvarieties. Main results are derived Hida control and integral Serre duality for Siegel varieties, geometric classicality, deformation of interior eigenpackets, amplitude and sharp slope bounds, and a two-term control theorem for the singular Klingen family.
-
-- Also cited in the evidence for [#77 Emerton's completed cohomology of modular curves](census/077.md).
-
-### [HochschildHomologyAndHKR](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2447)
-
-*Hochschild homology and the Hochschild–Kostant–Rosenberg theorem.* Open PR #2447.
-
-Builds Hochschild homology and cohomology of an associative algebra over a commutative ring with coefficients in a bimodule: the complexes and their normalisation, the low degrees, the bar resolution with the comparison to Ext and Tor, and the cup product. Its main result is the cohomological Hochschild–Kostant–Rosenberg theorem, which identifies the Hochschild cohomology of an algebra that is smooth and projective over the base ring with its polyvector fields; polynomial algebras are computed by the Koszul resolution.
-
-- [#10 Hochschild--Kostant--Rosenberg antisymmetrisation map](census/010.md): §§7.4–7.5 (polyvector fields, `detCochain`, `Φ^n_HKR`), §9.2 (`cohomological_hkr`)
-
-### [IgusaVarietiesAndTorsionConcentrationPartII](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2439)
-
-*Igusa varieties and torsion concentration, Part II: compact unitary Shimura varieties.* Open PR #2439.
-
-Proves the Caraiani–Scholze theorem on the generic part of the mod ℓ cohomology of compact unitary PEL Shimura varieties, both Kottwitz's simple Shimura varieties and those attached to hermitian spaces quasi-split at all finite places. If the Galois representation of a maximal ideal of the spherical Hecke algebra is decomposed generic at a suitable auxiliary prime, the localized cohomology is concentrated in the middle degree. The proof compares the cohomology of Igusa varieties with automorphic representations through the trace formula, and the results include integral and twisted-coefficient forms.
-
-- Also cited in the evidence for [#5 Infinitesimal character (and Casimir eigenvalue) of a representation of a real reductive group](census/005.md).
 
 ### [LevelOneAutomorphicFormsForClassicalGroups](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2285)
 
@@ -1932,26 +1952,6 @@ Proves Abrashkin's theorems that a nonarchimedean local field of residue charact
 Develops the local analysis of finite groups through normalizers and centralizers of p-subgroups: p-cores, the Fitting and generalized Fitting subgroups, components, coprime action, the Thompson subgroup, normal p-complements and signalizer functors. Main results include Hall's theorem, the conjugacy part of Schur–Zassenhaus, the Baer–Suzuki theorem, Bender's theorem, Thompson's replacement theorem, Glauberman's ZJ theorem, Thompson's theorem that a finite group with a fixed-point-free automorphism of prime order is nilpotent, and Glauberman's solvable signalizer functor theorem.
 
 - Also cited in the evidence for [#8 Glauberman correspondence](census/008.md).
-
-### [LorentzianGeometry](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2232)
-
-*Lorentzian geometry and causality.* Open PR #2232.
-
-Specializes the semi-Riemannian foundations to Lorentzian geometry: Lorentzian scalar products and time cones, time orientations and spacetimes, causal curves, spacelike and null hypersurfaces with optical functions and null generators, and acoustical metrics as the model. It develops the causal ladder, global hyperbolicity, Cauchy surfaces and domains of dependence, also inside subsets of manifolds with boundary and for metrics of low regularity, and ends with focusing and the singularity theorems of Hawking and Penrose.
-
-- [#33 Domain of dependence and development of initial data for the compressible Euler equations](census/033.md): §2.3, §7.6
-- [#50 Lorentzian manifold, time orientation and spacetime](census/050.md): §§1.1–1.2, 2.1, 3.1–3.2 (Lorentzian scalar products, metrics, time orientations, causal curves)
-- [#51 Null (characteristic) hypersurface of a Lorentzian manifold](census/051.md): §1.3, §4.2 (optical functions), §4.3 (null generators)
-- Also cited in the evidence for [#49 Second fundamental form, principal curvatures and mean curvature of a hypersurface](census/049.md).
-
-### [ModularityAndLanglandsExtensionsPartII](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2449)
-
-*Modularity and Langlands extensions, part II: the proof of symmetric power functoriality.* Open PR #2449.
-
-Carries out the proof of symmetric power functoriality for holomorphic modular forms: analytic continuation along eigenvarieties, level raising on unitary groups, automorphy lifting for symmetric powers, and functoriality for tensor products. The final results are the existence of every symmetric power lift of a non-CM newform of weight at least 2, and the holomorphy of the symmetric power L-functions of such newforms away from the level and of level-one eigenforms.
-
-- [#72 CM automorphic representation](census/072.md): §14.5
-- Also cited in the evidence for [#82 The quasi-split unitary group of a self-dual hermitian lattice](census/082.md), [#86 Symmetric power of a Weil--Deligne representation](census/086.md), [#88 Weak functorial transfer to $\mathrm{GL}_N$](census/088.md).
 
 ### [PELModuliPartII](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2453)
 
@@ -2036,9 +2036,3 @@ Pull requests that the census cites and that add no roadmap folder of their own.
 
 - [#21 Fppf cohomology with supports in a closed subset](census/021.md): §2.9a (`Scheme.fppfCohomologyWithSupport`)
 - Also cited in the evidence for [#28 Points of an algebraic stack](census/028.md).
-
-### [#2536](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2536)
-
-*ComplexKahlerGeometry: soft-sheaf acyclicity from SmoothBundlesConnections, Čech refinement maps from Tau Ceti.* Revises the merged roadmap ComplexKahlerGeometry so that the acyclicity of soft sheaves is taken from SmoothBundlesConnections B6.1 and the Čech refinement maps from existing Tau Ceti code, rather than restated; it adds no roadmap.
-
-- Also cited in the evidence for [#14 The volume form $\omega^n$ and integration on a compact Kähler (or Hermitian) manifold](census/014.md).

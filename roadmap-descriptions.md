@@ -276,7 +276,6 @@ Extends the theory of complex multiplication to arithmetic heights of CM abelian
 
 ## CompressibleEulerEquations
 Title: Compressible Euler equations, symmetric hyperbolic systems and maximal developments
-PR: #2442
 
 Develops the classical theory of the compressible Euler equations of a perfect fluid on ℝ × ℝⁿ: the barotropic and full systems, their symmetric hyperbolic form, sound cones and domains of dependence. Main results are local well-posedness in Sobolev spaces for data without vacuum, uniqueness on domains of dependence, and the theory of developments of initial data, including the existence of maximal developments and the fact that their regular boundary is null for the acoustical metric.
 
@@ -511,7 +510,6 @@ Builds the local and adelic representation theory of GL₂ that links classical 
 
 ## GlaubermanZStar
 Title: Isolated involutions and Glauberman's Z\* theorem
-PR: #1778
 
 Proves Glauberman's Z\* theorem: in a finite group, an involution that commutes with none of its other conjugates is central modulo the largest normal subgroup of odd order. It develops isolated involutions and their fusion, the reduction of a minimal counterexample, the Brauer–Suzuki theorem for groups with generalized quaternion Sylow 2-subgroups, constancy of principal 2-block characters on involution sections, and the character-value argument that completes the proof.
 
@@ -556,7 +554,6 @@ Develops uniform results for small points and rational points on subvarieties of
 
 ## HigherHidaAndColemanTheory
 Title: Higher Hida and Coleman theory
-PR: #2342
 
 Extends p-adic families of modular forms to coherent cohomology of Shimura varieties in every degree. It constructs perfect ordinary Iwasawa complexes for Siegel modular varieties of every genus and higher Coleman theory for abelian-type Shimura varieties quasi-split at p, with analytic weight families, finite-slope complexes and cohomological eigenvarieties. Main results are derived Hida control and integral Serre duality for Siegel varieties, geometric classicality, deformation of interior eigenpackets, amplitude and sharp slope bounds, and a two-term control theorem for the singular Klingen family.
 
@@ -567,7 +564,6 @@ Constructs Hilbert modular varieties of a totally real field with Deligne–Papp
 
 ## HochschildHomologyAndHKR
 Title: Hochschild homology and the Hochschild–Kostant–Rosenberg theorem
-PR: #2447
 
 Builds Hochschild homology and cohomology of an associative algebra over a commutative ring with coefficients in a bimodule: the complexes and their normalisation, the low degrees, the bar resolution with the comparison to Ext and Tor, and the cup product. Its main result is the cohomological Hochschild–Kostant–Rosenberg theorem, which identifies the Hochschild cohomology of an algebra that is smooth and projective over the base ring with its polyvector fields; polynomial algebras are computed by the Koszul resolution.
 
@@ -589,7 +585,6 @@ Proves Koshikawa's vanishing theorem for unitary Shimura varieties: at a prime s
 
 ## IgusaVarietiesAndTorsionConcentrationPartII
 Title: Igusa varieties and torsion concentration, Part II: compact unitary Shimura varieties
-PR: #2439
 
 Proves the Caraiani–Scholze theorem on the generic part of the mod ℓ cohomology of compact unitary PEL Shimura varieties, both Kottwitz's simple Shimura varieties and those attached to hermitian spaces quasi-split at all finite places. If the Galois representation of a maximal ideal of the spherical Hecke algebra is decomposed generic at a suitable auxiliary prime, the localized cohomology is concentrated in the middle degree. The proof compares the cohomology of Igusa varieties with automorphic representations through the trace formula, and the results include integral and twisted-coefficient forms.
 
@@ -695,7 +690,6 @@ Develops locally analytic functions and distributions on ℤₚ, on products of 
 
 ## LorentzianGeometry
 Title: Lorentzian geometry and causality
-PR: #2232
 
 Specializes the semi-Riemannian foundations to Lorentzian geometry: Lorentzian scalar products and time cones, time orientations and spacetimes, causal curves, spacelike and null hypersurfaces with optical functions and null generators, and acoustical metrics as the model. It develops the causal ladder, global hyperbolicity, Cauchy surfaces and domains of dependence, also inside subsets of manifolds with boundary and for metrics of low regularity, and ends with focusing and the singularity theorems of Hawking and Penrose.
 ## MaassForms
@@ -740,7 +734,6 @@ Extends modularity results to Artin representations, potential automorphy, symme
 
 ## ModularityAndLanglandsExtensionsPartII
 Title: Modularity and Langlands extensions, part II: the proof of symmetric power functoriality
-PR: #2449
 
 Carries out the proof of symmetric power functoriality for holomorphic modular forms: analytic continuation along eigenvarieties, level raising on unitary groups, automorphy lifting for symmetric powers, and functoriality for tensor products. The final results are the existence of every symmetric power lift of a non-CM newform of weight at least 2, and the holomorphy of the symmetric power L-functions of such newforms away from the level and of level-one eigenforms.
 
@@ -1233,8 +1226,3 @@ Develops connections on Euclidean space with values in a compact Lie group at cr
 Title: SchemeAndStackFoundations: quasi-affine descent, quasi-finite spaces and fppf cohomology with supports
 
 Extends the merged roadmap SchemeAndStackFoundations with effective fppf descent of affine, quasi-affine and separated locally quasi-finite morphisms, separated locally quasi-finite algebraic spaces over a scheme, and cohomology on the big fppf site with coefficients in the larger universe, including fppf cohomology with supports in a closed subset with its long exact sequence and excision; it adds no roadmap.
-
-## #2536
-Title: ComplexKahlerGeometry: soft-sheaf acyclicity from SmoothBundlesConnections, Čech refinement maps from Tau Ceti
-
-Revises the merged roadmap ComplexKahlerGeometry so that the acyclicity of soft sheaves is taken from SmoothBundlesConnections B6.1 and the Čech refinement maps from existing Tau Ceti code, rather than restated; it adds no roadmap.

@@ -10,25 +10,17 @@ Every one of the 100 definitions is in exactly one of four files: [ready-to-writ
 
 A definition appears under every PR that specifies it.
 
-- Add Lorentzian geometry and causality roadmap, https://github.com/TauCetiProject/TauCetiRoadmap/pull/2232: #33, #50, #51
 - PurityForFlatCohomology: roadmap, https://github.com/TauCetiProject/TauCetiRoadmap/pull/1840: #21
 - roadmap: develop algebraic Gromov-Witten theory and quantum cohomology, https://github.com/TauCetiProject/TauCetiRoadmap/pull/1998: #24
 - SchemeAndStackFoundationsPartII: roadmap, https://github.com/TauCetiProject/TauCetiRoadmap/pull/2272: #21
 - ConstructiveFieldTheoryPhi4: roadmap, https://github.com/TauCetiProject/TauCetiRoadmap/pull/2432: #99
-- CompressibleEulerEquations: roadmap, https://github.com/TauCetiProject/TauCetiRoadmap/pull/2442: #33, #51
-- HochschildHomologyAndHKR: roadmap, https://github.com/TauCetiProject/TauCetiRoadmap/pull/2447: #10
 - feat: add quasi-affine descent, quasi-finite spaces and fppf cohomology with supports to SchemeAndStackFoundations, https://github.com/TauCetiProject/TauCetiRoadmap/pull/2531: #21
-- feat: add CompressibleEulerEquationsPartII, acoustical geometry and characteristic data, https://github.com/TauCetiProject/TauCetiRoadmap/pull/3010: #33, #51
+- feat: add CompressibleEulerEquationsPartII, acoustical geometry and characteristic data, https://github.com/TauCetiProject/TauCetiRoadmap/pull/3010: #33
 
 ## By definition
 
-7 definitions.
+4 definitions.
 
-
-### Algebra, representation theory & homotopy theory
-
-- **#10 Hochschild--Kostant--Rosenberg antisymmetrisation map.** PR [#2447](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2447) §1.2 (cochain complex `C^•(A,M)` on Tau Ceti's `hochschildBimoduleCoface`; the complex and `HHⁿ(A, M)` are in code as `hochschildBimoduleCochainComplex`, `hochschildBimoduleCohomology`), §2.2 (normalised cochains; the normalized subcomplex with the comparison in degrees ≤ 2 is in code, `hochschildBimoduleNormalizedCochainComplex`), §7.4 (polyvector fields `T^n_{R/k}`), §7.5 (`detCochain` `⟨D₁,…,D_n⟩`, `hkrMap` and `Φ^n_HKR`, Lemma 10.3 and Definition 10.4), §9.2 (`cohomological_hkr`, Theorem 10.5), Layer 8 (polynomial algebras). §9.2 rests on §9.1's homological HKR theorem, proved by étale localisation from the étale base change of merged [RefinedTraceMethods](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/RefinedTraceMethods/README.md) §1.8.\
-  Papers: [2020·191(2)·3] A $k$-linear triangulated category without a model. [census](../census/010.md)
 
 ### Algebraic geometry
 
@@ -39,15 +31,8 @@ A definition appears under every PR that specifies it.
 
 ### Analysis & PDE
 
-- **#33 Domain of dependence and development of initial data for the compressible Euler equations.** PR [#2442](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2442) §§1.2, 3.1–3.3 (Euler, acoustical form, `D⁺_D(S)`, 33.1–33.2), §8.1 (developments of type (i) data), §8.2 (maximal developments; it shows that Proposition 33.4's uniqueness claim fails in general and proves uniqueness under a criterion), §8.4 (null regular boundary); PR [#3010](https://github.com/TauCetiProject/TauCetiRoadmap/pull/3010) (CompressibleEulerEquationsPartII) §2.2 (the characteristic boundary ruled by null geodesics from the edge, 33.5), §§3.2–3.3 (characteristic data sets on `S₀ ∪ C` and their developments, 33.3 (ii)), §3.4 (local existence near the edge); acoustical metric and `D⁺_D(S)` also PR [#2232](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2232) §2.3, §7.6, with Cauchy horizons in §7.7, on [SemiRiemannianFoundations](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SemiRiemannianFoundations/README.md); symmetric hyperbolic systems [SymmetricHyperbolicSystems](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SymmetricHyperbolicSystems/README.md).\
+- **#33 Domain of dependence and development of initial data for the compressible Euler equations.** [CompressibleEulerEquations](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/CompressibleEulerEquations/README.md) §§1.2, 3.1–3.3 (Euler, acoustical form, `D⁺_D(S)`, 33.1–33.2), §8.1 (developments of type (i) data), §8.2 (maximal developments; it shows that Proposition 33.4's uniqueness claim fails in general and proves uniqueness under a criterion), §8.4 (null regular boundary); PR [#3010](https://github.com/TauCetiProject/TauCetiRoadmap/pull/3010) (CompressibleEulerEquationsPartII) §2.2 (the characteristic boundary ruled by null geodesics from the edge, 33.5), §§3.2–3.3 (characteristic data sets on `S₀ ∪ C` and their developments, 33.3 (ii)), §3.4 (local existence near the edge); acoustical metric and `D⁺_D(S)` also [LorentzianGeometry](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/LorentzianGeometry/README.md) §2.3, §7.6, with Cauchy horizons in §7.7, on [SemiRiemannianFoundations](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SemiRiemannianFoundations/README.md); symmetric hyperbolic systems [SymmetricHyperbolicSystems](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SymmetricHyperbolicSystems/README.md). The linear symmetric hyperbolic system prerequisite is in [open Tau Ceti #49575](https://github.com/TauCetiProject/TauCeti/pull/49575).\
   Papers: [2025·202(2)·2] On the stability of multi-dimensional rarefaction waves I: the energy estimates; [2025·202(2)·3] On the stability of multi-dimensional rarefaction waves II: existence of solutions and applications to the Riemann problem. [census](../census/033.md)
-
-### Geometry & topology
-
-- **#50 Lorentzian manifold, time orientation and spacetime.** Code: `ContMDiffNondegenerateMetric` and its Levi-Civita connection ([Completed/HopfRinow](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/Completed/HopfRinow/README.md) L1). Partly in code (smooth nondegenerate metrics of any signature); Lorentzian scalar products and time cones, `C^k` and Hölder Lorentzian metrics on manifolds with boundary or corners, time orientations, causal curves and extensions are [SemiRiemannianFoundations](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SemiRiemannianFoundations/README.md) §§2.2–2.3, §2.7 (metrics of limited regularity, extensions) and PR [#2232](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2232) §§1.1–1.2, §2.1, §§3.1–3.2 (Lorentzian scalar products and metrics, time orientations, causal curves).\
-  Papers: [2023·198(1)·3] Naked singularities for the Einstein vacuum equations: The exterior solution; [2025·201(3)·3] Naked singularity censoring with anisotropic apparent horizon; [2025·202(2)·1] The interior of dynamical vacuum black holes I: The $C^0$-stability of the Kerr Cauchy horizon; [2025·202(2)·2] On the stability of multi-dimensional rarefaction waves I: the energy estimates; [2025·202(2)·3] On the stability of multi-dimensional rarefaction waves II: existence of solutions and applications to the Riemann problem. [census](../census/050.md)
-- **#51 Null (characteristic) hypersurface of a Lorentzian manifold.** PR [#2232](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2232) §1.3 (causal type of hyperplanes), §4.2 (null hypersurfaces, null normals, optical functions, eikonal equation), §4.3 (null generators), on [SemiRiemannianFoundations](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SemiRiemannianFoundations/README.md) §1.2 (orthogonal subspaces and null hyperplanes). PR [#2442](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2442) §3.1 identifies null covectors of the acoustical form with the characteristic variety of the Euler system; PR [#3010](https://github.com/TauCetiProject/TauCetiRoadmap/pull/3010) §§1.2, 3.1 uses sound-null hypersurfaces as level sets of acoustical functions and carriers of characteristic data.\
-  Papers: [2025·202(2)·2] On the stability of multi-dimensional rarefaction waves I: the energy estimates; [2025·202(2)·3] On the stability of multi-dimensional rarefaction waves II: existence of solutions and applications to the Riemann problem. [census](../census/051.md)
 
 ### Probability, combinatorics, dynamics & logic
 
