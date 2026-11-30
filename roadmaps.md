@@ -8,9 +8,9 @@ A roadmap is *merged* when the census links its folder on TauCetiRoadmap `main`,
 
 | Group | Count |
 | --- | --- |
-| [Merged roadmaps](#merged-roadmaps) | 188 |
-| [Roadmaps in open PRs](#roadmaps-in-open-prs) | 41 |
-| [Other cited PRs](#other-cited-prs) | 6 |
+| [Merged roadmaps](#merged-roadmaps) | 202 |
+| [Roadmaps in open PRs](#roadmaps-in-open-prs) | 27 |
+| [Other cited PRs](#other-cited-prs) | 2 |
 
 
 ## Merged roadmaps
@@ -109,7 +109,7 @@ Builds continuous nonabelian cohomology and path torsors for étale fundamental 
 
 *Analytic stable maps and their implicit atlases.* Merged.
 
-Constructs the analytic moduli theory of stable pseudoholomorphic maps from nodal curves to a closed symplectic manifold with a tame almost complex structure. It covers the linearized operator and its index, the factorisation of a closed curve through a simple one, transversality for generic almost complex structures, Gromov compactness in every genus, gluing, and implicit atlases on the moduli spaces.
+Constructs the analytic moduli theory of stable pseudoholomorphic maps from nodal curves to a closed symplectic manifold with a tame almost complex structure. It covers the linearized operator and its index, the factorisation of a closed curve through a simple one, transversality for generic almost complex structures, Gromov compactness in every genus, gluing, and implicit atlases on the moduli spaces. It develops the generalized tangent and normal bundles across critical points, the normal Cauchy–Riemann operator with its Fredholm index, its behaviour under branched covers, and super-rigidity.
 
 - [#56 Linearized Cauchy–Riemann operator at a J-holomorphic curve](census/056.md): §0.2
 - [#60 Normal Cauchy–Riemann operator of a J-holomorphic curve](census/060.md): §§0.6–0.8 (`T_u`, `N_u`, `D_u^N`), §2.24 (super-rigidity)
@@ -360,7 +360,7 @@ Builds classical ergodic theory for measure-preserving maps, group actions and f
 - [#91 Anosov flow](census/091.md): §3.6
 - [#93 Billiard flow in a polygon](census/093.md): §1.0, §3.2 (`WeakMixingVAdd`)
 - [#96 Equilibrium state (measure) of a Hölder potential](census/096.md): §§5.4–5.5 (pressure), §§7.1, 7.3, §8.1 `IsEquilibriumState`, `IsFlowEquilibriumState`, §§8.4–8.6, KS entropy §4.0
-- [#97 Measure of maximal entropy](census/097.md): §7.2, §8.1 `IsMeasureOfMaximalEntropy`, §8.2, KS entropy §4.0
+- [#97 Measure of maximal entropy](census/097.md): §§4.0, 7.2, 8.1–8.2
 
 ### [CohomologyComparisons](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/CohomologyComparisons/README.md)
 
@@ -411,7 +411,7 @@ Compares complex algebraic geometry with complex analytic geometry and topology 
 Treats fully nonlinear elliptic equations of complex Hessian type on compact complex manifolds, written through the eigenvalues of a real (1,1)-form relative to a Hermitian metric. It develops spectral functions, Gårding cones and admissible pairs, the comparison principle and uniqueness, and on compact Kähler manifolds Yau's theorem on the complex Monge–Ampère equation and the sharp L∞ estimates of Guo, Phong and Tong.
 
 - [#14 The volume form $\omega^n$ and integration on a compact Kähler (or Hermitian) manifold](census/014.md): §3.2
-- [#38 Fully nonlinear complex Hessian-type equations on a compact Hermitian manifold](census/038.md): §§3.1–3.3 (§1.1 relative eigenvalues, §2.4 admissible pairs, Lewis's theorem with its `C¹` criterion, `i∂∂̄u`, the trace identity `n·α ∧ ω^{n−1} = (Σ λ_j)·ω^n` and the form identity `α^k ∧ ω^{n−k} = (k!(n−k)!/n!)·σ_k(λ)·ω^n` for every `k` on a complex inner product space with its mixed form `M_k`, the trace identity on a Hermitian manifold, Gårding's theorem with the concavity of `p^{1/m}`, the cones `Γ_k` (admissible), the pointwise eigenvalue vectors of `α + i∂∂̄φ` and the continuous eigenvalue function `relEigenvalueFunction` (38.1), the Newton–Maclaurin inequalities and the operator `F_f` in code, so 38.1–38.2 are in code; §2.5's Hessian and quotient pairs are not)
+- [#38 Fully nonlinear complex Hessian-type equations on a compact Hermitian manifold](census/038.md): §§2.4, 3.1–3.3: `relEigenvalueFunction`, `IsAdmissiblePair`, `HasStructuralConstant`, `IsAdmissiblePotential`
 - Also cited in the evidence for [#32 The spaces $C^k(M)$ and $C^{k,\alpha}(M)$ on a compact manifold](census/032.md).
 
 ### [ComplexKahlerGeometry](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/ComplexKahlerGeometry/README.md)
@@ -421,8 +421,6 @@ Treats fully nonlinear elliptic equations of complex Hessian type on compact com
 Develops complex manifolds, Dolbeault theory and Kähler geometry: the Newlander–Nirenberg theorem, the Dolbeault–Grothendieck lemma, the local algebra of holomorphic germs, holomorphic and Hermitian bundles, and elliptic theory on compact Hermitian manifolds with Serre duality. On compact Kähler manifolds it proves the Kähler identities, the Hodge decomposition, hard Lefschetz and the Hodge–Riemann relations.
 
 - [#14 The volume form $\omega^n$ and integration on a compact Kähler (or Hermitian) manifold](census/014.md): §5.9
-- [#38 Fully nonlinear complex Hessian-type equations on a compact Hermitian manifold](census/038.md): K1/K2
-- [#40 The Laplace–Beltrami operator on $L^2$ of a complete Riemannian manifold](census/040.md): K5a
 
 ### [ComplexMultiplicationAndExplicitReciprocity](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/ComplexMultiplicationAndExplicitReciprocity/README.md)
 
@@ -448,7 +446,7 @@ Extends the theory of complex multiplication to arithmetic heights of CM abelian
 
 Builds the Laplacian on the quotient of the upper half-plane by a congruence subgroup of SL₂(ℤ), with its spectral decomposition, and proves the lower bound 21/100 for the bottom of its positive spectrum. The proof goes through the Luo–Rudnick–Sarnak bound for unitary cuspidal representations of GLₘ over ℚ with spherical archimedean component.
 
-- [#40 The Laplace–Beltrami operator on $L^2$ of a complete Riemannian manifold](census/040.md): §§0.2, 0.6
+- Also cited in the evidence for [#40 The Laplace–Beltrami operator on $L^2$ of a complete Riemannian manifold](census/040.md).
 
 ### [CountableStructureSpaces](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/CountableStructureSpaces/README.md)
 
@@ -532,8 +530,8 @@ Builds the dimer model on the hexagonal lattice, that is, lozenge tilings of the
 
 Develops one-dimensional Dirac systems on the half-line: fundamental solutions, Hermite–Biehler functions, scattering functions and, for square-integrable potentials, the SU(1,1) non-linear Fourier transform with its Plancherel identity. It continues with de Branges spaces, Weyl functions and spectral measures, and, for real potentials, proves pointwise convergence of the non-linear Fourier transform at almost every resonance-free point, the conditional form of Poltoratski's non-linear Carleson theorem.
 
-- [#43 SU(1,1) non-linear Fourier transform of an $L^2$ function on the half-line](census/043.md): §§5.1–5.5 (scattering limit, `q⌃`, convergence in `Π`-measure), on Layers 1–4 (§§1.1–1.6 in code; of Layer 2, §§2.1–2.2, the maximal bound of §2.3, §2.4 and the Poisson representation of bounded functions of §2.5 with its boundary function, its uniqueness and Checks in code; of §3.1, the Dirac system and fundamental matrix, of §3.2 the Hermite–Biehler functions with their reflections and modulus and argument equations, of §3.3 their Hermite–Biehler property and exponential type, and of §4.1 the scattering functions of #44 in code)
-- [#44 Scattering functions of a real Dirac system](census/044.md): §4.3
+- [#43 SU(1,1) non-linear Fourier transform of an $L^2$ function on the half-line](census/043.md): §§5.1–5.5 (scattering limit, `q⌃`, convergence in `Π`-measure), on Layers 1–4 (§§1.1–1.6 in code; of Layer 2, §§2.1–2.2, the maximal bound of §2.3, §2.4 and the Poisson representation of bounded functions of §2.5 with its boundary function, its uniqueness and Checks in code, and Hardy slice monotonicity of §2.6; of §3.1, the Dirac system and fundamental matrix, of §3.2 the Hermite–Biehler functions with their reflections and modulus and argument equations, of §3.3 their Hermite–Biehler property and exponential type, and of §4.1 the scattering functions of #44 in code)
+- Also cited in the evidence for [#44 Scattering functions of a real Dirac system](census/044.md).
 
 ### [DynamicalDegreesOfRationalMaps](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/DynamicalDegreesOfRationalMaps/README.md)
 
@@ -731,7 +729,7 @@ Builds perimeter with respect to a positive density on Euclidean space, clusters
 
 *Integral currents, geometric homology and minimizing hypersurfaces.* Merged.
 
-Builds currents on Riemannian manifolds: mass, integer-rectifiable and integral currents, boundary, pushforward and slicing, and the homology of integral currents with its comparison to singular homology. It then proves deformation and compactness theorems, treats the Plateau problem and mass minimisation in a homology class, and proves interior regularity of area-minimising hypersurfaces in ambient dimension at most seven.
+Builds currents on Riemannian manifolds: mass, integer-rectifiable and integral currents, boundary, pushforward and slicing, and the homology of integral currents with its comparison to singular homology. It then proves deformation and compactness theorems, treats the Plateau problem and mass minimisation in a homology class, and proves interior regularity of area-minimising hypersurfaces in ambient dimension at most seven. The Lipschitz singular chain theory includes Hausdorff mass with multiplicity and filling volume on extended metric spaces.
 
 - [#53 Stationary varifold](census/053.md): G6
 - [#57 Lipschitz singular chains and their mass](census/057.md): §G3a (Lipschitz chains, mass, filling volume)
@@ -800,6 +798,14 @@ Develops finite group actions on compact Riemann surfaces of genus at least two 
 
 - Also cited in the evidence for [#58 MCG-finite representation of a surface group](census/058.md), [#59 Mapping class group of a punctured surface](census/059.md), [#61 Outer action of the mapping class group on the fundamental group](census/061.md).
 
+### [HardSphereDynamicsAndKineticLimits](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/HardSphereDynamicsAndKineticLimits/README.md)
+
+*Hard-sphere dynamics and kinetic limits.* Merged.
+
+Builds the dynamics of finitely many hard spheres in Euclidean space or on a flat torus: elastic collisions, trajectories and, by Alexander's theorem, a measure-preserving flow defined off a null set. On this flow it develops the Liouville equation, marginals and correlation functions, equilibrium ensembles and the Boltzmann collision operator; Lanford's theorem on the Boltzmann–Grad limit is stated, and its law-of-large-numbers consequence is proved.
+
+- [#39 Hard sphere dynamics on the torus](census/039.md): §§3.1–3.3, 5.1–5.5, 6.4 (Alexander), 7.1–7.5, 8.1–8.2
+
 ### [HeegaardFloer](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/HeegaardFloer/README.md)
 
 *Analytic Heegaard Floer homology.* Merged.
@@ -834,6 +840,24 @@ Develops uniform results for small points and rational points on subvarieties of
 Constructs Hilbert modular varieties of a totally real field with Deligne–Pappas integral models, and Shimura curves attached to quaternion algebras split at exactly one real place, with the Drinfeld half-plane, integral model towers, cohomology and Hecke actions. Main results are Čerednik–Drinfeld uniformisation at a ramified prime, the Ihara lemma for Shimura curves with integral saturation, the Ihara lemma for definite quaternion algebras over every totally real field, and twisted moduli of Hilbert–Blumenthal abelian varieties with paired torsion having prescribed real and local points.
 
 - Also cited in the evidence for [#7 Discrete series representations of $\mathrm{GL}_2(\mathbb{R})$](census/007.md), [#69 Galois representation attached to a cuspidal Hecke eigenform](census/069.md), [#77 Emerton's completed cohomology of modular curves](census/077.md).
+
+### [HolderMapsBetweenManifolds](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/HolderMapsBetweenManifolds/README.md)
+
+*Hölder maps between manifolds and Hölder diffeomorphism groups.* Merged.
+
+Defines maps of class C^{k,α} between smooth manifolds, possibly with boundary and corners, by the Hölder regularity of their coordinate representatives, and proves that the class does not depend on the charts, is closed under composition and has tangent maps one order lower. It builds the group of C^{k,α} diffeomorphisms with its inverse function theorems and topologies, showing that the C^{k,α} topology does not make it a topological group while the topology of convergence in every lower Hölder exponent does. On a compact manifold it develops the Banach spaces C^{k,α}(M), their inclusions, the comparison with Hölder continuity for a Riemannian distance, pullback and smoothing.
+
+- [#32 The spaces $C^k(M)$ and $C^{k,\alpha}(M)$ on a compact manifold](census/032.md): §§2.1–2.2, 3.1, 5.1–5.2
+
+### [HyperbolicDynamicsAndThermodynamicFormalism](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/HyperbolicDynamicsAndThermodynamicFormalism/README.md)
+
+*Hyperbolic dynamics and thermodynamic formalism.* Merged.
+
+Builds the theory of uniformly hyperbolic diffeomorphisms and flows on manifolds: hyperbolic sets and Anosov systems, stable and unstable manifolds, local product structure, expansivity and specification. It joins this to the thermodynamic formalism, proving that a Hölder potential on a basic set has exactly one equilibrium state (the theorems of Bowen and of Bowen and Ruelle), the uniqueness of the measure of maximal entropy, and the description of the SRB measure of a hyperbolic attractor of a flow.
+
+- [#91 Anosov flow](census/091.md): §7.2 (`IsFlowHyperbolicSet`, Anosov flows), §§7.3–7.6, Layer 8
+- [#96 Equilibrium state (measure) of a Hölder potential](census/096.md): §10.3
+- Also cited in the evidence for [#32 The spaces $C^k(M)$ and $C^{k,\alpha}(M)$ on a compact manifold](census/032.md), [#97 Measure of maximal entropy](census/097.md).
 
 ### [IgusaVarietiesAndTorsionConcentration](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/IgusaVarietiesAndTorsionConcentration/README.md)
 
@@ -973,7 +997,18 @@ Develops locally analytic functions and distributions on ℤₚ, on products of 
 
 Develops the classical theory of weight-zero Maass cusp forms for Γ₀(N) with a Dirichlet character: the hyperbolic Laplacian and its self-adjoint realization, Fourier–Whittaker expansions in K-Bessel functions, Hecke operators, Atkin–Lehner and Fricke involutions, and newforms with strong multiplicity one. Main results include Selberg's bound λ₁ ≥ 3/16, Selberg's eigenvalue conjecture as a statement proved at level one, Weyl's law, L-functions of Hecke–Maass newforms with their functional equation, and Maass forms for PSL₂(ℤ[i]) on hyperbolic three-space.
 
-- Also cited in the evidence for [#35 Absolutely continuous spectrum of a self-adjoint operator](census/035.md), [#40 The Laplace–Beltrami operator on $L^2$ of a complete Riemannian manifold](census/040.md).
+- Also cited in the evidence for [#40 The Laplace–Beltrami operator on $L^2$ of a complete Riemannian manifold](census/040.md).
+
+### [MappingClassGroupsAndCanonicalRepresentations](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/MappingClassGroupsAndCanonicalRepresentations/README.md)
+
+*Mapping class groups and canonical representations of surface groups.* Merged.
+
+Builds the theory behind the theorem of Landesman and Litt: a representation of the fundamental group of a punctured surface of genus g, of rank r with r² < g + 1, whose conjugacy class has finite orbit under the mapping class group has finite image. It develops pure mapping class groups acting on surface groups, representation schemes, versal families of pointed curves, and the Hodge theory of unitary local systems on families of punctured curves.
+
+- [#58 MCG-finite representation of a surface group](census/058.md): §2.1 (MCG-finite, with the `Mod(g, n)` orbit form and base-point independence), §0.2 (PMod, its action on π₁, Dehn–Nielsen–Baer)
+- [#59 Mapping class group of a punctured surface](census/059.md): §0.2 (PMod)
+- [#61 Outer action of the mapping class group on the fundamental group](census/061.md): §§0.1–0.2 (based and outer action of PMod)
+- Also cited in the evidence for [#54 Character variety of a surface group in a real reductive group](census/054.md).
 
 ### [MathematicalBilliards](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/MathematicalBilliards/README.md)
 
@@ -1042,6 +1077,15 @@ Proves Faltings's theorem, that a curve of genus at least two over a number fiel
 - [#61 Outer action of the mapping class group on the fundamental group](census/061.md): §5.9
 - Also cited in the evidence for [#54 Character variety of a surface group in a real reductive group](census/054.md), [#75 Critical infinity types $\mathrm{Crit}_L(\Gamma)$ and the attached CM type](census/075.md).
 
+### [MordellLawrenceVenkateshPartII](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/MordellLawrenceVenkateshPartII/README.md)
+
+*The Mordell conjecture after Lawrence and Venkatesh, part II.* Merged.
+
+Develops the higher-dimensional form of the Lawrence–Venkatesh method, which bounds integral points of a family through p-adic period maps and the Galois representations of its fibres. Its applications are the non-density of integral points on the parameter spaces of smooth projective hypersurfaces of large dimension and degree, and the finiteness, up to translation, of smooth hypersurfaces in a fixed ample class with good reduction in an abelian variety of dimension at least two, with explicit exceptional degrees in dimension three.
+
+- [#78 Good reduction of a hypersurface in an abelian variety](census/078.md): §10.1
+- Also cited in the evidence for [#13 Mumford--Tate group of a rational Hodge structure](census/013.md), [#23 Hodge-generic abelian variety](census/023.md).
+
 ### [MotivesAndAlgebraicCycles](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/MotivesAndAlgebraicCycles/README.md)
 
 *Algebraic cycles, pure and mixed motives.* Merged.
@@ -1069,6 +1113,14 @@ Builds Néron models of abelian varieties over discrete valuation rings and Dede
 - [#85 Stable Faltings height of an abelian variety](census/085.md): Layer 1, §1.11, §§3.10, 3.12 (local)
 - [#87 Tate--Shafarevich group of an abelian variety over a number field](census/087.md): §6.4b
 - Also cited in the evidence for [#89 $\ell$-adic Galois representation with values in the Mumford--Tate group](census/089.md).
+
+### [NonabelianLevelStructures](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/NonabelianLevelStructures/README.md)
+
+*Nonabelian level structures on elliptic curves.* Merged.
+
+Develops Chen's theory of moduli of elliptic curves with level structure by a finite group G, given by connected G-torsors over punctured elliptic curves: ramification of the level covers, their functoriality, the classification of cusps by finite group data, and cusp automorphism groups. Main results are Chen's combinatorial congruence, a divisibility for orbits of outer automorphisms of the rank-two free group on generating pairs of G, its consequence for nonabelian finite simple groups, and the geometry and noncongruence of the Markoff level curves of trace −2.
+
+- Also cited in the evidence for [#54 Character variety of a surface group in a real reductive group](census/054.md), [#61 Outer action of the mapping class group on the fundamental group](census/061.md).
 
 ### [NoncompactQuantumSymmetry](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/NoncompactQuantumSymmetry/README.md)
 
@@ -1109,9 +1161,8 @@ Develops the spectral theory of self-adjoint operators on Hilbert space: one-par
 Develops closed, densely defined operators on Hilbert space: the unbounded Borel functional calculus, normal operators and joint spectral theory, the essential spectrum, and the decomposition of a self-adjoint operator into pure point, absolutely continuous and singular continuous parts. It also covers symmetric operators and their self-adjoint extensions, closed forms and the Friedrichs extension, analytic vectors, and perturbation theorems of Kato–Rellich type.
 
 - [#35 Absolutely continuous spectrum of a self-adjoint operator](census/035.md): UO-C03 (§3.3), after UO-C01
-- [#40 The Laplace–Beltrami operator on $L^2$ of a complete Riemannian manifold](census/040.md): UO-D06, UO-C02
 - [#45 Schrödinger operator $-\Delta+V$ on $L^2(\mathbb{R}^d)$](census/045.md): UO-E06 (d = 3 only)
-- Also cited in the evidence for [#44 Scattering functions of a real Dirac system](census/044.md), [#65 Strict stability of a minimal cone/hypersurface (Simon's inequality)](census/065.md).
+- Also cited in the evidence for [#40 The Laplace–Beltrami operator on $L^2$ of a complete Riemannian manifold](census/040.md), [#44 Scattering functions of a real Dirac system](census/044.md), [#65 Strict stability of a minimal cone/hypersurface (Simon's inequality)](census/065.md).
 
 ### [PadicDifferentialEquationsAndRigidCohomology](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/PadicDifferentialEquationsAndRigidCohomology/README.md)
 
@@ -1325,6 +1376,14 @@ Studies semisimple conjugacy classes and maximal tori of reductive groups over n
 
 - Also cited in the evidence for [#1 Real rank of a semisimple Lie group](census/001.md), [#12 The Hodge structure on $H^1$ of a complex abelian variety](census/012.md), [#13 Mumford--Tate group of a rational Hodge structure](census/013.md), [#23 Hodge-generic abelian variety](census/023.md), [#89 $\ell$-adic Galois representation with values in the Mumford--Tate group](census/089.md).
 
+### [RefinedTraceMethods](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/RefinedTraceMethods/README.md)
+
+*Refined trace methods.* Merged.
+
+Builds cyclic and cyclotomic refinements of Hochschild homology, the cyclotomic trace from K-theory, and the arithmetic filtrations on topological Hochschild homology and its variants. Its comparisons identify these filtrations with prismatic and syntomic cohomology and with q-Hodge complexes.
+
+- Also cited in the evidence for [#10 Hochschild--Kostant--Rosenberg antisymmetrisation map](census/010.md).
+
 ### [RelativisticQuantumFieldTheory](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/RelativisticQuantumFieldTheory/README.md)
 
 *Relativistic quantum field theory, free fields and perturbative renormalization.* Merged.
@@ -1394,7 +1453,7 @@ Develops Riemannian geometry from curvature onwards: Jacobi fields and index for
 
 - [#31 Totally geodesic subvariety of a ball quotient](census/031.md): R5a
 - [#49 Second fundamental form, principal curvatures and mean curvature of a hypersurface](census/049.md): R5a, R5a.2, R7.9 (flat-ambient case in code, also on manifold sources; normal bundle ν_f and the vector-valued `B`, `S`, `∇⊥` of an immersion in code, with the Weingarten equation, self-adjointness of `S` and metric compatibility of `∇⊥`, and the principal curvatures and the smooth mean curvature vector `immersionMeanCurvatureVector`, all natural under source and ambient isometries)
-- [#52 Minimal hypersurface in a Riemannian manifold](census/052.md): R5a.1 (relative volume density and the relative volume with its `C^k` regularity and first two derivatives, on compact manifolds and for compactly supported variations, in code), R5a.2, R5b, R5c
+- [#52 Minimal hypersurface in a Riemannian manifold](census/052.md): R5a.1 (relative volume density and the relative volume with its `C^k` regularity and first two derivatives, on compact manifolds and for compactly supported variations, in code), R5a.2 (mean curvature, first volume variation for normal variations, and Euclidean harmonic-coordinate criterion in code), R5b, R5c
 - [#62 Riemannian symmetric space of a semisimple Lie group](census/062.md): R1.3
 - [#65 Strict stability of a minimal cone/hypersurface (Simon's inequality)](census/065.md): R5b, cones in R5a.2
 - [#66 Strictly convex boundary of a Riemannian manifold](census/066.md): R5a, R5c, R7.9
@@ -1403,10 +1462,10 @@ Develops Riemannian geometry from curvature onwards: Jacobi fields and index for
 
 *Minimal surfaces.* Merged.
 
-Develops the theory of smooth minimal hypersurfaces in Riemannian manifolds and of minimal surfaces in three-manifolds. Main results include the half-space theorem, ε-regularity and local compactness, the Morse index and stability, the curvature estimate for stable surfaces, removable singularities, Frankel's theorem and the Choi–Schoen compactness theorem.
+Develops the theory of smooth minimal hypersurfaces in Riemannian manifolds and of minimal surfaces in three-manifolds. Main results include the half-space theorem, ε-regularity and local compactness, the Morse index and stability, the curvature estimate for stable surfaces, removable singularities, Frankel's theorem and the Choi–Schoen compactness theorem. Weighted strict stability uses ambient test functions across the singular set. The cone criterion uses the link eigenvalue and the sharp radial Hardy inequality.
 
 - [#52 Minimal hypersurface in a Riemannian manifold](census/052.md): MS6.1–MS6.3 (index, nullity)
-- [#65 Strict stability of a minimal cone/hypersurface (Simon's inequality)](census/065.md): §7.8
+- [#65 Strict stability of a minimal cone/hypersurface (Simon's inequality)](census/065.md): §7.8 (strict stability and the cone criterion)
 - Also cited in the evidence for [#49 Second fundamental form, principal curvatures and mean curvature of a hypersurface](census/049.md), [#66 Strictly convex boundary of a Riemannian manifold](census/066.md).
 
 ### [RiemannianManifoldsWithConvexBoundary](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/RiemannianManifoldsWithConvexBoundary/README.md)
@@ -1426,15 +1485,33 @@ Develops Sato–Tate groups as closed subgroups of unitary groups satisfying the
 
 - Also cited in the evidence for [#12 The Hodge structure on $H^1$ of a complex abelian variety](census/012.md), [#13 Mumford--Tate group of a rational Hodge structure](census/013.md), [#23 Hodge-generic abelian variety](census/023.md), [#89 $\ell$-adic Galois representation with values in the Mumford--Tate group](census/089.md).
 
+### [SchattenClassesAndSchurMultipliers](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SchattenClassesAndSchurMultipliers/README.md)
+
+*Schatten classes and Schur multipliers.* Merged.
+
+Builds Schur multipliers on the Schatten classes of L²(Ω, μ) for a σ-finite measure space, from the kernels of Hilbert–Schmidt operators, with their norms and completely bounded norms. Main results include the Grothendieck–Haagerup characterisation, the theorem of Lafforgue and de la Salle that the norm and the completely bounded norm agree on atomless spaces, transference between Fourier and Schur multipliers on ℝⁿ, and the Hörmander–Mikhlin–Schur multiplier theorem.
+
+- [#46 Schur multiplier on Schatten classes](census/046.md): §2.1 (HS kernel isomorphism), §3.1 (`S_M`), §3.3 (`S_p` norm), §1.4, §3.5 (cb norm)
+
 ### [SchemeAndStackFoundations](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SchemeAndStackFoundations/README.md)
 
 *Scheme, stack, cohomology and intersection foundations.* Merged.
 
-Collects the general algebraic geometry on which arithmetic geometry rests. It covers descent, algebraic spaces, torsors and algebraic stacks, and cohomology on the Zariski, étale, fppf and pro-étale sites with coherent duality. It also treats curves, divisors and Picard functors, deformation theory, formal schemes and alterations, and Chow groups with Chern classes and Riemann–Roch.
+Collects the general algebraic geometry on which arithmetic geometry rests. It covers descent, algebraic spaces, torsors and algebraic stacks, and cohomology on the Zariski, étale, fppf and pro-étale sites with coherent duality. It also treats curves, divisors and Picard functors, deformation theory, formal schemes and alterations, and Chow groups with Chern classes and Riemann–Roch. Its cohomological-affineness section gives flat base change for quasi-coherent pushforward, Serre’s affineness criterion and linearly reductive group schemes over a base.
 
-- [#17 Cohomologically affine morphisms of algebraic stacks](census/017.md): §1.22 (`QCoh.pushforward`)
+- [#17 Cohomologically affine morphisms of algebraic stacks](census/017.md): §1.22a (`Stacks.IsCohomologicallyAffine`, `Groups.IsLinearlyReductive`); §1.22 (`QCoh.pushforward`)
 - [#20 Families of Enriques surfaces and the moduli stack $\mathscr{M}_{\mathrm{Enr}}$](census/020.md): §§1.2–1.9 (algebraic spaces)
 - [#28 Points of an algebraic stack](census/028.md): §1.20 (`Stacks.points`, `automorphismGroup`)
+
+### [SchrodingerOperatorsAndSpectralTypes](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SchrodingerOperatorsAndSpectralTypes/README.md)
+
+*Schrödinger operators and spectral types.* Merged.
+
+Defines the absolutely continuous, singular continuous and pure point spectra of a self-adjoint operator and proves criteria for them, including the Kato–Rosenblum theorem on trace-class perturbations. It constructs the self-adjoint Laplace–Beltrami operator of a complete Riemannian manifold (the theorem of Gaffney, Chernoff and Strichartz) with its basic spectral properties, and the Schrödinger operators −Δ + V with bounded real potential on L²(ℝᵈ), with their self-adjointness, cores and essential spectrum.
+
+- [#35 Absolutely continuous spectrum of a self-adjoint operator](census/035.md): §§1.2–1.5
+- [#40 The Laplace–Beltrami operator on $L^2$ of a complete Riemannian manifold](census/040.md): §§3.2–3.8 (complete realization and closed comparison), §§3.10–3.11 (standard cusp ends and essential-spectrum threshold)
+- [#45 Schrödinger operator $-\Delta+V$ on $L^2(\mathbb{R}^d)$](census/045.md): §4.4
 
 ### [SelmerIwasawaCohomology](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SelmerIwasawaCohomology/README.md)
 
@@ -1443,6 +1520,16 @@ Collects the general algebraic geometry on which arithmetic geometry rests. It c
 Builds Selmer groups and Selmer complexes for p-adic Galois representations, compares local conditions under Tate duality, and carries them up cyclotomic towers and towers with group ℤₚᵈ as Iwasawa cohomology, with control and duality theorems. It includes Kummer theory, Selmer groups and the Tate–Shafarevich group of abelian varieties over number fields, structure theorems for ordinary Selmer groups, and a precise statement of the Iwasawa–Greenberg main conjecture.
 
 - [#87 Tate--Shafarevich group of an abelian variety over a number field](census/087.md): §2.12a (code has elliptic-curve `sha`, the abstract Selmer kernel `SelmerData.selmerModule` and compact Selmer structures `TopSelmerStructure`)
+
+### [SemiRiemannianFoundations](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SemiRiemannianFoundations/README.md)
+
+*Semi-Riemannian foundations.* Merged.
+
+Develops scalar products and metrics of every signature and of limited regularity, local bundle connections and curvature, one geodesic flow across regularities with its exponential map and Gauss lemmas, the geometry of nondegenerate immersions, and Jacobi fields with variation theory. Main results are the existence and uniqueness of the Levi-Civita connection of a strong nondegenerate metric on a Banach manifold, the maximal geodesic flow of a connection with locally Lipschitz coefficients, and the regularity of the squared distance function in normal neighbourhoods of a C^{1,1} metric.
+
+- [#50 Lorentzian manifold, time orientation and spacetime](census/050.md): §§2.2–2.3, 2.7 (metrics of limited regularity, extensions)
+- [#51 Null (characteristic) hypersurface of a Lorentzian manifold](census/051.md): §1.2
+- Also cited in the evidence for [#33 Domain of dependence and development of initial data for the compressible Euler equations](census/033.md), [#49 Second fundamental form, principal curvatures and mean curvature of a hypersurface](census/049.md).
 
 ### [SerreWeightAndLevelOptimisation](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SerreWeightAndLevelOptimisation/README.md)
 
@@ -1492,6 +1579,14 @@ Constructs complex Shimura varieties as towers of arithmetic quotients of hermit
 - [#89 $\ell$-adic Galois representation with values in the Mumford--Tate group](census/089.md): §7.0i.1, on §§7.0i, P.3a (code: Mumford–Tate Hopf ideal `mumfordTateHopfIdeal`)
 - Also cited in the evidence for [#31 Totally geodesic subvariety of a ball quotient](census/031.md), [#74 Complex CM periods of a CM abelian scheme](census/074.md).
 
+### [ShimuraVarietiesPartII](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/ShimuraVarietiesPartII/README.md)
+
+*Shimura varieties, Part II: integral models and common Frobenius classes.* Merged.
+
+Constructs integral models of Hodge-type Shimura varieties with parahoric level, with canonical étale and crystalline tensors and local model diagrams, and descends them to all abelian-type Shimura varieties for p > 2, ramified primes included. On the special fibre it develops Newton strata, the μ-ordinary locus and isogeny groups of points, proving density of the ordinary locus. The main result is Kisin and Zhou's theorem, under their hypotheses, that the ℓ-adic Frobenius classes at a point of the special fibre come from one rational conjugacy class.
+
+- Also cited in the evidence for [#13 Mumford--Tate group of a rational Hodge structure](census/013.md), [#23 Hodge-generic abelian variety](census/023.md), [#89 $\ell$-adic Galois representation with values in the Mumford--Tate group](census/089.md).
+
 ### [SmallRamificationAndAbelianVarietyBaseCases](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SmallRamificationAndAbelianVarietyBaseCases/README.md)
 
 *Small ramification and the base cases for Serre modularity.* Merged.
@@ -1535,7 +1630,7 @@ Develops first-order Sobolev maps between manifolds: the local class of continuo
 
 Builds, over an arbitrary abelian category, the language in which a spectral sequence converges: cycle and boundary towers, the limit page, and weak, ordinary and strong convergence to filtered objects in a prescribed set of degrees. It proves the comparison theorem, convergence for filtered complexes under the usual boundedness hypotheses, and Boardman's theorems on conditional convergence of exact couples.
 
-- [#6 Convergence of a spectral sequence](census/006.md): §§1.4, 3.2, 3.4, 4.4
+- [#6 Convergence of a spectral sequence](census/006.md): §§3.2, 3.4, 4.4
 
 ### [SpectralSequencesAndConvergencePartII](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SpectralSequencesAndConvergencePartII/README.md)
 
@@ -1570,6 +1665,25 @@ Develops the local structure of an algebraic stack at a point, in the convention
 - [#28 Points of an algebraic stack](census/028.md): §§0.3, 1.1–1.2
 - [#29 Residual gerbe at a point of an algebraic stack](census/029.md): §§3.3, 4.1–4.5, 6.3–6.4, 7.2 (`Stacks.residualGerbe`, `𝒵_x ≃ BG_x`, `N_x`)
 - Also cited in the evidence for [#16 Rational Chow groups of a Deligne--Mumford stack and the degree of zero-cycles](census/016.md), [#17 Cohomologically affine morphisms of algebraic stacks](census/017.md).
+
+### [SurfaceGroupCharacterVarieties](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SurfaceGroupCharacterVarieties/README.md)
+
+*Surface group character varieties.* Merged.
+
+Constructs the outer action of the mapping class group of a punctured surface on its fundamental group, the representation scheme of a finitely generated group, and the character variety of such a group in a real reductive group, the space of reductive representations modulo conjugation. Main results are that the character variety is Hausdorff, locally compact and second countable, that for complex groups it is homeomorphic to the complex points of the affine quotient, and that the mapping class group acts on it by homeomorphisms.
+
+- [#54 Character variety of a surface group in a real reductive group](census/054.md): §§4.3, 5.2, 6.1, 6.7, 7.1
+- [#58 MCG-finite representation of a surface group](census/058.md): §3.5
+- [#59 Mapping class group of a punctured surface](census/059.md): §§2.2–2.3 (extension over punctures, `Sym(P)`)
+- [#61 Outer action of the mapping class group on the fundamental group](census/061.md): §§1.3, 3.1–3.3, 3.5 (`Ψ_x : Mod^±(X) → Out(π₁)`)
+
+### [SymmetricHyperbolicSystems](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SymmetricHyperbolicSystems/README.md)
+
+*Linear symmetric hyperbolic systems.* Merged.
+
+Develops the classical theory of linear first-order systems on ℝ × ℝⁿ that are symmetric hyperbolic in the sense of Friedrichs, by Friedrichs' energy method and his finite difference scheme, without Fourier analysis or Sobolev spaces. For smooth coefficients with bounded derivatives and smooth compactly supported data, main results are existence of a C¹ solution of the Cauchy problem, uniqueness with a domain of dependence and explicit propagation speed, the L² energy estimate, and convergence of the scheme under the Courant–Friedrichs–Lewy condition.
+
+- [#33 Domain of dependence and development of initial data for the compressible Euler equations](census/033.md): §§1.2, 2.1
 
 ### [SymplecticGeometry/CotangentLagrangian](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/SymplecticGeometry/CotangentLagrangian/README.md)
 
@@ -1639,6 +1753,16 @@ Carries out the construction of Behrend and Fantechi: the intrinsic normal cone 
 
 - [#16 Rational Chow groups of a Deligne--Mumford stack and the degree of zero-cycles](census/016.md): §§2.1–2.2, 7.7 (rational Chow groups of separated DM stacks, degree on proper stacks)
 - [#27 Perfect obstruction theory and virtual fundamental class](census/027.md): Layers 4–7 (§4.3's prestack `Pseudofunctor.quotientGroupoid` in code), §§9.1–9.2
+
+### [VirtualFundamentalClassPartII](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/VirtualFundamentalClassPartII/README.md)
+
+*Virtual fundamental classes, part II: integral and non-separated Chow theory of Deligne–Mumford stacks and virtual classes over general bases.* Merged.
+
+Extends the Chow theory of Deligne–Mumford stacks to integral coefficients and to stacks that need not be separated, with the intersection ring of a smooth stack, the comparison with the moduli space, and the degree of the residual gerbe at a closed point. It defines the virtual class without the resolution property, proves deformation invariance of virtual counts, and constructs the perfect obstruction theory of spaces of maps from curves.
+
+- [#16 Rational Chow groups of a Deligne--Mumford stack and the degree of zero-cycles](census/016.md): §§1.0, 2.2, 5.2, 5.4
+- [#27 Perfect obstruction theory and virtual fundamental class](census/027.md): Layer 9; §6.2
+- Also cited in the evidence for [#24 Moduli stack of stable maps $\overline{\mathcal{M}}_{g,n}(X,\beta)$](census/024.md), [#29 Residual gerbe at a point of an algebraic stack](census/029.md).
 
 ### [VonNeumannAlgebras](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/VonNeumannAlgebras/README.md)
 
@@ -1753,14 +1877,6 @@ Builds the arithmetic intersection theory of special cycles on unitary Rapoport�
 
 - Also cited in the evidence for [#82 The quasi-split unitary group of a self-dual hermitian lattice](census/082.md).
 
-### [HardSphereDynamicsAndKineticLimits](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2448)
-
-*Hard-sphere dynamics and kinetic limits.* Open PR #2448.
-
-Builds the dynamics of finitely many hard spheres in Euclidean space or on a flat torus: elastic collisions, trajectories and, by Alexander's theorem, a measure-preserving flow defined off a null set. On this flow it develops the Liouville equation, marginals and correlation functions, equilibrium ensembles and the Boltzmann collision operator; Lanford's theorem on the Boltzmann–Grad limit is stated, and its law-of-large-numbers consequence is proved.
-
-- [#39 Hard sphere dynamics on the torus](census/039.md): §§3.1–3.3, 5.1–5.5, 6.4 (Alexander), 7.1–7.5, 8.1–8.2
-
 ### [HigherHidaAndColemanTheory](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2342)
 
 *Higher Hida and Coleman theory.* Open PR #2342.
@@ -1776,24 +1892,6 @@ Extends p-adic families of modular forms to coherent cohomology of Shimura varie
 Builds Hochschild homology and cohomology of an associative algebra over a commutative ring with coefficients in a bimodule: the complexes and their normalisation, the low degrees, the bar resolution with the comparison to Ext and Tor, and the cup product. Its main result is the cohomological Hochschild–Kostant–Rosenberg theorem, which identifies the Hochschild cohomology of an algebra that is smooth and projective over the base ring with its polyvector fields; polynomial algebras are computed by the Koszul resolution.
 
 - [#10 Hochschild--Kostant--Rosenberg antisymmetrisation map](census/010.md): §§7.4–7.5 (polyvector fields, `detCochain`, `Φ^n_HKR`), §9.2 (`cohomological_hkr`)
-
-### [HolderMapsBetweenManifolds](https://github.com/TauCetiProject/TauCetiRoadmap/pull/3015)
-
-*Hölder maps between manifolds and Hölder diffeomorphism groups.* Open PR #3015.
-
-Defines maps of class C^{k,α} between smooth manifolds, possibly with boundary and corners, by the Hölder regularity of their coordinate representatives, and proves that the class does not depend on the charts, is closed under composition and has tangent maps one order lower. It builds the group of C^{k,α} diffeomorphisms with its inverse function theorems and topologies, showing that the C^{k,α} topology does not make it a topological group while the topology of convergence in every lower Hölder exponent does. On a compact manifold it develops the Banach spaces C^{k,α}(M), their inclusions, the comparison with Hölder continuity for a Riemannian distance, pullback and smoothing.
-
-- [#32 The spaces $C^k(M)$ and $C^{k,\alpha}(M)$ on a compact manifold](census/032.md): §§2.1, 3.1, 5.1–5.2
-
-### [HyperbolicDynamicsAndThermodynamicFormalism](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2441)
-
-*Hyperbolic dynamics and thermodynamic formalism.* Open PR #2441.
-
-Builds the theory of uniformly hyperbolic diffeomorphisms and flows on manifolds: hyperbolic sets and Anosov systems, stable and unstable manifolds, local product structure, expansivity and specification. It joins this to the thermodynamic formalism, proving that a Hölder potential on a basic set has exactly one equilibrium state (the theorems of Bowen and of Bowen and Ruelle), the uniqueness of the measure of maximal entropy, and the description of the SRB measure of a hyperbolic attractor of a flow.
-
-- [#91 Anosov flow](census/091.md): §7.2 (`IsFlowHyperbolicSet`, Anosov flows), §§7.3–7.6, Layer 8
-- [#96 Equilibrium state (measure) of a Hölder potential](census/096.md): §10.3
-- Also cited in the evidence for [#32 The spaces $C^k(M)$ and $C^{k,\alpha}(M)$ on a compact manifold](census/032.md), [#97 Measure of maximal entropy](census/097.md).
 
 ### [IgusaVarietiesAndTorsionConcentrationPartII](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2439)
 
@@ -1846,17 +1944,6 @@ Specializes the semi-Riemannian foundations to Lorentzian geometry: Lorentzian s
 - [#51 Null (characteristic) hypersurface of a Lorentzian manifold](census/051.md): §1.3, §4.2 (optical functions), §4.3 (null generators)
 - Also cited in the evidence for [#49 Second fundamental form, principal curvatures and mean curvature of a hypersurface](census/049.md).
 
-### [MappingClassGroupsAndCanonicalRepresentations](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2266)
-
-*Mapping class groups and canonical representations of surface groups.* Open PR #2266.
-
-Builds the theory behind the theorem of Landesman and Litt: a representation of the fundamental group of a punctured surface of genus g, of rank r with r² < g + 1, whose conjugacy class has finite orbit under the mapping class group has finite image. It develops pure mapping class groups acting on surface groups, representation schemes, versal families of pointed curves, and the Hodge theory of unitary local systems on families of punctured curves.
-
-- [#58 MCG-finite representation of a surface group](census/058.md): §2.1 (MCG-finite, with the `Mod(g, n)` orbit form and base-point independence), §0.2 (PMod, its action on π₁, Dehn–Nielsen–Baer)
-- [#59 Mapping class group of a punctured surface](census/059.md): §0.2 (PMod)
-- [#61 Outer action of the mapping class group on the fundamental group](census/061.md): §§0.1–0.2 (based and outer action of PMod)
-- Also cited in the evidence for [#54 Character variety of a surface group in a real reductive group](census/054.md).
-
 ### [ModularityAndLanglandsExtensionsPartII](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2449)
 
 *Modularity and Langlands extensions, part II: the proof of symmetric power functoriality.* Open PR #2449.
@@ -1865,23 +1952,6 @@ Carries out the proof of symmetric power functoriality for holomorphic modular f
 
 - [#72 CM automorphic representation](census/072.md): §14.5
 - Also cited in the evidence for [#82 The quasi-split unitary group of a self-dual hermitian lattice](census/082.md), [#86 Symmetric power of a Weil--Deligne representation](census/086.md), [#88 Weak functorial transfer to $\mathrm{GL}_N$](census/088.md).
-
-### [MordellLawrenceVenkateshPartII](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2461)
-
-*The Mordell conjecture after Lawrence and Venkatesh, part II.* Open PR #2461.
-
-Develops the higher-dimensional form of the Lawrence–Venkatesh method, which bounds integral points of a family through p-adic period maps and the Galois representations of its fibres. Its applications are the non-density of integral points on the parameter spaces of smooth projective hypersurfaces of large dimension and degree, and the finiteness, up to translation, of smooth hypersurfaces in a fixed ample class with good reduction in an abelian variety of dimension at least two, with explicit exceptional degrees in dimension three.
-
-- [#78 Good reduction of a hypersurface in an abelian variety](census/078.md): §10.1
-- Also cited in the evidence for [#13 Mumford--Tate group of a rational Hodge structure](census/013.md), [#23 Hodge-generic abelian variety](census/023.md).
-
-### [NonabelianLevelStructures](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2273)
-
-*Nonabelian level structures on elliptic curves.* Open PR #2273.
-
-Develops Chen's theory of moduli of elliptic curves with level structure by a finite group G, given by connected G-torsors over punctured elliptic curves: ramification of the level covers, their functoriality, the classification of cusps by finite group data, and cusp automorphism groups. Main results are Chen's combinatorial congruence, a divisibility for orbits of outer automorphisms of the rank-two free group on generating pairs of G, its consequence for nonabelian finite simple groups, and the geometry and noncongruence of the Markoff level curves of trace −2.
-
-- Also cited in the evidence for [#54 Character variety of a surface group in a real reductive group](census/054.md), [#61 Outer action of the mapping class group on the fundamental group](census/061.md).
 
 ### [PELModuliPartII](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2453)
 
@@ -1939,22 +2009,6 @@ Builds Gelfand analytic geometry over ℚₚ, with Berkovich spectra, Gelfand st
 
 - Also cited in the evidence for [#81 The prismatic site and prismatic cohomology](census/081.md).
 
-### [RefinedTraceMethods](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1493)
-
-*Refined trace methods.* Open PR #1493.
-
-Builds cyclic and cyclotomic refinements of Hochschild homology, the cyclotomic trace from K-theory, and the arithmetic filtrations on topological Hochschild homology and its variants. Its comparisons identify these filtrations with prismatic and syntomic cohomology and with q-Hodge complexes.
-
-- Also cited in the evidence for [#10 Hochschild--Kostant--Rosenberg antisymmetrisation map](census/010.md).
-
-### [SchattenClassesAndSchurMultipliers](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2421)
-
-*Schatten classes and Schur multipliers.* Open PR #2421.
-
-Builds Schur multipliers on the Schatten classes of L²(Ω, μ) for a σ-finite measure space, from the kernels of Hilbert–Schmidt operators, with their norms and completely bounded norms. Main results include the Grothendieck–Haagerup characterisation, the theorem of Lafforgue and de la Salle that the norm and the completely bounded norm agree on atomless spaces, transference between Fourier and Schur multipliers on ℝⁿ, and the Hörmander–Mikhlin–Schur multiplier theorem.
-
-- [#46 Schur multiplier on Schatten classes](census/046.md): §2.1 (HS kernel isomorphism), §3.1 (`S_M`), §3.3 (`S_p` norm), §1.4, §3.5 (cb norm)
-
 ### [SchemeAndStackFoundationsPartII](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2272)
 
 *Scheme and stack foundations, Part II: flat cohomology.* Open PR #2272.
@@ -1962,45 +2016,6 @@ Builds Schur multipliers on the Schatten classes of L²(Ω, μ) for a σ-finite 
 Develops flat cohomology with coefficients in commutative finite locally free group schemes over complete and henselian bases, after Česnavičius–Scholze and Bouthier–Česnavičius. Main results are continuity of flat cohomology over derived complete animated rings with its comparison to ordinary quotients, invariance over henselian pairs, algebraization over topological rings and on punctured spectra, discreteness of completely flat perfectoid modules, and adically faithfully flat descent with supports.
 
 - Also cited in the evidence for [#21 Fppf cohomology with supports in a closed subset](census/021.md).
-
-### [SchrodingerOperatorsAndSpectralTypes](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2424)
-
-*Schrödinger operators and spectral types.* Open PR #2424.
-
-Defines the absolutely continuous, singular continuous and pure point spectra of a self-adjoint operator and proves criteria for them, including the Kato–Rosenblum theorem on trace-class perturbations. It constructs the self-adjoint Laplace–Beltrami operator of a complete Riemannian manifold (the theorem of Gaffney, Chernoff and Strichartz) with its basic spectral properties, and the Schrödinger operators −Δ + V with bounded real potential on L²(ℝᵈ), with their self-adjointness, cores and essential spectrum.
-
-- [#35 Absolutely continuous spectrum of a self-adjoint operator](census/035.md): §§1.2–1.5
-- [#40 The Laplace–Beltrami operator on $L^2$ of a complete Riemannian manifold](census/040.md): §§3.2–3.7 (Gaffney–Chernoff–Strichartz, spectral vocabulary), §3.10 (`[1/4, ∞) ⊆ σ_ess` at a cusp)
-- [#45 Schrödinger operator $-\Delta+V$ on $L^2(\mathbb{R}^d)$](census/045.md): §4.4
-
-### [SemiRiemannianFoundations](https://github.com/TauCetiProject/TauCetiRoadmap/pull/3176)
-
-*Semi-Riemannian foundations.* Open PR #3176.
-
-Develops scalar products and metrics of every signature and of limited regularity, local bundle connections and curvature, one geodesic flow across regularities with its exponential map and Gauss lemmas, the geometry of nondegenerate immersions, and Jacobi fields with variation theory. Main results are the existence and uniqueness of the Levi-Civita connection of a strong nondegenerate metric on a Banach manifold, the maximal geodesic flow of a connection with locally Lipschitz coefficients, and the regularity of the squared distance function in normal neighbourhoods of a C^{1,1} metric.
-
-- [#50 Lorentzian manifold, time orientation and spacetime](census/050.md): §§2.2–2.3, 2.7 (metrics of limited regularity, extensions)
-- [#51 Null (characteristic) hypersurface of a Lorentzian manifold](census/051.md): §1.2
-- Also cited in the evidence for [#33 Domain of dependence and development of initial data for the compressible Euler equations](census/033.md), [#49 Second fundamental form, principal curvatures and mean curvature of a hypersurface](census/049.md).
-
-### [ShimuraVarietiesPartII](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2463)
-
-*Shimura varieties, Part II: integral models and common Frobenius classes.* Open PR #2463.
-
-Constructs integral models of Hodge-type Shimura varieties with parahoric level, with canonical étale and crystalline tensors and local model diagrams, and descends them to all abelian-type Shimura varieties for p > 2, ramified primes included. On the special fibre it develops Newton strata, the μ-ordinary locus and isogeny groups of points, proving density of the ordinary locus. The main result is Kisin and Zhou's theorem, under their hypotheses, that the ℓ-adic Frobenius classes at a point of the special fibre come from one rational conjugacy class.
-
-- Also cited in the evidence for [#13 Mumford--Tate group of a rational Hodge structure](census/013.md), [#23 Hodge-generic abelian variety](census/023.md), [#89 $\ell$-adic Galois representation with values in the Mumford--Tate group](census/089.md).
-
-### [SurfaceGroupCharacterVarieties](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2430)
-
-*Surface group character varieties.* Open PR #2430.
-
-Constructs the outer action of the mapping class group of a punctured surface on its fundamental group, the representation scheme of a finitely generated group, and the character variety of such a group in a real reductive group, the space of reductive representations modulo conjugation. Main results are that the character variety is Hausdorff, locally compact and second countable, that for complex groups it is homeomorphic to the complex points of the affine quotient, and that the mapping class group acts on it by homeomorphisms.
-
-- [#54 Character variety of a surface group in a real reductive group](census/054.md): §§4.3, 5.2, 6.1, 6.7, 7.1
-- [#58 MCG-finite representation of a surface group](census/058.md): §3.5
-- [#59 Mapping class group of a punctured surface](census/059.md): §§2.2–2.3 (extension over punctures, `Sym(P)`)
-- [#61 Outer action of the mapping class group on the fundamental group](census/061.md): §§1.3, 3.1–3.3, 3.5 (`Ψ_x : Mod^±(X) → Out(π₁)`)
 
 ### [SurfaceTopology](https://github.com/TauCetiProject/TauCetiRoadmap/pull/271)
 
@@ -2010,55 +2025,10 @@ Develops finite presentations of compact surfaces by triangulations and by gener
 
 - Also cited in the evidence for [#59 Mapping class group of a punctured surface](census/059.md).
 
-### [SymmetricHyperbolicSystems](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2246)
-
-*Linear symmetric hyperbolic systems.* Open PR #2246.
-
-Develops the classical theory of linear first-order systems on ℝ × ℝⁿ that are symmetric hyperbolic in the sense of Friedrichs, by Friedrichs' energy method and his finite difference scheme, without Fourier analysis or Sobolev spaces. For smooth coefficients with bounded derivatives and smooth compactly supported data, main results are existence of a C¹ solution of the Cauchy problem, uniqueness with a domain of dependence and explicit propagation speed, the L² energy estimate, and convergence of the scheme under the Courant–Friedrichs–Lewy condition.
-
-- [#33 Domain of dependence and development of initial data for the compressible Euler equations](census/033.md)
-
-### [VirtualFundamentalClassPartII](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2446)
-
-*Virtual fundamental classes, part II: integral and non-separated Chow theory of Deligne–Mumford stacks and virtual classes over general bases.* Open PR #2446.
-
-Extends the Chow theory of Deligne–Mumford stacks to integral coefficients and to stacks that need not be separated, with the intersection ring of a smooth stack, the comparison with the moduli space, and the degree of the residual gerbe at a closed point. It defines the virtual class without the resolution property, proves deformation invariance of virtual counts, and constructs the perfect obstruction theory of spaces of maps from curves.
-
-- [#16 Rational Chow groups of a Deligne--Mumford stack and the degree of zero-cycles](census/016.md): §§1.0, 2.2, 5.2, 5.4
-- [#27 Perfect obstruction theory and virtual fundamental class](census/027.md): Layer 9 (ownership unresolved); §6.2
-- Also cited in the evidence for [#24 Moduli stack of stable maps $\overline{\mathcal{M}}_{g,n}(X,\beta)$](census/024.md), [#29 Residual gerbe at a point of an algebraic stack](census/029.md).
-
 
 ## Other cited PRs
 
 Pull requests that the census cites and that add no roadmap folder of their own.
-
-### [#2489](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2489)
-
-*SchemeAndStackFoundations: cohomologically affine morphisms.* Extends the merged roadmap SchemeAndStackFoundations with a section on cohomologically affine morphisms of algebraic stacks (quasi-compact, quasi-separated, with exact quasi-coherent pushforward) and linearly reductive group schemes over a base, with flat base change, Serre's affineness criterion and the comparison with complete reducibility of comodules over a field; it adds no roadmap.
-
-- [#17 Cohomologically affine morphisms of algebraic stacks](census/017.md): §1.22a (`Stacks.IsCohomologicallyAffine`, `Groups.IsLinearlyReductive`)
-- Also cited in the evidence for [#28 Points of an algebraic stack](census/028.md).
-
-### [#2490](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2490)
-
-*GeometricCurrents: Lipschitz chains in metric spaces, mass and filling volume.* Extends the merged roadmap GeometricCurrents, on integral currents and minimizing hypersurfaces in Riemannian manifolds, with Lipschitz singular chains in an arbitrary metric space, the mass of a chain measured with Hausdorff measure counted with multiplicity, the area formula on Riemannian manifolds, and the filling volume of a cycle and the filling volume function of a space.
-
-- [#57 Lipschitz singular chains and their mass](census/057.md)
-
-### [#2491](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2491)
-
-*MinimalSurfaces: stability across a singular set and strict stability.* Extends the merged roadmap RiemannianGeometry/MinimalSurfaces with item 7.8: stability and weighted strict stability of a smooth hypersurface tested by ambient functions that cross the singular set of its closure, the reduction of strict stability to a weighted Hardy-type inequality, and the criterion that a minimal cone is strictly stable exactly when the lowest eigenvalue of its link satisfies λ₁ + ((n−2)/2)² > 0, following Simon's papers on stable minimal hypersurfaces with prescribed singular sets.
-
-- [#65 Strict stability of a minimal cone/hypersurface (Simon's inequality)](census/065.md)
-- Also cited in the evidence for [#52 Minimal hypersurface in a Riemannian manifold](census/052.md), [#53 Stationary varifold](census/053.md).
-
-### [#2529](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2529)
-
-*AnalyticStableMaps: the normal Cauchy–Riemann operator.* Extends the merged roadmap AnalyticStableMaps, on moduli spaces of stable pseudoholomorphic maps, with the generalized tangent and normal bundles of a nonconstant closed pseudoholomorphic curve through its critical points, the normal Cauchy–Riemann operator with its Fredholm theory and index, its behaviour under branched covers, and Wendl's notion of a super-rigid curve.
-
-- [#60 Normal Cauchy–Riemann operator of a J-holomorphic curve](census/060.md)
-- Also cited in the evidence for [#56 Linearized Cauchy–Riemann operator at a J-holomorphic curve](census/056.md).
 
 ### [#2531](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2531)
 

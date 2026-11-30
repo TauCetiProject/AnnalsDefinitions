@@ -85,7 +85,7 @@ Builds continuous nonabelian cohomology and path torsors for étale fundamental 
 ## AnalyticStableMaps
 Title: Analytic stable maps and their implicit atlases
 
-Constructs the analytic moduli theory of stable pseudoholomorphic maps from nodal curves to a closed symplectic manifold with a tame almost complex structure. It covers the linearized operator and its index, the factorisation of a closed curve through a simple one, transversality for generic almost complex structures, Gromov compactness in every genus, gluing, and implicit atlases on the moduli spaces.
+Constructs the analytic moduli theory of stable pseudoholomorphic maps from nodal curves to a closed symplectic manifold with a tame almost complex structure. It covers the linearized operator and its index, the factorisation of a closed curve through a simple one, transversality for generic almost complex structures, Gromov compactness in every genus, gluing, and implicit atlases on the moduli spaces. It develops the generalized tangent and normal bundles across critical points, the normal Cauchy–Riemann operator with its Fredholm index, its behaviour under branched covers, and super-rigidity.
 
 ## ArakelovGeometryAndAbelianHeights
 Title: Arakelov geometry and heights of abelian varieties
@@ -482,7 +482,7 @@ Builds perimeter with respect to a positive density on Euclidean space, clusters
 ## GeometricCurrents
 Title: Integral currents, geometric homology and minimizing hypersurfaces
 
-Builds currents on Riemannian manifolds: mass, integer-rectifiable and integral currents, boundary, pushforward and slicing, and the homology of integral currents with its comparison to singular homology. It then proves deformation and compactness theorems, treats the Plateau problem and mass minimisation in a homology class, and proves interior regularity of area-minimising hypersurfaces in ambient dimension at most seven.
+Builds currents on Riemannian manifolds: mass, integer-rectifiable and integral currents, boundary, pushforward and slicing, and the homology of integral currents with its comparison to singular homology. It then proves deformation and compactness theorems, treats the Plateau problem and mass minimisation in a homology class, and proves interior regularity of area-minimising hypersurfaces in ambient dimension at most seven. The Lipschitz singular chain theory includes Hausdorff mass with multiplicity and filling volume on extended metric spaces.
 
 ## GeometricMeasureTheory
 Title: Geometric measure theory: rectifiability, BV, and finite perimeter
@@ -534,7 +534,6 @@ Develops finite group actions on compact Riemann surfaces of genus at least two 
 
 ## HardSphereDynamicsAndKineticLimits
 Title: Hard-sphere dynamics and kinetic limits
-PR: #2448
 
 Builds the dynamics of finitely many hard spheres in Euclidean space or on a flat torus: elastic collisions, trajectories and, by Alexander's theorem, a measure-preserving flow defined off a null set. On this flow it develops the Liouville equation, marginals and correlation functions, equilibrium ensembles and the Boltzmann collision operator; Lanford's theorem on the Boltzmann–Grad limit is stated, and its law-of-large-numbers consequence is proved.
 
@@ -574,13 +573,11 @@ Builds Hochschild homology and cohomology of an associative algebra over a commu
 
 ## HolderMapsBetweenManifolds
 Title: Hölder maps between manifolds and Hölder diffeomorphism groups
-PR: #3015
 
 Defines maps of class C^{k,α} between smooth manifolds, possibly with boundary and corners, by the Hölder regularity of their coordinate representatives, and proves that the class does not depend on the charts, is closed under composition and has tangent maps one order lower. It builds the group of C^{k,α} diffeomorphisms with its inverse function theorems and topologies, showing that the C^{k,α} topology does not make it a topological group while the topology of convergence in every lower Hölder exponent does. On a compact manifold it develops the Banach spaces C^{k,α}(M), their inclusions, the comparison with Hölder continuity for a Riemannian distance, pullback and smoothing.
 
 ## HyperbolicDynamicsAndThermodynamicFormalism
 Title: Hyperbolic dynamics and thermodynamic formalism
-PR: #2441
 
 Builds the theory of uniformly hyperbolic diffeomorphisms and flows on manifolds: hyperbolic sets and Anosov systems, stable and unstable manifolds, local product structure, expansivity and specification. It joins this to the thermodynamic formalism, proving that a Hölder potential on a basic set has exactly one equilibrium state (the theorems of Bowen and of Bowen and Ruelle), the uniqueness of the measure of maximal entropy, and the description of the SRB measure of a hyperbolic attractor of a flow.
 
@@ -760,7 +757,6 @@ Proves Faltings's theorem, that a curve of genus at least two over a number fiel
 
 ## MordellLawrenceVenkateshPartII
 Title: The Mordell conjecture after Lawrence and Venkatesh, part II
-PR: #2461
 
 Develops the higher-dimensional form of the Lawrence–Venkatesh method, which bounds integral points of a family through p-adic period maps and the Galois representations of its fibres. Its applications are the non-density of integral points on the parameter spaces of smooth projective hypersurfaces of large dimension and degree, and the finiteness, up to translation, of smooth hypersurfaces in a fixed ample class with good reduction in an abelian variety of dimension at least two, with explicit exceptional degrees in dimension three.
 
@@ -984,7 +980,6 @@ Studies semisimple conjugacy classes and maximal tori of reductive groups over n
 
 ## RefinedTraceMethods
 Title: Refined trace methods
-PR: #1493
 
 Builds cyclic and cyclotomic refinements of Hochschild homology, the cyclotomic trace from K-theory, and the arithmetic filtrations on topological Hochschild homology and its variants. Its comparisons identify these filtrations with prismatic and syntomic cohomology and with q-Hodge complexes.
 
@@ -1031,7 +1026,7 @@ Develops Riemannian geometry from curvature onwards: Jacobi fields and index for
 ## RiemannianGeometry/MinimalSurfaces
 Title: Minimal surfaces
 
-Develops the theory of smooth minimal hypersurfaces in Riemannian manifolds and of minimal surfaces in three-manifolds. Main results include the half-space theorem, ε-regularity and local compactness, the Morse index and stability, the curvature estimate for stable surfaces, removable singularities, Frankel's theorem and the Choi–Schoen compactness theorem.
+Develops the theory of smooth minimal hypersurfaces in Riemannian manifolds and of minimal surfaces in three-manifolds. Main results include the half-space theorem, ε-regularity and local compactness, the Morse index and stability, the curvature estimate for stable surfaces, removable singularities, Frankel's theorem and the Choi–Schoen compactness theorem. Weighted strict stability uses ambient test functions across the singular set. The cone criterion uses the link eigenvalue and the sharp radial Hardy inequality.
 
 ## RiemannianManifoldsWithConvexBoundary
 Title: Riemannian manifolds with convex boundary
@@ -1046,14 +1041,13 @@ Develops Sato–Tate groups as closed subgroups of unitary groups satisfying the
 
 ## SchattenClassesAndSchurMultipliers
 Title: Schatten classes and Schur multipliers
-PR: #2421
 
 Builds Schur multipliers on the Schatten classes of L²(Ω, μ) for a σ-finite measure space, from the kernels of Hilbert–Schmidt operators, with their norms and completely bounded norms. Main results include the Grothendieck–Haagerup characterisation, the theorem of Lafforgue and de la Salle that the norm and the completely bounded norm agree on atomless spaces, transference between Fourier and Schur multipliers on ℝⁿ, and the Hörmander–Mikhlin–Schur multiplier theorem.
 
 ## SchemeAndStackFoundations
 Title: Scheme, stack, cohomology and intersection foundations
 
-Collects the general algebraic geometry on which arithmetic geometry rests. It covers descent, algebraic spaces, torsors and algebraic stacks, and cohomology on the Zariski, étale, fppf and pro-étale sites with coherent duality. It also treats curves, divisors and Picard functors, deformation theory, formal schemes and alterations, and Chow groups with Chern classes and Riemann–Roch.
+Collects the general algebraic geometry on which arithmetic geometry rests. It covers descent, algebraic spaces, torsors and algebraic stacks, and cohomology on the Zariski, étale, fppf and pro-étale sites with coherent duality. It also treats curves, divisors and Picard functors, deformation theory, formal schemes and alterations, and Chow groups with Chern classes and Riemann–Roch. Its cohomological-affineness section gives flat base change for quasi-coherent pushforward, Serre’s affineness criterion and linearly reductive group schemes over a base.
 
 ## SchemeAndStackFoundationsPartII
 Title: Scheme and stack foundations, Part II: flat cohomology
@@ -1063,7 +1057,6 @@ Develops flat cohomology with coefficients in commutative finite locally free gr
 
 ## SchrodingerOperatorsAndSpectralTypes
 Title: Schrödinger operators and spectral types
-PR: #2424
 
 Defines the absolutely continuous, singular continuous and pure point spectra of a self-adjoint operator and proves criteria for them, including the Kato–Rosenblum theorem on trace-class perturbations. It constructs the self-adjoint Laplace–Beltrami operator of a complete Riemannian manifold (the theorem of Gaffney, Chernoff and Strichartz) with its basic spectral properties, and the Schrödinger operators −Δ + V with bounded real potential on L²(ℝᵈ), with their self-adjointness, cores and essential spectrum.
 
@@ -1074,7 +1067,6 @@ Builds Selmer groups and Selmer complexes for p-adic Galois representations, com
 
 ## SemiRiemannianFoundations
 Title: Semi-Riemannian foundations
-PR: #3176
 
 Develops scalar products and metrics of every signature and of limited regularity, local bundle connections and curvature, one geodesic flow across regularities with its exponential map and Gauss lemmas, the geometry of nondegenerate immersions, and Jacobi fields with variation theory. Main results are the existence and uniqueness of the Levi-Civita connection of a strong nondegenerate metric on a Banach manifold, the maximal geodesic flow of a connection with locally Lipschitz coefficients, and the regularity of the squared distance function in normal neighbourhoods of a C^{1,1} metric.
 
@@ -1106,7 +1098,6 @@ Constructs complex Shimura varieties as towers of arithmetic quotients of hermit
 
 ## ShimuraVarietiesPartII
 Title: Shimura varieties, Part II: integral models and common Frobenius classes
-PR: #2463
 
 Constructs integral models of Hodge-type Shimura varieties with parahoric level, with canonical étale and crystalline tensors and local model diagrams, and descends them to all abelian-type Shimura varieties for p > 2, ramified primes included. On the special fibre it develops Newton strata, the μ-ordinary locus and isogeny groups of points, proving density of the ordinary locus. The main result is Kisin and Zhou's theorem, under their hypotheses, that the ℓ-adic Frobenius classes at a point of the special fibre come from one rational conjugacy class.
 
@@ -1158,7 +1149,6 @@ Develops the local structure of an algebraic stack at a point, in the convention
 
 ## SurfaceGroupCharacterVarieties
 Title: Surface group character varieties
-PR: #2430
 
 Constructs the outer action of the mapping class group of a punctured surface on its fundamental group, the representation scheme of a finitely generated group, and the character variety of such a group in a real reductive group, the space of reductive representations modulo conjugation. Main results are that the character variety is Hausdorff, locally compact and second countable, that for complex groups it is homeomorphic to the complex points of the affine quotient, and that the mapping class group acts on it by homeomorphisms.
 
@@ -1170,7 +1160,6 @@ Develops finite presentations of compact surfaces by triangulations and by gener
 
 ## SymmetricHyperbolicSystems
 Title: Linear symmetric hyperbolic systems
-PR: #2246
 
 Develops the classical theory of linear first-order systems on ℝ × ℝⁿ that are symmetric hyperbolic in the sense of Friedrichs, by Friedrichs' energy method and his finite difference scheme, without Fourier analysis or Sobolev spaces. For smooth coefficients with bounded derivatives and smooth compactly supported data, main results are existence of a C¹ solution of the Cauchy problem, uniqueness with a domain of dependence and explicit propagation speed, the L² energy estimate, and convergence of the scheme under the Courant–Friedrichs–Lewy condition.
 
@@ -1217,7 +1206,6 @@ Carries out the construction of Behrend and Fantechi: the intrinsic normal cone 
 
 ## VirtualFundamentalClassPartII
 Title: Virtual fundamental classes, part II: integral and non-separated Chow theory of Deligne–Mumford stacks and virtual classes over general bases
-PR: #2446
 
 Extends the Chow theory of Deligne–Mumford stacks to integral coefficients and to stacks that need not be separated, with the intersection ring of a smooth stack, the comparison with the moduli space, and the degree of the residual gerbe at a closed point. It defines the virtual class without the resolution property, proves deformation invariance of virtual counts, and constructs the perfect obstruction theory of spaces of maps from curves.
 
@@ -1240,26 +1228,6 @@ Relates point counts over finite fields to the zeta function and its cohomologic
 Title: Yang–Mills connections on Euclidean space and the caloric gauge
 
 Develops connections on Euclidean space with values in a compact Lie group at critical regularity: Sobolev gauge transformations, Uhlenbeck's Coulomb gauge, the good global gauge theorem, and the topological class and instanton number of a finite-energy connection. It then treats harmonic Yang–Mills connections on ℝ⁴ (energy gap and ground state), the Yang–Mills heat flow, and the caloric gauge of Oh and Tataru, ending with the theorem that the caloric connections form a C¹ submanifold of a Banach space.
-
-## #2489
-Title: SchemeAndStackFoundations: cohomologically affine morphisms
-
-Extends the merged roadmap SchemeAndStackFoundations with a section on cohomologically affine morphisms of algebraic stacks (quasi-compact, quasi-separated, with exact quasi-coherent pushforward) and linearly reductive group schemes over a base, with flat base change, Serre's affineness criterion and the comparison with complete reducibility of comodules over a field; it adds no roadmap.
-
-## #2490
-Title: GeometricCurrents: Lipschitz chains in metric spaces, mass and filling volume
-
-Extends the merged roadmap GeometricCurrents, on integral currents and minimizing hypersurfaces in Riemannian manifolds, with Lipschitz singular chains in an arbitrary metric space, the mass of a chain measured with Hausdorff measure counted with multiplicity, the area formula on Riemannian manifolds, and the filling volume of a cycle and the filling volume function of a space.
-
-## #2491
-Title: MinimalSurfaces: stability across a singular set and strict stability
-
-Extends the merged roadmap RiemannianGeometry/MinimalSurfaces with item 7.8: stability and weighted strict stability of a smooth hypersurface tested by ambient functions that cross the singular set of its closure, the reduction of strict stability to a weighted Hardy-type inequality, and the criterion that a minimal cone is strictly stable exactly when the lowest eigenvalue of its link satisfies λ₁ + ((n−2)/2)² > 0, following Simon's papers on stable minimal hypersurfaces with prescribed singular sets.
-
-## #2529
-Title: AnalyticStableMaps: the normal Cauchy–Riemann operator
-
-Extends the merged roadmap AnalyticStableMaps, on moduli spaces of stable pseudoholomorphic maps, with the generalized tangent and normal bundles of a nonconstant closed pseudoholomorphic curve through its critical points, the normal Cauchy–Riemann operator with its Fredholm theory and index, its behaviour under branched covers, and Wendl's notion of a super-rigid curve.
 
 ## #2531
 Title: SchemeAndStackFoundations: quasi-affine descent, quasi-finite spaces and fppf cohomology with supports
