@@ -25,7 +25,7 @@ Papers are grouped by the least-advanced status among their listed definitions a
 
 ## Bottleneck: partly in code
 
-25 papers.
+26 papers.
 
 - <a id="202019114"></a>**[2020·191(1)·4]** Minimal surfaces and the Allen--Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates, Chodosh, Mantoulidis. https://doi.org/10.4007/annals.2020.191.1.4  
   #49 Second fundamental form, principal curvatures and mean curvature of a hypersurface (Partly in code), #52 Minimal hypersurface in a Riemannian manifold (Partly in code)
@@ -63,6 +63,8 @@ Papers are grouped by the least-advanced status among their listed definitions a
   #39 Hard sphere dynamics on the torus (Partly in code)
 - <a id="202419924"></a>**[2024·199(2)·4]** Pointwise convergence of the non-linear Fourier transform, Poltoratski. https://doi.org/10.4007/annals.2024.199.2.4  
   #43 SU(1,1) non-linear Fourier transform of an $L^2$ function on the half-line (Partly in code), #44 Scattering functions of a real Dirac system (In Tau Ceti)
+- <a id="202419926"></a>**[2024·199(2)·6]** Canonical representations of surface groups, Landesman, Litt. https://doi.org/10.4007/annals.2024.199.2.6  
+  #58 MCG-finite representation of a surface group (Partly in code), #59 Mapping class group of a punctured surface (In Tau Ceti), #61 Outer action of the mapping class group on the fundamental group (Partly in code)
 - <a id="202419935"></a>**[2024·199(3)·5]** Exponential mixing implies Bernoulli, Dolgopyat, Kanigowski, Rodriguez Hertz. https://doi.org/10.4007/annals.2024.199.3.5  
   #32 The spaces $C^k(M)$ and $C^{k,\alpha}(M)$ on a compact manifold (Partly in code)
 - <a id="202520111"></a>**[2025·201(1)·1]** Grid diagrams and Heegaard Floer invariants, Manolescu, Ozsváth, Thurston. https://doi.org/10.4007/annals.2025.201.1.1  
@@ -74,13 +76,13 @@ Papers are grouped by the least-advanced status among their listed definitions a
 - <a id="202520221"></a>**[2025·202(2)·1]** The interior of dynamical vacuum black holes I: The $C^0$-stability of the Kerr Cauchy horizon, Dafermos, Luk. https://doi.org/10.4007/annals.2025.202.2.1  
   #50 Lorentzian manifold, time orientation and spacetime (Partly in code)
 - <a id="202620314"></a>**[2026·203(1)·4]** Symmetric power functoriality for Hilbert modular forms, Newton, Thorne. https://doi.org/10.4007/annals.2026.203.1.4  
-  #7 Discrete series representations of $\mathrm{GL}_2(\mathbb{R})$ (Partly in code), #67 Local components of an automorphic representation (restricted tensor product) (Partly in code), #72 CM automorphic representation (Partly in code), #86 Symmetric power of a Weil--Deligne representation (Partly in code)
+  #7 Discrete series representations of $\mathrm{GL}_2(\mathbb{R})$ (Partly in code), #67 Local components of an automorphic representation (restricted tensor product) (Partly in code), #72 CM automorphic representation (Partly in code), #86 Symmetric power of a Weil--Deligne representation (In Tau Ceti)
 - <a id="202620333"></a>**[2026·203(3)·3]** Quantum variance on quaternion algebras, III, Nelson. https://doi.org/10.4007/annals.2026.203.3.3  
   #5 Infinitesimal character (and Casimir eigenvalue) of a representation of a real reductive group (Partly in code), #7 Discrete series representations of $\mathrm{GL}_2(\mathbb{R})$ (Partly in code)
 
 ## Bottleneck: merged roadmap
 
-34 papers.
+33 papers.
 
 - <a id="202019121"></a>**[2020·191(2)·1]** A converse to a theorem of Gross, Zagier, and Kolyvagin, Skinner. https://doi.org/10.4007/annals.2020.191.2.1  
   #67 Local components of an automorphic representation (restricted tensor product) (Partly in code), #69 Galois representation attached to a cuspidal Hecke eigenform (Merged roadmap), #71 Abelian variety $A_f$ attached to a weight-2 newform (Merged roadmap), #76 The cuspidal automorphic representation $\pi_f$ attached to a newform (Merged roadmap), #87 Tate--Shafarevich group of an abelian variety over a number field (Merged roadmap)
@@ -97,7 +99,7 @@ Papers are grouped by the least-advanced status among their listed definitions a
   #8 Glauberman correspondence (Merged roadmap)
 - <a id="202019221"></a>**[2020·192(2)·1]** Subalgebras of simple AF-algebras, Schafhauser. https://doi.org/10.4007/annals.2020.192.2.1  
   #36 Amenable trace on a C\*-algebra (In Tau Ceti)  
-  Extra notions: the UCT (Merged roadmap; OperatorKTheory K8.3, with its early K-theory layers partly in code and its cone and suspension inputs in open Tau Ceti PR https://github.com/TauCetiProject/TauCeti/pull/41355); exact C\*-algebras and AF algebras in code ([census 036](census/036.md)).
+  Extra notions: the UCT (Merged roadmap; OperatorKTheory K8.3, with its early K-theory layers partly in code and its cone and suspension inputs, Bott map and KK-groups not in code); exact C\*-algebras and AF algebras in code ([census 036](census/036.md)).
 - <a id="202119334"></a>**[2021·193(3)·4]** Arithmeticity, superrigidity, and totally geodesic submanifolds, Bader, Fisher, Miller, Stover. https://doi.org/10.4007/annals.2021.193.3.4  
   #68 Arithmetic lattice in a semisimple Lie group (Partly in code), #79 Minimal parabolic subgroups and the Langlands decomposition (real rank one) (Merged roadmap)
 - <a id="202119415"></a>**[2021·194(1)·5]** Spectral interpretations of dynamical degrees and applications, Dang, Favre. https://doi.org/10.4007/annals.2021.194.1.5  
@@ -120,8 +122,6 @@ Papers are grouped by the least-advanced status among their listed definitions a
   #46 Schur multiplier on Schatten classes (Merged roadmap)
 - <a id="202419921"></a>**[2024·199(2)·1]** On the generic part of the cohomology of non-compact unitary Shimura varieties, Caraiani, Scholze. https://doi.org/10.4007/annals.2024.199.2.1  
   #82 The quasi-split unitary group of a self-dual hermitian lattice (Merged roadmap)
-- <a id="202419926"></a>**[2024·199(2)·6]** Canonical representations of surface groups, Landesman, Litt. https://doi.org/10.4007/annals.2024.199.2.6  
-  #58 MCG-finite representation of a surface group (Merged roadmap), #59 Mapping class group of a punctured surface (In Tau Ceti), #61 Outer action of the mapping class group on the fundamental group (Partly in code)
 - <a id="202420024"></a>**[2024·200(2)·4]** Brauer's Height Zero Conjecture, Malle, Navarro, Schaeffer Fry, Tiep. https://doi.org/10.4007/annals.2024.200.2.4  
   #2 p-block (Brauer block) of a finite group (Partly in code), #3 Defect group of a block (Partly in code), #9 Height zero characters of a block (Merged roadmap)
 - <a id="202420031"></a>**[2024·200(3)·1]** A general Cayley correspondence and higher rank Teichmüller spaces, Bradlow, Collier, García-Prada, Gothen, Oliveira. https://doi.org/10.4007/annals.2024.200.3.1  
