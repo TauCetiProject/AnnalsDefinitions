@@ -6,7 +6,7 @@ Papers are grouped by the least-advanced status among their listed definitions a
 
 ## Bottleneck: in code (all listed definitions and extra notions)
 
-7 papers, all statable now.
+8 papers, all statable now.
 
 - <a id="202019113"></a>**[2020·191(1)·3]** Euclidean triangles have no hot spots, Judge, Mondal. https://doi.org/10.4007/annals.2020.191.1.3  
   #34 Neumann eigenvalues and eigenfunctions of the Laplacian on a bounded domain (In Tau Ceti)
@@ -18,6 +18,8 @@ Papers are grouped by the least-advanced status among their listed definitions a
   #34 Neumann eigenvalues and eigenfunctions of the Laplacian on a bounded domain (In Tau Ceti)
 - <a id="202319814"></a>**[2023·198(1)·4]** On $L^\infty$ estimates for complex Monge-Ampère equations, Guo, Phong, Tong. https://doi.org/10.4007/annals.2023.198.1.4  
   #14 The volume form $\omega^n$ and integration on a compact Kähler (or Hermitian) manifold (In Tau Ceti), #38 Fully nonlinear complex Hessian-type equations on a compact Hermitian manifold (In Tau Ceti)
+- <a id="202419926"></a>**[2024·199(2)·6]** Canonical representations of surface groups, Landesman, Litt. https://doi.org/10.4007/annals.2024.199.2.6  
+  #58 MCG-finite representation of a surface group (In Tau Ceti), #59 Mapping class group of a punctured surface (In Tau Ceti), #61 Outer action of the mapping class group on the fundamental group (In Tau Ceti)
 - <a id="202419934"></a>**[2024·199(3)·4]** Torsion-free abelian groups are Borel complete, Paolini, Shelah. https://doi.org/10.4007/annals.2024.199.3.4  
   #94 Borel complete class of countable structures (In Tau Ceti), #98 Polish space of countable structures $\mathrm{Mod}_L(\omega)$ (In Tau Ceti)
 - <a id="202420016"></a>**[2024·200(1)·6]** On $L^\infty$ estimates for fully non-linear partial differential equations, Guo, Phong. https://doi.org/10.4007/annals.2024.200.1.6  
@@ -25,7 +27,7 @@ Papers are grouped by the least-advanced status among their listed definitions a
 
 ## Bottleneck: partly in code
 
-26 papers.
+25 papers.
 
 - <a id="202019114"></a>**[2020·191(1)·4]** Minimal surfaces and the Allen--Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates, Chodosh, Mantoulidis. https://doi.org/10.4007/annals.2020.191.1.4  
   #49 Second fundamental form, principal curvatures and mean curvature of a hypersurface (Partly in code), #52 Minimal hypersurface in a Riemannian manifold (Partly in code)
@@ -63,8 +65,6 @@ Papers are grouped by the least-advanced status among their listed definitions a
   #39 Hard sphere dynamics on the torus (Partly in code)
 - <a id="202419924"></a>**[2024·199(2)·4]** Pointwise convergence of the non-linear Fourier transform, Poltoratski. https://doi.org/10.4007/annals.2024.199.2.4  
   #43 SU(1,1) non-linear Fourier transform of an $L^2$ function on the half-line (Partly in code), #44 Scattering functions of a real Dirac system (In Tau Ceti)
-- <a id="202419926"></a>**[2024·199(2)·6]** Canonical representations of surface groups, Landesman, Litt. https://doi.org/10.4007/annals.2024.199.2.6  
-  #58 MCG-finite representation of a surface group (Partly in code), #59 Mapping class group of a punctured surface (In Tau Ceti), #61 Outer action of the mapping class group on the fundamental group (Partly in code)
 - <a id="202419935"></a>**[2024·199(3)·5]** Exponential mixing implies Bernoulli, Dolgopyat, Kanigowski, Rodriguez Hertz. https://doi.org/10.4007/annals.2024.199.3.5  
   #32 The spaces $C^k(M)$ and $C^{k,\alpha}(M)$ on a compact manifold (Partly in code)
 - <a id="202520111"></a>**[2025·201(1)·1]** Grid diagrams and Heegaard Floer invariants, Manolescu, Ozsváth, Thurston. https://doi.org/10.4007/annals.2025.201.1.1  
