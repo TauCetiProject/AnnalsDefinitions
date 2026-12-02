@@ -99,7 +99,7 @@ Papers are grouped by the least-advanced status among their listed definitions a
   #8 Glauberman correspondence (Merged roadmap)
 - <a id="202019221"></a>**[2020·192(2)·1]** Subalgebras of simple AF-algebras, Schafhauser. https://doi.org/10.4007/annals.2020.192.2.1  
   #36 Amenable trace on a C\*-algebra (In Tau Ceti)  
-  Extra notions: the UCT (Merged roadmap; OperatorKTheory K8.3, with its early K-theory layers partly in code and its cone and suspension inputs, Bott map and KK-groups not in code); exact C\*-algebras and AF algebras in code ([census 036](census/036.md)).
+  Extra notions: the UCT (Merged roadmap; OperatorKTheory K8.3, with its early K-theory layers partly in code, its cone and suspension in an open Tau Ceti PR, and the Bott map and the KK-theory of K5–K6 not started); exact C\*-algebras and AF algebras in code ([census 036](census/036.md)).
 - <a id="202119334"></a>**[2021·193(3)·4]** Arithmeticity, superrigidity, and totally geodesic submanifolds, Bader, Fisher, Miller, Stover. https://doi.org/10.4007/annals.2021.193.3.4  
   #68 Arithmetic lattice in a semisimple Lie group (Partly in code), #79 Minimal parabolic subgroups and the Langlands decomposition (real rank one) (Merged roadmap)
 - <a id="202119415"></a>**[2021·194(1)·5]** Spectral interpretations of dynamical degrees and applications, Dang, Favre. https://doi.org/10.4007/annals.2021.194.1.5  
