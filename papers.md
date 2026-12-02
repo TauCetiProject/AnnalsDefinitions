@@ -6,7 +6,7 @@ Papers are grouped by the least-advanced status among their listed definitions a
 
 ## Bottleneck: in code (all listed definitions and extra notions)
 
-8 papers, all statable now.
+10 papers, all statable now.
 
 - <a id="202019113"></a>**[2020·191(1)·3]** Euclidean triangles have no hot spots, Judge, Mondal. https://doi.org/10.4007/annals.2020.191.1.3  
   #34 Neumann eigenvalues and eigenfunctions of the Laplacian on a bounded domain (In Tau Ceti)
@@ -16,18 +16,22 @@ Papers are grouped by the least-advanced status among their listed definitions a
   #92 Billiard ball map of a convex billiard table (In Tau Ceti)
 - <a id="202219634"></a>**[2022·196(3)·4]** One can hear the shape of ellipses of small eccentricity, Hezari, Zelditch. https://doi.org/10.4007/annals.2022.196.3.4  
   #34 Neumann eigenvalues and eigenfunctions of the Laplacian on a bounded domain (In Tau Ceti)
+- <a id="202319712"></a>**[2023·197(1)·2]** Smooth mixing Anosov flows in dimension three are exponentially mixing, Tsujii, Zhang. https://doi.org/10.4007/annals.2023.197.1.2  
+  #32 The spaces $C^k(M)$ and $C^{k,\alpha}(M)$ on a compact manifold (In Tau Ceti), #91 Anosov flow (In Tau Ceti), #96 Equilibrium state (measure) of a Hölder potential (In Tau Ceti)
 - <a id="202319814"></a>**[2023·198(1)·4]** On $L^\infty$ estimates for complex Monge-Ampère equations, Guo, Phong, Tong. https://doi.org/10.4007/annals.2023.198.1.4  
   #14 The volume form $\omega^n$ and integration on a compact Kähler (or Hermitian) manifold (In Tau Ceti), #38 Fully nonlinear complex Hessian-type equations on a compact Hermitian manifold (In Tau Ceti)
 - <a id="202419926"></a>**[2024·199(2)·6]** Canonical representations of surface groups, Landesman, Litt. https://doi.org/10.4007/annals.2024.199.2.6  
   #58 MCG-finite representation of a surface group (In Tau Ceti), #59 Mapping class group of a punctured surface (In Tau Ceti), #61 Outer action of the mapping class group on the fundamental group (In Tau Ceti)
 - <a id="202419934"></a>**[2024·199(3)·4]** Torsion-free abelian groups are Borel complete, Paolini, Shelah. https://doi.org/10.4007/annals.2024.199.3.4  
   #94 Borel complete class of countable structures (In Tau Ceti), #98 Polish space of countable structures $\mathrm{Mod}_L(\omega)$ (In Tau Ceti)
+- <a id="202419935"></a>**[2024·199(3)·5]** Exponential mixing implies Bernoulli, Dolgopyat, Kanigowski, Rodriguez Hertz. https://doi.org/10.4007/annals.2024.199.3.5  
+  #32 The spaces $C^k(M)$ and $C^{k,\alpha}(M)$ on a compact manifold (In Tau Ceti)
 - <a id="202420016"></a>**[2024·200(1)·6]** On $L^\infty$ estimates for fully non-linear partial differential equations, Guo, Phong. https://doi.org/10.4007/annals.2024.200.1.6  
   #14 The volume form $\omega^n$ and integration on a compact Kähler (or Hermitian) manifold (In Tau Ceti)
 
 ## Bottleneck: partly in code
 
-25 papers.
+23 papers.
 
 - <a id="202019114"></a>**[2020·191(1)·4]** Minimal surfaces and the Allen--Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates, Chodosh, Mantoulidis. https://doi.org/10.4007/annals.2020.191.1.4  
   #49 Second fundamental form, principal curvatures and mean curvature of a hypersurface (Partly in code), #52 Minimal hypersurface in a Riemannian manifold (Partly in code)
@@ -47,14 +51,12 @@ Papers are grouped by the least-advanced status among their listed definitions a
   #1 Real rank of a semisimple Lie group (Partly in code), #4 Parabolic subgroups of a real semisimple Lie group (minimal and standard parabolics) (Partly in code)
 - <a id="202219632"></a>**[2022·196(3)·2]** Invariant measures and measurable projective factors for actions of higher-rank lattices on manifolds, Brown, Hertz, Wang. https://doi.org/10.4007/annals.2022.196.3.2  
   #1 Real rank of a semisimple Lie group (Partly in code), #4 Parabolic subgroups of a real semisimple Lie group (minimal and standard parabolics) (Partly in code)
-- <a id="202319712"></a>**[2023·197(1)·2]** Smooth mixing Anosov flows in dimension three are exponentially mixing, Tsujii, Zhang. https://doi.org/10.4007/annals.2023.197.1.2  
-  #32 The spaces $C^k(M)$ and $C^{k,\alpha}(M)$ on a compact manifold (Partly in code), #91 Anosov flow (In Tau Ceti), #96 Equilibrium state (measure) of a Hölder potential (In Tau Ceti)
 - <a id="202319731"></a>**[2023·197(3)·1]** Existence of infinitely many minimal hypersurfaces in closed manifolds, Song. https://doi.org/10.4007/annals.2023.197.3.1  
   #52 Minimal hypersurface in a Riemannian manifold (Partly in code)
 - <a id="202319734"></a>**[2023·197(3)·4]** Stable minimal hypersurfaces in ℝ^N+1+ℓ with singular set an arbitrary closed K⊂{0}×ℝ^ℓ, Simon. https://doi.org/10.4007/annals.2023.197.3.4  
   #49 Second fundamental form, principal curvatures and mean curvature of a hypersurface (Partly in code), #53 Stationary varifold (Partly in code), #65 Strict stability of a minimal cone/hypersurface (Simon's inequality) (Partly in code)
 - <a id="202319813"></a>**[2023·198(1)·3]** Naked singularities for the Einstein vacuum equations: The exterior solution, Rodnianski, Shlapentokh-Rothman. https://doi.org/10.4007/annals.2023.198.1.3  
-  #32 The spaces $C^k(M)$ and $C^{k,\alpha}(M)$ on a compact manifold (Partly in code), #50 Lorentzian manifold, time orientation and spacetime (Partly in code)
+  #32 The spaces $C^k(M)$ and $C^{k,\alpha}(M)$ on a compact manifold (In Tau Ceti), #50 Lorentzian manifold, time orientation and spacetime (Partly in code)
 - <a id="202319826"></a>**[2023·198(2)·6]** Near optimal spectral gaps for hyperbolic surfaces, Hide, Magee. https://doi.org/10.4007/annals.2023.198.2.6  
   #40 The Laplace–Beltrami operator on $L^2$ of a complete Riemannian manifold (Partly in code)
 - <a id="202319831"></a>**[2023·198(3)·1]** Universality for lozenge tiling local statistics, Aggarwal. https://doi.org/10.4007/annals.2023.198.3.1  
@@ -65,8 +67,6 @@ Papers are grouped by the least-advanced status among their listed definitions a
   #39 Hard sphere dynamics on the torus (Partly in code)
 - <a id="202419924"></a>**[2024·199(2)·4]** Pointwise convergence of the non-linear Fourier transform, Poltoratski. https://doi.org/10.4007/annals.2024.199.2.4  
   #43 SU(1,1) non-linear Fourier transform of an $L^2$ function on the half-line (Partly in code), #44 Scattering functions of a real Dirac system (In Tau Ceti)
-- <a id="202419935"></a>**[2024·199(3)·5]** Exponential mixing implies Bernoulli, Dolgopyat, Kanigowski, Rodriguez Hertz. https://doi.org/10.4007/annals.2024.199.3.5  
-  #32 The spaces $C^k(M)$ and $C^{k,\alpha}(M)$ on a compact manifold (Partly in code)
 - <a id="202520111"></a>**[2025·201(1)·1]** Grid diagrams and Heegaard Floer invariants, Manolescu, Ozsváth, Thurston. https://doi.org/10.4007/annals.2025.201.1.1  
   #64 Spin$^c$ structure on an oriented manifold (Partly in code)
 - <a id="202520133"></a>**[2025·201(3)·3]** Naked singularity censoring with anisotropic apparent horizon, An. https://doi.org/10.4007/annals.2025.201.3.3  
@@ -82,7 +82,7 @@ Papers are grouped by the least-advanced status among their listed definitions a
 
 ## Bottleneck: merged roadmap
 
-33 papers.
+35 papers.
 
 - <a id="202019121"></a>**[2020·191(2)·1]** A converse to a theorem of Gross, Zagier, and Kolyvagin, Skinner. https://doi.org/10.4007/annals.2020.191.2.1  
   #67 Local components of an automorphic representation (restricted tensor product) (Partly in code), #69 Galois representation attached to a cuspidal Hecke eigenform (Merged roadmap), #71 Abelian variety $A_f$ attached to a weight-2 newform (Merged roadmap), #76 The cuspidal automorphic representation $\pi_f$ attached to a newform (Merged roadmap), #87 Tate--Shafarevich group of an abelian variety over a number field (Merged roadmap)
@@ -99,7 +99,7 @@ Papers are grouped by the least-advanced status among their listed definitions a
   #8 Glauberman correspondence (Merged roadmap)
 - <a id="202019221"></a>**[2020·192(2)·1]** Subalgebras of simple AF-algebras, Schafhauser. https://doi.org/10.4007/annals.2020.192.2.1  
   #36 Amenable trace on a C\*-algebra (In Tau Ceti)  
-  Extra notions: the UCT (Merged roadmap; OperatorKTheory K8.3, with its early K-theory layers partly in code, its cone and suspension in an open Tau Ceti PR, and the Bott map and the KK-theory of K5–K6 not started); exact C\*-algebras and AF algebras in code ([census 036](census/036.md)).
+  Extra notions: the UCT (Merged roadmap; OperatorKTheory K8.3, with its early K-theory layers partly in code, the cone, suspension and mapping cone in code, and the Bott map and the KK-theory of K5–K6 not started); exact C\*-algebras and AF algebras in code ([census 036](census/036.md)).
 - <a id="202119334"></a>**[2021·193(3)·4]** Arithmeticity, superrigidity, and totally geodesic submanifolds, Bader, Fisher, Miller, Stover. https://doi.org/10.4007/annals.2021.193.3.4  
   #68 Arithmetic lattice in a semisimple Lie group (Partly in code), #79 Minimal parabolic subgroups and the Langlands decomposition (real rank one) (Merged roadmap)
 - <a id="202119415"></a>**[2021·194(1)·5]** Spectral interpretations of dynamical degrees and applications, Dang, Favre. https://doi.org/10.4007/annals.2021.194.1.5  
@@ -138,6 +138,10 @@ Papers are grouped by the least-advanced status among their listed definitions a
   #18 Cup product in étale cohomology (Merged roadmap), #22 Galois action on the étale cohomology of the geometric fibre (Merged roadmap)
 - <a id="202520211"></a>**[2025·202(1)·1]** Eisenstein–Kronecker classes, integrality of critical values of Hecke $L$-functions and $p$-adic interpolation, Kings, Sprang. https://doi.org/10.4007/annals.2025.202.1.1  
   #70 Abelian scheme with complex multiplication by $\mathcal{O}_L$ of CM type $\Sigma$ (Merged roadmap), #74 Complex CM periods of a CM abelian scheme (Merged roadmap), #75 Critical infinity types $\mathrm{Crit}_L(\Gamma)$ and the attached CM type (Merged roadmap)
+- <a id="202520222"></a>**[2025·202(2)·2]** On the stability of multi-dimensional rarefaction waves I: the energy estimates, Luo, Yu. https://doi.org/10.4007/annals.2025.202.2.2  
+  #33 Domain of dependence and development of initial data for the compressible Euler equations (Merged roadmap), #50 Lorentzian manifold, time orientation and spacetime (Partly in code), #51 Null (characteristic) hypersurface of a Lorentzian manifold (Merged roadmap)
+- <a id="202520223"></a>**[2025·202(2)·3]** On the stability of multi-dimensional rarefaction waves II: existence of solutions and applications to the Riemann problem, Luo, Yu. https://doi.org/10.4007/annals.2025.202.2.3  
+  #33 Domain of dependence and development of initial data for the compressible Euler equations (Merged roadmap), #50 Lorentzian manifold, time orientation and spacetime (Partly in code), #51 Null (characteristic) hypersurface of a Lorentzian manifold (Merged roadmap)
 - <a id="202520231"></a>**[2025·202(3)·1]** The Shafarevich conjecture for hypersurfaces in abelian varieties, Lawrence, Sawin. https://doi.org/10.4007/annals.2025.202.3.1  
   #78 Good reduction of a hypersurface in an abelian variety (Merged roadmap)
 - <a id="202520233"></a>**[2025·202(3)·3]** Independence of $\ell$ for Frobenius conjugacy classes attached to abelian varieties, Kisin, Zhou. https://doi.org/10.4007/annals.2025.202.3.3  
@@ -155,7 +159,7 @@ Papers are grouped by the least-advanced status among their listed definitions a
 
 ## Bottleneck: open roadmap PR
 
-5 papers.
+3 papers.
 
 - <a id="202119413"></a>**[2021·194(1)·3]** Marginal triviality of the scaling limits of critical 4D Ising and $\lambda\phi_4^4$ models, Aizenman, Duminil-Copin. https://doi.org/10.4007/annals.2021.194.1.3  
   #99 Scaling limit of lattice $\phi^4$ fields (reachable random field) (Roadmap PR)
@@ -163,7 +167,3 @@ Papers are grouped by the least-advanced status among their listed definitions a
   #16 Rational Chow groups of a Deligne--Mumford stack and the degree of zero-cycles (Merged roadmap), #24 Moduli stack of stable maps $\overline{\mathcal{M}}_{g,n}(X,\beta)$ (Roadmap PR), #27 Perfect obstruction theory and virtual fundamental class (Merged roadmap)
 - <a id="202419912"></a>**[2024·199(1)·2]** Purity for flat cohomology, Česnavičius, Scholze. https://doi.org/10.4007/annals.2024.199.1.2  
   #21 Fppf cohomology with supports in a closed subset (Roadmap PR)
-- <a id="202520222"></a>**[2025·202(2)·2]** On the stability of multi-dimensional rarefaction waves I: the energy estimates, Luo, Yu. https://doi.org/10.4007/annals.2025.202.2.2  
-  #33 Domain of dependence and development of initial data for the compressible Euler equations (Roadmap PR), #50 Lorentzian manifold, time orientation and spacetime (Partly in code), #51 Null (characteristic) hypersurface of a Lorentzian manifold (Merged roadmap)
-- <a id="202520223"></a>**[2025·202(2)·3]** On the stability of multi-dimensional rarefaction waves II: existence of solutions and applications to the Riemann problem, Luo, Yu. https://doi.org/10.4007/annals.2025.202.2.3  
-  #33 Domain of dependence and development of initial data for the compressible Euler equations (Roadmap PR), #50 Lorentzian manifold, time orientation and spacetime (Partly in code), #51 Null (characteristic) hypersurface of a Lorentzian manifold (Merged roadmap)
