@@ -1,6 +1,6 @@
 # Needs roadmap review
 
-Snapshot 2026-12-02 (Tau Ceti `296190d733c`, Mathlib `9a422c5b432b`, roadmaps `404bc14eb`, 336 open roadmap PRs).
+Snapshot 2026-12-03 (Tau Ceti `c1cbf6a9d63`, Mathlib `9a422c5b432b`, roadmaps `10fb0f4d8`, 328 open roadmap PRs).
 
 Every one of the 100 definitions is in exactly one of four files: [ready-to-write-statements.md](ready-to-write-statements.md), [ready-to-formalize-in-tau-ceti.md](ready-to-formalize-in-tau-ceti.md), [needs-roadmap-review.md](needs-roadmap-review.md), [needs-roadmap-written.md](needs-roadmap-written.md). A definition is placed in the furthest-along file whose condition holds for the definition as Kevin Buzzard's text states it; gaps that matter only for a particular paper are noted on the entry.
 
@@ -12,12 +12,11 @@ A definition appears under every PR that specifies it.
 
 - roadmap: develop algebraic Gromov-Witten theory and quantum cohomology, https://github.com/TauCetiProject/TauCetiRoadmap/pull/1998: #24
 - SchemeAndStackFoundationsPartII: roadmap, https://github.com/TauCetiProject/TauCetiRoadmap/pull/2272: #21
-- ConstructiveFieldTheoryPhi4: roadmap, https://github.com/TauCetiProject/TauCetiRoadmap/pull/2432: #99
 - feat: add quasi-affine descent, quasi-finite spaces and fppf cohomology with supports to SchemeAndStackFoundations, https://github.com/TauCetiProject/TauCetiRoadmap/pull/2531: #21
 
 ## By definition
 
-3 definitions.
+2 definitions.
 
 
 ### Algebraic geometry
@@ -27,7 +26,3 @@ A definition appears under every PR that specifies it.
 - **#24 Moduli stack of stable maps $\overline{\mathcal{M}}_{g,n}(X,\beta)$.** PR [#1998](https://github.com/TauCetiProject/TauCetiRoadmap/pull/1998) (`AlgebraicGromovWittenTheory`) Layer 3 `MbarMap`, on merged [StableReductionPartII](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/StableReductionPartII/README.md) §§3.1–3.3, 3.11; [StableReduction](https://github.com/TauCetiProject/TauCetiRoadmap/blob/main/TauCetiRoadmap/StableReduction/README.md) L10–11 (single stable maps, openness of stability; `PrestableMap.IsStableMap` with the §10.1 automorphism Checks in code, openness not). The projective coarse moduli space of 24.5 is not in the PR.  
   Papers: [2021·194(3)·1] Polynomial structure of Gromov–Witten potential of quintic 3-folds. [census](../census/024.md)
 
-### Probability, combinatorics, dynamics & logic
-
-- **#99 Scaling limit of lattice $\phi^4$ fields (reachable random field).** PR [#2432](https://github.com/TauCetiProject/TauCetiRoadmap/pull/2432) §0.2 (`phi4Measure`, `isingMeasure`), §1.1 (`gibbsMeasure`, 99.1), §7.1 (`rescaledField`, 99.2), §§6.1–6.2 (random fields indexed by `C_c(ℝ^d)`, Schwinger functions, 99.3), §7.2 (`ReachabilityScheme`, reachability, 99.4), §7.3 (`exists_reachableField`, 99.5); consumes merged StochasticCalculus §1.1. The marginal triviality theorems are its named Part II.
-  Papers: [2021·194(1)·3] Marginal triviality of the scaling limits of critical 4D Ising and $\lambda\phi_4^4$ models. [census](../census/099.md)
