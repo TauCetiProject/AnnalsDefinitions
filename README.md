@@ -106,8 +106,8 @@ when choosing the paper's group.
   to titles through Crossref. Only the papers named in each definition's "use in the Annals papers"
   remarks are linked, 71 in all. The full definition-to-paper map (`definitions_100_v2.md`) is not
   public, so [papers.md](papers.md) undercounts.
-- **Snapshot.** The census describes Tau Ceti `main` at `c1cbf6a9d63`, Mathlib at Tau Ceti's pinned
-  revision `9a422c5b432b`, TauCetiRoadmap `main` at `10fb0f4d8`, and the 328 roadmap PRs open on
+- **Snapshot.** The census describes Tau Ceti `main` at `2fd91cca44b`, Mathlib at Tau Ceti's pinned
+  revision `9a422c5b432b`, TauCetiRoadmap `main` at `abb0ef7f5`, and the 315 roadmap PRs open on
   2026-12-03. It was carried out by Claude agents reading the code and the roadmaps. Every status is
   a judgment, and borderline calls are flagged in the census files.
 
