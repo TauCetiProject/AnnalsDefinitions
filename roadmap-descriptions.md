@@ -26,7 +26,6 @@ Develops three strands of the theory of abelian varieties: completed Poincaré b
 
 ## AbelianSurfacesModularity
 Title: Modularity of abelian surfaces
-PR: #1746
 
 Develops the 2–3 switch for abelian surfaces over ℚ: permitted mod-3 symplectic images, ordinary local points at 2 and 3 on moduli of marked genus-two curves, and residual automorphy of mod-2 representations with image A₅ or S₅. With ordinary modularity lifting for GSp₄ as input, it proves modularity of abelian surfaces and genus-two curves over ℚ with good ordinary reduction at 3, a permitted mod-3 image and conditions at 2, hence entire L-functions with a functional equation, a positive density of modular genus-two equations, and residual modularity modulo 2.
 
@@ -334,7 +333,6 @@ Builds the algebraic foundations of differential graded and A∞ algebras, categ
 
 ## DGFloerPartII
 Title: DG Floer theory, Part II: spheres, knotted hypersurfaces and bordism
-PR: #1799
 
 Applies Floer homology with coefficients in DG local systems to further theorems of Barraud, Damian, Humilière and Oancea on almost existence of contractible periodic orbits and finiteness of the π₁-sensitive Hofer–Zehnder capacity. Main results are their criterion in a form realizing a rational multiple of a homology class by a closed oriented manifold, almost existence and finite capacity for manifolds abundant with 2-spheres, such as spheres, compact Lie groups other than tori and projective spaces, and a theorem on knotted hypersurfaces in cotangent bundles.
 
@@ -826,7 +824,6 @@ Builds the moduli problems of abelian schemes with a polarization, an action of 
 
 ## PELModuliPartII
 Title: Siegel and PEL moduli problems, Part II: unitary integral and formal moduli
-PR: #2453
 
 Builds integral and formal moduli of unitary type for the arithmetic of unitary Shimura varieties: unitary Rapoport–Zink spaces of principal, almost self-dual, exotic and Krämer type with their special homomorphisms, integral CM moduli at every prime, and global integral models built from pairs of CM and unitary abelian schemes. Main results are formal smoothness or regular semistable reduction of the local spaces, finite étaleness of the CM moduli, smoothness, semistability and quasi-projectivity of the global models, and uniformization of their basic loci.
 
@@ -946,7 +943,6 @@ Proves Skinner's p-converse theorems for weight-two newforms of squarefree level
 
 ## RankZeroOneBSDPartII
 Title: Rank-zero and rank-one Birch–Swinnerton-Dyer theory, Part II: Eisenstein converses and twist proportions
-PR: #1732
 
 Develops the converse theorems of Castella–Grossi–Lee–Skinner at Eisenstein primes: for an elliptic curve over ℚ with a rational cyclic isogeny of odd prime degree p, good reduction at p and a local condition on the kernel character, a p-adic Selmer group of corank r at most one forces analytic and Mordell–Weil rank r and a finite Tate–Shafarevich group. The proof uses quadratic twists, anticyclotomic Iwasawa theory, Heegner points and the Gross–Zagier formula, and yields positive proportions of rank-zero and rank-one quadratic twists in families with a 3-isogeny.
 
