@@ -1,6 +1,6 @@
 # Needs roadmap review
 
-Snapshot 2026-12-04 (Tau Ceti `5947ee3c22f`, Mathlib `9a422c5b432b`, roadmaps `7ec8279d4`, 300 open roadmap PRs).
+Snapshot 2026-12-04 (Tau Ceti `4dd693cf48b`, Mathlib `9a422c5b432b`, roadmaps `7f385e2af`, 312 open roadmap PRs).
 
 Every one of the 100 definitions is in exactly one of four files: [ready-to-write-statements.md](ready-to-write-statements.md), [ready-to-formalize-in-tau-ceti.md](ready-to-formalize-in-tau-ceti.md), [needs-roadmap-review.md](needs-roadmap-review.md), [needs-roadmap-written.md](needs-roadmap-written.md). A definition is placed in the furthest-along file whose condition holds for the definition as Kevin Buzzard's text states it; gaps that matter only for a particular paper are noted on the entry.
 
