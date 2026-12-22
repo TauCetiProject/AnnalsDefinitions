@@ -326,6 +326,12 @@ Title: Cyclotomic class groups and Stickelberger theory
 
 Develops the Galois-module theory of class groups of cyclotomic fields: Stickelberger's theorem at every conductor, the Herbrand–Ribet theorem, Kummer's criterion for regular primes, circular units and the growth of class numbers in the cyclotomic tower. The converse to Herbrand's theorem goes through Ribet's modular construction, for which the abelian variety attached to a weight 2 newform is built.
 
+## DehnFunctions
+Title: Dehn functions
+PR: #6801
+
+Develops the Dehn function of a finite presentation, which bounds the number of relators needed to show that a word of given length represents the identity. Main results are that it depends, up to equivalence, only on the group and only on its quasi-isometry class, that the word problem is solvable exactly when it is recursive, and its computation for the free abelian group of rank two (quadratic) and the Baumslag–Solitar group BS(1, 2) (exponential).
+
 ## DGAInfinity
 Title: DG and A-infinity algebras, categories, and modules
 
@@ -356,6 +362,17 @@ Title: Dynamical degrees of rational maps
 PR: #2431
 
 Builds the degree theory of dominant rational maps between projective varieties over an arbitrary field: the graph of a rational map, intersection numbers, and the positivity inequalities of Siu and of Khovanskii and Teissier. Its main results are the existence of the dynamical degrees as limits, their independence of the polarisation, their log-concavity and their invariance under birational conjugacy; the algebraic entropy is defined from them.
+
+## EinsteinConstraintEquations
+Title: The Einstein constraint equations
+
+Studies the constraint equations that the metric and second fundamental form of a spacelike hypersurface satisfy in a solution of the Einstein equations: their linearization and its kernel of Killing initial data, and the conformal method of Lichnerowicz and York. Main results include Isenberg's classification of constant mean curvature solutions on closed manifolds, maximal asymptotically Euclidean data under the criterion of Yamabe positivity, solutions near and far from constant mean curvature, and the deformation and gluing theorems of Corvino and of Corvino–Schoen.
+
+## EinsteinEvolutionAndBlackHolesDictionary
+Title: Einstein evolution and black holes, a dictionary
+PR: #6692
+
+Defines the objects with which research on the Einstein evolution problem and on black holes states its theorems: Einstein–matter systems with their initial data and maximal developments, spherically symmetric spacetimes and their Hawking mass, the Kerr–Newman–(anti-)de Sitter family, null infinity and its completeness, event horizons, and naked and weak null singularities. Computed examples include the extension of the Kerr–Newman–(anti-)de Sitter metrics across their horizons, the local constancy of the renormalized mass in spherical symmetry, and the completeness of null infinity for Schwarzschild.
 
 ## EllipticCurveModularity
 Title: Modularity and modular parametrisations of elliptic curves over ℚ
@@ -434,6 +451,11 @@ Title: Finite flat group schemes and integral p-adic Hodge theory, part II
 PR: #1843
 
 Builds integral tensor structures on Dieudonné displays and the deformation theory of p-divisible groups with tensors. Main results are the criteria for very good integral Hodge embeddings, the theorem identifying adapted deformations over discrete valuation rings with the local-model quotient of a versal family under an infinitesimal compatibility hypothesis, and the construction of adapted ordinary lifts from a central Newton–Levi filtration, to which every element of the rational σ-centralizer lifts as a self-quasi-isogeny.
+
+## FlatCohomologyOfHenselianAndCompleteRings
+Title: Flat cohomology of henselian and complete rings
+
+Builds the theory of fppf cohomology with commutative finite locally free coefficients over henselian and complete rings, after Česnavičius–Scholze and Bouthier–Česnavičius. Main results are the invariance of cohomology in degrees at least two under henselian pairs, its comparison with the completion of a henselian topological ring, continuity over derived complete animated rings, and descent for cohomology with supports in a closed subset.
 
 ## FourManifolds
 Title: Four-dimensional manifolds, intersection forms and elliptic examples
@@ -555,6 +577,12 @@ Title: Higher Hida and Coleman theory
 
 Extends p-adic families of modular forms to coherent cohomology of Shimura varieties in every degree. It constructs perfect ordinary Iwasawa complexes for Siegel modular varieties of every genus and higher Coleman theory for abelian-type Shimura varieties quasi-split at p, with analytic weight families, finite-slope complexes and cohomological eigenvarieties. Main results are derived Hida control and integral Serre duality for Siegel varieties, geometric classicality, deformation of interior eigenpackets, amplitude and sharp slope bounds, and a two-term control theorem for the singular Klingen family.
 
+## HigherTeichmullerTheoryDictionary
+Title: Higher Teichmüller theory, a dictionary
+PR: #6376
+
+Gives the general definitions behind research in higher Teichmüller theory, in two strands. The geometric one treats properly convex sets in projective space, transverse flags, the Cartan projection, Anosov representations, limit sets and convex cocompactness; the algebraic one treats twisted pairs over a curve, real-group Higgs bundles among them, with their stability conditions and moduli. It proves, among others, the characterization of properly convex sets by convex cones and the independence of the Anosov condition of the generating set; Hitchin, maximal and Θ-positive representations are not defined in it.
+
 ## HilbertModularVarietiesAndShimuraCurves
 Title: Hilbert modular varieties and quaternionic Shimura curves
 
@@ -652,6 +680,17 @@ Title: K-theory of finite and local fields
 
 Computes the higher algebraic K-groups of nonarchimedean local fields, building on Quillen's calculation for finite fields, through rigidity for henselian rings, integral K₂ and trace-method calculations of Hesselholt and Madsen with logarithmic de Rham–Witt complexes. Main results include Moore's structure theorem for K₂ of a local field, Izhboldin's torsion theorem in characteristic p, and the identification of the p-completed K-groups with Galois cohomology, keeping integral, finite-coefficient and completed groups distinct, together with comparison maps to completions of number fields.
 
+## LanglandsParametersAndPacketsDictionary
+Title: Langlands parameters and packets, a dictionary
+
+Defines the vocabulary of the local and global Langlands programme for a connected reductive group over a local field: parameters valued in the L-group and their relevance, pure, extended pure and rigid inner twists, component groups, packets with enhancements normalized by a Whittaker datum, tempered parameters, and local and formal global Arthur parameters. It proves the equivalence of Weil–Deligne parameters with parameters of the product of the Weil group and SL₂, the computation of the cohomology of Kaletha's group that makes rigid inner twists canonical, and a criterion for essential temperedness. It constructs no correspondence.
+
+## LatticesInLieGroups
+Title: Lattices in Lie groups
+PR: #7217
+
+Builds the general theory of lattices and closed subgroups of finite covolume in locally compact groups and Lie groups. Main results include the closedness of the orbits of subgroups that a lattice meets in a lattice, the compactness criterion for subsets of the quotient, Chabauty's compactness theorem, the theorems of Zassenhaus and Kazhdan–Margulis on discrete subgroups near the identity, and Borel's density theorem.
+
 ## LevelOneAutomorphicFormsForClassicalGroups
 Title: Level-one automorphic forms for classical groups
 PR: #2285
@@ -690,6 +729,7 @@ Develops locally analytic functions and distributions on ℤₚ, on products of 
 Title: Lorentzian geometry and causality
 
 Specializes the semi-Riemannian foundations to Lorentzian geometry: Lorentzian scalar products and time cones, time orientations and spacetimes, causal curves, spacelike and null hypersurfaces with optical functions and null generators, and acoustical metrics as the model. It develops the causal ladder, global hyperbolicity, Cauchy surfaces and domains of dependence, also inside subsets of manifolds with boundary and for metrics of low regularity, and ends with focusing and the singularity theorems of Hawking and Penrose.
+
 ## MaassForms
 Title: Maass forms: the hyperbolic Laplacian on Γ₀(N)\ℍ, Hecke–Maass newforms, and their invariants
 PR: #1717
@@ -707,11 +747,29 @@ Title: Mathematical billiards
 
 Builds the two classical planar billiard systems. For a strictly convex table it constructs the billiard ball map on the phase cylinder, shows that it is a twist map preserving the measure sin δ dδ ds, and proves Birkhoff's theorems on rotational invariant curves and on periodic orbits. For a polygonal table it constructs the phase space, the billiard flow and the translation surface obtained by unfolding a rational polygon, and for general measure-preserving flows it develops weak mixing.
 
+## MeanCurvatureFlowDictionary
+Title: Mean curvature flow, a dictionary
+PR: #6329
+
+Defines the objects in which research on mean curvature flow states its theorems, such as entropy, self-shrinkers, integral Brakke flows with their singular points, and noncollapsing and convexity conditions, each with elementary facts and computed examples. Results include the equivalence of finite entropy with bounded area ratios, the radii for which generalized cylinders are self-shrinkers, the single spherical singularity of the shrinking sphere, and the exact noncollapsing constants of balls and cylinders. The monotonicity, compactness, regularity and existence theorems of the field are outside it.
+
 ## MetaplecticAutomorphicForms
 Title: Metaplectic groups, Weil representations and automorphic theta kernels
 PR: #1063
 
 Constructs the Weil representation and the metaplectic double cover over local fields and adeles, and from them the local theta correspondence, global theta kernels and theta lifts, half-integral weight Maass forms with the Kohnen plus space, and the Shimura lift. Main results are Howe duality, conservation relations and see-saw identities, the regularized Siegel–Weil formula, the Rallis inner product formula and theta nonvanishing, the Duke–Imamoḡlu–Tóth trace identities, and the genus-two Jacobi–Eisenstein analysis of Bump–Friedberg–Hoffstein used for nonvanishing of quadratic twists.
+
+## MinimalConesAndBernsteinProblem
+Title: Minimal cones and the Bernstein problem, and Allen–Cahn phase transitions
+PR: #7207
+
+Adds three roadmaps. The first develops sets that locally minimize perimeter, with their tangent cones, the dimension bound for their singular sets and Bernstein's theorem that entire minimal graphs over Euclidean spaces of dimension at most seven are affine. The other two treat the Allen–Cahn equation: Modica's inequality, the convergence of its energies to the perimeter, density estimates, and Savin's theorem on the flatness of level sets, which makes minimizers in dimension at most seven one-dimensional.
+
+## MinimalSurfacesInThreeManifolds
+Title: Minimal surfaces in three-manifolds
+PR: #7158
+
+Builds the existence theory of minimal and least-area surfaces in Riemannian three-manifolds, with its applications to topology. Main results include the solution of the Plateau problem, the generation of the second homotopy group by minimal spheres, incompressible minimal surfaces, the embeddedness theorems of Meeks–Yau with the equivariant Dehn's lemma, loop theorem and sphere theorem, and the minimization of area in isotopy classes.
 
 ## ModularCharactersAndBlocksPartII
 Title: Modular characters and blocks, Part II: the Glauberman correspondence and heights of characters
@@ -924,6 +982,12 @@ PR: #2450
 
 Develops the ∞-category of quasi-coherent sheaves on a prestack, the limit of module categories over its affine points, for ordinary, animated and connective derived test rings, showing that the first two theories are restrictions of the third. Main results are flat hyperdescent without finiteness hypotheses, invariance under fpqc sheafification, affine pushforward with base change and the projection formula, agreement with quasi-coherent sheaves on schemes, perfect and almost perfect objects, quotients by group prestacks, and compact generation for qcqs schemes, perfect stacks and quotient stacks in characteristic zero.
 
+## QuasiIsometries
+Title: Quasi-isometries, word metrics and the Milnor–Schwarz lemma
+PR: #6800
+
+Builds quasi-isometries of pseudometric spaces, the word metric and Cayley graph of a generating family, and their independence of the family up to quasi-isometry. The main result is the Milnor–Schwarz lemma: a group acting geometrically on a coarsely geodesic space is finitely generated and quasi-isometric to it. Consequences include the invariance under passing to finite-index subgroups and quotients by finite kernels, and the quasi-isometry of all free groups of finite rank at least two.
+
 ## QuasiregularMaps
 Title: Quasiregular maps
 PR: #2134
@@ -1038,12 +1102,6 @@ Title: Scheme, stack, cohomology and intersection foundations
 
 Collects the general algebraic geometry on which arithmetic geometry rests. It covers descent, algebraic spaces, torsors and algebraic stacks, and cohomology on the Zariski, étale, fppf and pro-étale sites with coherent duality. It also treats curves, divisors and Picard functors, deformation theory, formal schemes and alterations, and Chow groups with Chern classes and Riemann–Roch. Its cohomological-affineness section gives flat base change for quasi-coherent pushforward, Serre’s affineness criterion and linearly reductive group schemes over a base.
 
-## SchemeAndStackFoundationsPartII
-Title: Scheme and stack foundations, Part II: flat cohomology
-PR: #2272
-
-Develops flat cohomology with coefficients in commutative finite locally free group schemes over complete and henselian bases, after Česnavičius–Scholze and Bouthier–Česnavičius. Main results are continuity of flat cohomology over derived complete animated rings with its comparison to ordinary quotients, invariance over henselian pairs, algebraization over topological rings and on punctured spectra, discreteness of completely flat perfectoid modules, and adically faithfully flat descent with supports.
-
 ## SchrodingerOperatorsAndSpectralTypes
 Title: Schrödinger operators and spectral types
 
@@ -1157,6 +1215,12 @@ Title: Cotangent bundles and Lagrangian geometry
 
 Develops the symplectic geometry of cotangent bundles and Lagrangian submanifolds: the cotangent bundle as a phase space, embedded Lagrangians, generating functions and the canonical transformations they define, and neighbourhood theorems for symplectic germs along a submanifold. Convex planar billiards appear as an example of a map given by a generating function.
 
+## TateShafarevichFiniteness
+Title: Finiteness of Tate–Shafarevich groups
+PR: #7619
+
+Reduces the finiteness of the Tate–Shafarevich groups of abelian varieties over number fields to a bound on the periods of torsors under geometrically simple, principally polarized varieties, and develops the descent theory at a prime power that finiteness gives. It proves that the group is finite exactly when it has finite exponent and, given the period bound, that the corank of the p-power Selmer group equals the rank. No case of the conjecture is proved.
+
 ## TaubesGromov
 Title: Taubes–Gromov theory
 
@@ -1203,6 +1267,11 @@ Title: Von Neumann algebras, factors, and modular theory
 
 Develops the theory of von Neumann algebras: operator topologies, preduals and normality, projection comparison, standard forms, Hilbert modules with coupling constant and index, group algebras and crossed products, Tomita–Takesaki theory, weights, Connes's invariants and ultraproducts. Main results are the bicommutant and Kaplansky density theorems, existence and uniqueness of the trace on a II₁ factor, the Tomita–Takesaki theorem, Connes's classification of type III factors, Dye's theorem, and the equivalence of injectivity with hyperfiniteness together with the classification of injective factors.
 
+## WaveEquationsOnLorentzianManifolds
+Title: Wave equations on Lorentzian manifolds
+
+Develops the theory of normally hyperbolic operators on Lorentzian manifolds: Riesz distributions, Hadamard coefficients and local fundamental solutions, energy estimates, and finite speed of propagation. Main results include the solution of the Cauchy problem on globally hyperbolic spacetimes, advanced and retarded Green operators, the Maxwell and Proca equations, the decay of free waves through Penrose's compactification, and Gaussian beams, which rule out uniform local energy decay without loss in the presence of trapped null geodesics.
+
 ## WeightsInEtaleCohomology
 Title: Weights in étale cohomology: arithmetic cohomology and eigenform applications
 
@@ -1218,7 +1287,7 @@ Title: Yang–Mills connections on Euclidean space and the caloric gauge
 
 Develops connections on Euclidean space with values in a compact Lie group at critical regularity: Sobolev gauge transformations, Uhlenbeck's Coulomb gauge, the good global gauge theorem, and the topological class and instanton number of a finite-energy connection. It then treats harmonic Yang–Mills connections on ℝ⁴ (energy gap and ground state), the Yang–Mills heat flow, and the caloric gauge of Oh and Tataru, ending with the theorem that the caloric connections form a C¹ submanifold of a Banach space.
 
-## #2531
-Title: SchemeAndStackFoundations: quasi-affine descent, quasi-finite spaces and fppf cohomology with supports
+## #7669
+Title: ReductiveGroupsPartII: twisting elements, the canonical extension by the multiplicative group, and the C-group
 
-Extends the merged roadmap SchemeAndStackFoundations with effective fppf descent of affine, quasi-affine and separated locally quasi-finite morphisms, separated locally quasi-finite algebraic spaces over a scheme, and cohomology on the big fppf site with coefficients in the larger universe, including fppf cohomology with supports in a closed subset with its long exact sequence and excision; it adds no roadmap.
+Extends the merged roadmap ReductiveGroupsPartII with the twisting elements of a connected reductive group over a field, its canonical central extension by the multiplicative group, which has a twisting element, and the C-group of Buzzard–Gee; it adds no roadmap.
