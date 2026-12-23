@@ -230,11 +230,6 @@ PR: #1064
 
 Constructs comparison maps between étale, A_inf, crystalline, de Rham, infinitesimal and Hyodo–Kato cohomology in p-adic geometry, compatible with coefficient maps, Frobenius, Galois actions, filtrations and integral lattices. Main results are the crystalline comparison and lattice recovery of Bhatt–Morrow–Scholze in good reduction, the semistable comparison of Česnavičius–Koshikawa, the semistable comparison C_st of Colmez–Nizioł for proper rigid spaces and the relative filtered comparison of Guo–Reinecke, with applications to Chern classes, torsion bounds and Pan's comparisons on modular curves.
 
-## Completed/HopfRinow
-Title: Geodesics, the exponential map, and the Hopf–Rinow theorem
-
-Develops the geodesic theory of Riemannian manifolds: covariant differentiation along curves, the geodesic equation and geodesic flow, the exponential map and its local inverse, normal neighbourhoods, the Gauss lemma and minimizing geodesics. The main result is the Hopf–Rinow theorem: on a connected Riemannian manifold, completeness of the exponential map at a point, compactness of closed bounded sets, metric completeness and geodesic completeness are equivalent, and each implies that any two points are joined by a minimizing geodesic.
-
 ## CompletedCohomologyAndLocalGlobalCompatibility
 Title: Completed cohomology and p-adic local–global compatibility over ℚ
 PR: #1270
@@ -331,6 +326,11 @@ Title: Dehn functions
 PR: #6801
 
 Develops the Dehn function of a finite presentation, which bounds the number of relators needed to show that a word of given length represents the identity. Main results are that it depends, up to equivalence, only on the group and only on its quasi-isometry class, that the word problem is solvable exactly when it is recursive, and its computation for the free abelian group of rank two (quadratic) and the Baumslag–Solitar group BS(1, 2) (exponential).
+
+## DeligneLusztigTheory
+Title: Deligne–Lusztig induction and the characters of GL_n(𝔽_q)
+
+Builds the complex characters of finite reductive groups through Deligne–Lusztig induction on compactly supported ℓ-adic cohomology: the varieties, characters and Green functions, the character and inner product formulas, compatibility with Harish-Chandra induction, the Steinberg character, Lusztig series, cuspidality and the pairing with Gelfand–Graev characters. For the general linear group over a finite field it proves Green's classification of the irreducible characters with their degrees, and develops derivatives, the Hecke algebras of induced cuspidal representations, Gauss sums of cuspidal characters and Shintani descent.
 
 ## DGAInfinity
 Title: DG and A-infinity algebras, categories, and modules
@@ -713,12 +713,6 @@ Title: Local anabelian geometry, Part II: Abrashkin's theorems
 PR: #2867
 
 Proves Abrashkin's theorems that a nonarchimedean local field of residue characteristic p, of characteristic 0 or p, is determined by the maximal pro-p quotient of its absolute Galois group together with its upper ramification filtration. Every isomorphism of these filtered groups is conjugation by a unique isomorphism of the maximal p-extensions carrying one base field to the other, for every prime p, including p = 2.
-
-## LocalFiniteGroupTheory
-Title: Local analysis of finite groups
-PR: #1634
-
-Develops the local analysis of finite groups through normalizers and centralizers of p-subgroups: p-cores, the Fitting and generalized Fitting subgroups, components, coprime action, the Thompson subgroup, normal p-complements and signalizer functors. Main results include Hall's theorem, the conjugacy part of Schur–Zassenhaus, the Baer–Suzuki theorem, Bender's theorem, Thompson's replacement theorem, Glauberman's ZJ theorem, Thompson's theorem that a finite group with a fixed-point-free automorphism of prime order is nilpotent, and Glauberman's solvable signalizer functor theorem.
 
 ## LocallyAnalyticDistributions
 Title: Locally analytic distributions, growth and character spaces
@@ -1214,6 +1208,12 @@ Develops the classical theory of linear first-order systems on ℝ × ℝⁿ tha
 Title: Cotangent bundles and Lagrangian geometry
 
 Develops the symplectic geometry of cotangent bundles and Lagrangian submanifolds: the cotangent bundle as a phase space, embedded Lagrangians, generating functions and the canonical transformations they define, and neighbourhood theorems for symplectic germs along a submanifold. Convex planar billiards appear as an example of a map given by a generating function.
+
+## TannakaDualityForStacks
+Title: Tannaka duality for algebraic stacks
+PR: #7182
+
+Proves that maps into a scheme, algebraic space or algebraic stack are the same as tensor functors out of its category of quasi-coherent sheaves, in abelian and derived forms. The abelian results are the theorems of Brandenburg–Chirvasitu for quasi-compact quasi-separated schemes, Lurie for geometric stacks and Hall–Rydh for Noetherian stacks with affine stabilizers; the derived ones are those of Bhatt for algebraic spaces and Bhatt–Halpern-Leistner for stacks with quasi-affine diagonal. Consequences include the algebraization of adic points and fpqc descent for stacks with affine stabilizers.
 
 ## TateShafarevichFiniteness
 Title: Finiteness of Tate–Shafarevich groups
