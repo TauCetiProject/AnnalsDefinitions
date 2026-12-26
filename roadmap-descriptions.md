@@ -290,6 +290,12 @@ PR: #2432
 
 Builds the lattice side of Euclidean scalar field theory: single-site measures of φ⁴ and Ising type, finite-volume Gibbs measures, the Griffiths–Simon class and the classical correlation inequalities. It constructs the infinite-volume state, proves reflection positivity and the infrared bound, and defines the random fields reachable as scaling limits of lattice systems, showing that the Gaussian free field is one of them.
 
+## ConstructiveQuantumFieldTheory
+Title: Constructive quantum field theory and continuum limits
+PR: #7674
+
+Constructs continuum limits of scalar lattice fields from one uniform bound on their fluctuations in unit cubes: a single subsequence along which all finite families of fields converge in law and in moments, and a limiting probability law on tempered distributions. It proves the bound for free boxes and for periodic lattices of bounded susceptibility, identifies Gaussian limits with the Euclidean free field, and treats reflection positivity, clustering from decay of covariances, Ward identities, and infinite-volume limits of sphere spins at bounded coupling.
+
 ## CountableStructureSpaces
 Title: Spaces of countable structures and the López–Escobar theorem
 
@@ -457,6 +463,12 @@ Title: Flat cohomology of henselian and complete rings
 
 Builds the theory of fppf cohomology with commutative finite locally free coefficients over henselian and complete rings, after Česnavičius–Scholze and Bouthier–Česnavičius. Main results are the invariance of cohomology in degrees at least two under henselian pairs, its comparison with the completion of a henselian topological ring, continuity over derived complete animated rings, and descent for cohomology with supports in a closed subset.
 
+## FluidMechanicsAndKineticTheoryDictionary
+Title: Fluid mechanics and kinetic theory, a dictionary
+PR: #8428
+
+Defines the objects with which research on fluids and kinetic equations states its theorems: axisymmetric flows and vortices, steady Euler and ideal magnetohydrodynamic flows, mixing and anomalous dissipation on flat tori, Rayleigh–Bénard convection, the L² geometry of volume-preserving diffeomorphisms, and the Boltzmann and Landau equations with their linearized, fluctuating and tilted forms. Among the facts proved with the definitions are that the Kelvin–Stuart vortices are steady flows and that averaging over the collision angle defines the Boltzmann operator without Grad's cutoff in weak form.
+
 ## FourManifolds
 Title: Four-dimensional manifolds, intersection forms and elliptic examples
 
@@ -482,6 +494,12 @@ Extends the arithmetic of function fields to infinite root stacks of line bundle
 Title: The Galois action on étale cohomology of geometric fibres
 
 Constructs the action of the absolute Galois group on the étale cohomology of the geometric fibre, for a scheme over a field and for a rigid space over a complete non-archimedean field. It proves the functoriality of the action, its continuity with ℓ-adic and rational coefficients, the comparison with higher direct images to the base point, and the Hochschild–Serre spectral sequence.
+
+## GaloisParametersForLAlgebraicRepresentations
+Title: Local conditions on Galois parameters for L-algebraic representations
+PR: #7670
+
+Defines the three local conditions that the conjecture of Buzzard and Gee places on the Galois representation, with values in the L-group, attached to an L-algebraic automorphic representation of a connected reductive group: agreement with the unramified parameters at almost every place away from p, the de Rham condition and Hodge–Tate cocharacters at the places above p, and the class of complex conjugation at the real places. It gives a test for each condition and proves the tests equivalent to the intrinsic descriptions and independent of choices. The existence of the global parameter is a conjecture outside the roadmap.
 
 ## GaloisSectionsPadicPeriodMaps
 Title: Galois sections and p-adic period mappings
@@ -1020,6 +1038,11 @@ Title: Reductive algebraic groups
 
 Builds the general theory of affine algebraic groups and reductive groups from Hopf algebras and comodules: representations, Lie algebras, quotients, tori, solvable and unipotent groups, structure theory with root data, parabolics and the Bruhat decomposition, finite groups of Lie type, and classification by root data. It constructs the pinned Chevalley–Demazure group scheme over the integers of every root datum, and identifies with these models the classical group schemes over every commutative ring: symplectic and symplectic-similitude groups, orthogonal and special orthogonal groups of a quadratic form with the Dickson invariant, and general spin and spin groups, with their low-rank isomorphisms. It also develops highest-weight representations and regular-semisimple spectral quotients.
 
+## ReductiveGroupsPartII
+Title: Reductive algebraic groups, part II: local structure and arithmetic models
+
+Studies a connected reductive group over a nonarchimedean local field through the Bruhat–Tits building on which its rational points act. It constructs the building from valued root data, the parahoric group schemes over the valuation ring attached to its facets, and the Iwahori–Bruhat, Cartan and Iwasawa decompositions of the rational points. It also develops topologies on rational points, Weil restriction and Lang's theorem, and ends with the Langlands dual group over the integers, the L-group and the C-group.
+
 ## ReductiveGroupsPartIII
 Title: Reductive groups, part III: arithmetic conjugacy quotients and tori
 
@@ -1286,8 +1309,3 @@ Relates point counts over finite fields to the zeta function and its cohomologic
 Title: Yang–Mills connections on Euclidean space and the caloric gauge
 
 Develops connections on Euclidean space with values in a compact Lie group at critical regularity: Sobolev gauge transformations, Uhlenbeck's Coulomb gauge, the good global gauge theorem, and the topological class and instanton number of a finite-energy connection. It then treats harmonic Yang–Mills connections on ℝ⁴ (energy gap and ground state), the Yang–Mills heat flow, and the caloric gauge of Oh and Tataru, ending with the theorem that the caloric connections form a C¹ submanifold of a Banach space.
-
-## #7669
-Title: ReductiveGroupsPartII: twisting elements, the canonical extension by the multiplicative group, and the C-group
-
-Extends the merged roadmap ReductiveGroupsPartII with the twisting elements of a connected reductive group over a field, its canonical central extension by the multiplicative group, which has a twisting element, and the C-group of Buzzard–Gee; it adds no roadmap.
