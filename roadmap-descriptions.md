@@ -45,6 +45,11 @@ Title: Adelic algebraic groups and arithmetic quotients
 
 Develops the adelic points of affine algebraic groups over number fields: their topology, Haar and Tamagawa measures, arithmetic quotients, reduction theory, strong approximation and changes of level. Main results include finiteness of class numbers, finite volume and compactness criteria for the adelic quotient, and the theorem that S-arithmetic subgroups of connected reductive groups without rational characters are lattices; arithmetic lattices in real Lie groups are defined here.
 
+## AdicEtaleGeometry
+Title: Analytic adic geometry for diamonds
+
+Develops finite étale and étale morphisms of analytic adic spaces that need not be noetherian, by the local description of Kedlaya and Liu, with their étale, pro-étale and pro-finite-étale sites, as the adic side of Scholze's comparison with the étale site of a diamond. Main results are that strong sheafiness passes to finite étale algebras, that étale morphisms are open and stable under composition and base change and agree with Huber's in the locally noetherian case, that geometric points of any rank detect isomorphisms of étale sheaves, and that the spectrum of a complete Tate ring is the quotient of the spectrum of a finite étale torsor by its group.
+
 ## AInfCohomology
 Title: Integral A_inf cohomology and Breuil–Kisin–Fargues structures
 
@@ -404,6 +409,11 @@ PR: #1715
 
 Develops the invariants of an elliptic curve over a number field built from the period lattices at its infinite places: local and global periods, the analytic order of the Tate–Shafarevich group defined through the Birch and Swinnerton-Dyer formula, and lattice formulas for the Faltings height. For curves over ℚ it treats optimal modular parametrizations, the Petersson formula for the modular degree, divisibility results for the Manin constant, rationality of L(E,1)/Ω in analytic rank zero, and Stevens' curve of least Faltings height in an isogeny class.
 
+## EllipticProblemsOnNonsmoothDomains
+Title: Elliptic problems on nonsmooth domains
+
+Builds the regularity theory of elliptic boundary problems on domains with corners, edges or conical points, and with boundary conditions that change type along the boundary. Main results include square-integrable second derivatives on convex domains, the decomposition of solutions on polygons into a regular part and explicit singular functions at the corners, Kondratiev's Fredholm theory and expansions at conical points and at infinity, regularity on polyhedra and for mixed problems, and the corner exponents of the Lamé and Stokes systems.
+
 ## EndoscopicTransferAndUnitaryTraceComparison
 Title: Endoscopic transfer and unitary trace comparison
 
@@ -515,6 +525,11 @@ Constructs the connected (2+1)-dimensional Floer field theory of Wehrheim and Wo
 Title: Weighted perimeter, Gaussian isoperimetry and clusters
 
 Builds perimeter with respect to a positive density on Euclidean space, clusters of sets with their interfaces and isoperimetric profiles, and Ehrhard symmetrisation. Main results are the Gaussian isoperimetric theorem with its equality case (half-spaces are the only minimisers), also in its two-cell cluster form, the inequalities of Borell–Sudakov–Tsirelson and Bobkov, and Ehrhard's inequality for convex sets.
+
+## GeneralEllipticBoundaryProblems
+Title: General elliptic boundary problems
+
+Develops the theory of Agmon, Douglis and Nirenberg for elliptic systems with general boundary operators on smooth bounded domains: the Lopatinskii–Shapiro condition, Schauder and Lᵖ estimates up to the boundary, the Fredholm property and its index, parameter-elliptic resolvent estimates and analytic regularity. Applications include the Neumann, Robin and oblique derivative problems, linear elasticity, the Stokes system, transmission problems, and boundary problems on manifolds with boundary.
 
 ## GeometricCurrents
 Title: Integral currents, geometric homology and minimizing hypersurfaces
@@ -1309,3 +1324,8 @@ Relates point counts over finite fields to the zeta function and its cohomologic
 Title: Yang–Mills connections on Euclidean space and the caloric gauge
 
 Develops connections on Euclidean space with values in a compact Lie group at critical regularity: Sobolev gauge transformations, Uhlenbeck's Coulomb gauge, the good global gauge theorem, and the topological class and instanton number of a finite-energy connection. It then treats harmonic Yang–Mills connections on ℝ⁴ (energy gap and ground state), the Yang–Mills heat flow, and the caloric gauge of Oh and Tataru, ending with the theorem that the caloric connections form a C¹ submanifold of a Banach space.
+
+## #9555
+Title: Reachability schemes with probability single-site measures
+
+Revises the definition of a reachability scheme in the roadmap on constructive field theory for φ⁴, by requiring every single-site measure of a scheme to be a probability measure. The class of measures that a scheme draws from may contain other measures, which then never occur in a scheme.
