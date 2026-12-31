@@ -76,6 +76,11 @@ Title: Algebraic moduli for arithmetic geometry, part II: numerical Picard group
 
 Develops numerical classes of invertible sheaves and Cartier divisors on proper schemes, over a field and over Noetherian bases, and uses them to descend contractions. It constructs relative numerical groups, cones of curves, nefness and Kleiman's criterion, and the Picard scheme of a proper scheme with its local system of numerical classes. Main results are a positive-power criterion for constancy of numerical classes, descent of geometric contractions and of fibre graphs of surfaces, comparisons over discrete valuation rings, and independence of the Alexeev–Hacon–Kawamata Picard rank from the resolution.
 
+## AllenCahnPhaseTransitions
+Title: Allen–Cahn phase transitions
+
+Develops the Allen–Cahn equation for a double-well potential and its energy on Euclidean spaces: the increasing one-dimensional transition solution, Modica's gradient bound, local minimizers and stable solutions. Its main results are the convergence of the rescaled energies to the perimeter (Modica–Mortola), the density estimates of Caffarelli and Córdoba, and the one-dimensional symmetry of bounded stable solutions in the plane and of bounded monotone solutions in dimension three.
+
 ## AmenableTracesOnCStarAlgebras
 Title: Amenable traces on C\*-algebras
 
@@ -381,7 +386,6 @@ Studies the constraint equations that the metric and second fundamental form of 
 
 ## EinsteinEvolutionAndBlackHolesDictionary
 Title: Einstein evolution and black holes, a dictionary
-PR: #6692
 
 Defines the objects with which research on the Einstein evolution problem and on black holes states its theorems: Einstein–matter systems with their initial data and maximal developments, spherically symmetric spacetimes and their Hawking mass, the Kerr–Newman–(anti-)de Sitter family, null infinity and its completeness, event horizons, and naked and weak null singularities. Computed examples include the extension of the Kerr–Newman–(anti-)de Sitter metrics across their horizons, the local constancy of the renormalized mass in spherical symmetry, and the completeness of null infinity for Schwarzschild.
 
@@ -475,7 +479,6 @@ Builds the theory of fppf cohomology with commutative finite locally free coeffi
 
 ## FluidMechanicsAndKineticTheoryDictionary
 Title: Fluid mechanics and kinetic theory, a dictionary
-PR: #8428
 
 Defines the objects with which research on fluids and kinetic equations states its theorems: axisymmetric flows and vortices, steady Euler and ideal magnetohydrodynamic flows, mixing and anomalous dissipation on flat tori, Rayleigh–Bénard convection, the L² geometry of volume-preserving diffeomorphisms, and the Boltzmann and Landau equations with their linearized, fluctuating and tilted forms. Among the facts proved with the definitions are that the Kelvin–Stuart vortices are steady flows and that averaging over the collision angle defines the Boltzmann operator without Grad's cutoff in weak form.
 
@@ -612,7 +615,6 @@ Extends p-adic families of modular forms to coherent cohomology of Shimura varie
 
 ## HigherTeichmullerTheoryDictionary
 Title: Higher Teichmüller theory, a dictionary
-PR: #6376
 
 Gives the general definitions behind research in higher Teichmüller theory, in two strands. The geometric one treats properly convex sets in projective space, transverse flags, the Cartan projection, Anosov representations, limit sets and convex cocompactness; the algebraic one treats twisted pairs over a curve, real-group Higgs bundles among them, with their stability conditions and moduli. It proves, among others, the characterization of properly convex sets by convex cones and the independence of the Anosov condition of the generating set; Hitchin, maximal and Θ-positive representations are not defined in it.
 
@@ -776,7 +778,6 @@ Builds the two classical planar billiard systems. For a strictly convex table it
 
 ## MeanCurvatureFlowDictionary
 Title: Mean curvature flow, a dictionary
-PR: #6329
 
 Defines the objects in which research on mean curvature flow states its theorems, such as entropy, self-shrinkers, integral Brakke flows with their singular points, and noncollapsing and convexity conditions, each with elementary facts and computed examples. Results include the equivalence of finite entropy with bounded area ratios, the radii for which generalized cylinders are self-shrinkers, the single spherical singularity of the shrinking sphere, and the exact noncollapsing constants of balls and cylinders. The monotonicity, compactness, regularity and existence theorems of the field are outside it.
 
@@ -787,10 +788,9 @@ PR: #1063
 Constructs the Weil representation and the metaplectic double cover over local fields and adeles, and from them the local theta correspondence, global theta kernels and theta lifts, half-integral weight Maass forms with the Kohnen plus space, and the Shimura lift. Main results are Howe duality, conservation relations and see-saw identities, the regularized Siegel–Weil formula, the Rallis inner product formula and theta nonvanishing, the Duke–Imamoḡlu–Tóth trace identities, and the genus-two Jacobi–Eisenstein analysis of Bump–Friedberg–Hoffstein used for nonvanishing of quadratic twists.
 
 ## MinimalConesAndBernsteinProblem
-Title: Minimal cones and the Bernstein problem, and Allen–Cahn phase transitions
-PR: #7207
+Title: Minimal cones and the Bernstein problem
 
-Adds three roadmaps. The first develops sets that locally minimize perimeter, with their tangent cones, the dimension bound for their singular sets and Bernstein's theorem that entire minimal graphs over Euclidean spaces of dimension at most seven are affine. The other two treat the Allen–Cahn equation: Modica's inequality, the convergence of its energies to the perimeter, density estimates, and Savin's theorem on the flatness of level sets, which makes minimizers in dimension at most seven one-dimensional.
+Develops sets that locally minimize perimeter in a Euclidean space: density estimates, compactness, monotonicity, tangent cones and the regular and singular parts of the boundary. It proves that entire minimizers in dimension at most seven are half-spaces, that the singular set of a minimizer in dimension n at least eight has dimension at most n − 8, and Bernstein's theorem that entire minimal graphs over Euclidean spaces of dimension at most seven are affine, and it constructs the graphs of Bombieri, De Giorgi and Giusti, which show that this fails from dimension eight on.
 
 ## MinimalSurfacesInThreeManifolds
 Title: Minimal surfaces in three-manifolds
@@ -1324,8 +1324,3 @@ Relates point counts over finite fields to the zeta function and its cohomologic
 Title: Yang–Mills connections on Euclidean space and the caloric gauge
 
 Develops connections on Euclidean space with values in a compact Lie group at critical regularity: Sobolev gauge transformations, Uhlenbeck's Coulomb gauge, the good global gauge theorem, and the topological class and instanton number of a finite-energy connection. It then treats harmonic Yang–Mills connections on ℝ⁴ (energy gap and ground state), the Yang–Mills heat flow, and the caloric gauge of Oh and Tataru, ending with the theorem that the caloric connections form a C¹ submanifold of a Banach space.
-
-## #9555
-Title: Reachability schemes with probability single-site measures
-
-Revises the definition of a reachability scheme in the roadmap on constructive field theory for φ⁴, by requiring every single-site measure of a scheme to be a probability measure. The class of measures that a scheme draws from may contain other measures, which then never occur in a scheme.
