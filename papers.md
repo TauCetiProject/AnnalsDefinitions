@@ -6,7 +6,7 @@ Papers are grouped by the least-advanced status among their listed definitions a
 
 ## Bottleneck: in code (all listed definitions and extra notions)
 
-33 papers, all statable now.
+34 papers, all statable now.
 
 - <a id="202019113"></a>**[2020·191(1)·3]** Euclidean triangles have no hot spots, Judge, Mondal. https://doi.org/10.4007/annals.2020.191.1.3  
   #34 Neumann eigenvalues and eigenfunctions of the Laplacian on a bounded domain (In Tau Ceti)
@@ -60,6 +60,8 @@ Papers are grouped by the least-advanced status among their listed definitions a
   #14 The volume form $\omega^n$ and integration on a compact Kähler (or Hermitian) manifold (In Tau Ceti)
 - <a id="202420024"></a>**[2024·200(2)·4]** Brauer's Height Zero Conjecture, Malle, Navarro, Schaeffer Fry, Tiep. https://doi.org/10.4007/annals.2024.200.2.4  
   #2 p-block (Brauer block) of a finite group (In Tau Ceti), #3 Defect group of a block (In Tau Ceti), #9 Height zero characters of a block (In Tau Ceti)
+- <a id="202520112"></a>**[2025·201(1)·2]** Galois sections and p-adic period mappings, Betts, Stix. https://doi.org/10.4007/annals.2025.201.1.2  
+  #84 Selmer sections and the localisation map (In Tau Ceti)
 - <a id="202520122"></a>**[2025·201(2)·2]** The Alperin--McKay and Brauer's height zero conjecture for the prime 2, Ruhstorfer. https://doi.org/10.4007/annals.2025.201.2.2  
   #2 p-block (Brauer block) of a finite group (In Tau Ceti), #3 Defect group of a block (In Tau Ceti), #9 Height zero characters of a block (In Tau Ceti)
 - <a id="202520123"></a>**[2025·201(2)·3]** De Rham algebras of closed quasiregularly elliptic manifolds are Euclidean, Heikkilä, Pankka. https://doi.org/10.4007/annals.2025.201.2.3  
@@ -77,7 +79,7 @@ Papers are grouped by the least-advanced status among their listed definitions a
 
 ## Bottleneck: partly in code
 
-19 papers.
+20 papers.
 
 - <a id="202019114"></a>**[2020·191(1)·4]** Minimal surfaces and the Allen--Cahn equation on 3-manifolds: index, multiplicity, and curvature estimates, Chodosh, Mantoulidis. https://doi.org/10.4007/annals.2020.191.1.4  
   #49 Second fundamental form, principal curvatures and mean curvature of a hypersurface (Partly in code), #52 Minimal hypersurface in a Riemannian manifold (Partly in code)
@@ -87,6 +89,8 @@ Papers are grouped by the least-advanced status among their listed definitions a
   #49 Second fundamental form, principal curvatures and mean curvature of a hypersurface (Partly in code), #52 Minimal hypersurface in a Riemannian manifold (Partly in code)
 - <a id="202119411"></a>**[2021·194(1)·1]** Local and global boundary rigidity and the geodesic X-ray transform in the normal gauge, Stefanov, Uhlmann, Vasy. https://doi.org/10.4007/annals.2021.194.1.1  
   #49 Second fundamental form, principal curvatures and mean curvature of a hypersurface (Partly in code), #66 Strictly convex boundary of a Riemannian manifold (In Tau Ceti)
+- <a id="202119425"></a>**[2021·194(2)·5]** Isolation of cuspidal spectrum, with application to the Gan–Gross–Prasad conjecture, Beuzart-Plessis, Liu, Zhang, Zhu. https://doi.org/10.4007/annals.2021.194.2.5  
+  #67 Local components of an automorphic representation (restricted tensor product) (Partly in code), #73 Central character of an automorphic representation (In Tau Ceti), #83 Schwartz (Hecke) algebra of an adelic reductive group (Partly in code), #90 The $\pi$-nearly isotypic cuspidal subspace (Partly in code)
 - <a id="202219631"></a>**[2022·196(3)·1]** Zimmer's conjecture: Subexponential growth, measure rigidity, and strong property (T), Brown, Fisher, Hurtado. https://doi.org/10.4007/annals.2022.196.3.1  
   #1 Real rank of a semisimple Lie group (In Tau Ceti), #4 Parabolic subgroups of a real semisimple Lie group (minimal and standard parabolics) (Partly in code)
 - <a id="202219632"></a>**[2022·196(3)·2]** Invariant measures and measurable projective factors for actions of higher-rank lattices on manifolds, Brown, Hertz, Wang. https://doi.org/10.4007/annals.2022.196.3.2  
@@ -104,9 +108,7 @@ Papers are grouped by the least-advanced status among their listed definitions a
 - <a id="202420031"></a>**[2024·200(3)·1]** A general Cayley correspondence and higher rank Teichmüller spaces, Bradlow, Collier, García-Prada, Gothen, Oliveira. https://doi.org/10.4007/annals.2024.200.3.1  
   #4 Parabolic subgroups of a real semisimple Lie group (minimal and standard parabolics) (Partly in code), #54 Character variety of a surface group in a real reductive group (In Tau Ceti)
 - <a id="202420032"></a>**[2024·200(3)·2]** Doubling constructions: Global functoriality for non-generic cuspidal representations, Cai, Friedberg, Kaplan. https://doi.org/10.4007/annals.2024.200.3.2  
-  #5 Infinitesimal character (and Casimir eigenvalue) of a representation of a real reductive group (In Tau Ceti), #11 Split classical groups $\mathrm{Sp}_{2n}$, $\mathrm{SO}_l$ and general spin groups $\mathrm{GSpin}_l$ (Partly in code), #67 Local components of an automorphic representation (restricted tensor product) (Partly in code), #73 Central character of an automorphic representation (Partly in code), #88 Weak functorial transfer to $\mathrm{GL}_N$ (Partly in code)
-- <a id="202520112"></a>**[2025·201(1)·2]** Galois sections and p-adic period mappings, Betts, Stix. https://doi.org/10.4007/annals.2025.201.1.2  
-  #84 Selmer sections and the localisation map (Partly in code)
+  #5 Infinitesimal character (and Casimir eigenvalue) of a representation of a real reductive group (In Tau Ceti), #11 Split classical groups $\mathrm{Sp}_{2n}$, $\mathrm{SO}_l$ and general spin groups $\mathrm{GSpin}_l$ (Partly in code), #67 Local components of an automorphic representation (restricted tensor product) (Partly in code), #73 Central character of an automorphic representation (In Tau Ceti), #88 Weak functorial transfer to $\mathrm{GL}_N$ (Partly in code)
 - <a id="202520132"></a>**[2025·201(3)·2]** Mod-$p$ Poincaré Duality in $p$-adic analytic geometry, Zavyalov. https://doi.org/10.4007/annals.2025.201.3.2  
   #18 Cup product in étale cohomology (Partly in code), #22 Galois action on the étale cohomology of the geometric fibre (Partly in code)
 - <a id="202520212"></a>**[2025·202(1)·2]** Weil-Petersson curves, $\beta$-numbers, and minimal surfaces, Bishop. https://doi.org/10.4007/annals.2025.202.1.2  
@@ -115,30 +117,30 @@ Papers are grouped by the least-advanced status among their listed definitions a
   #33 Domain of dependence and development of initial data for the compressible Euler equations (Partly in code), #50 Lorentzian manifold, time orientation and spacetime (In Tau Ceti), #51 Null (characteristic) hypersurface of a Lorentzian manifold (In Tau Ceti)
 - <a id="202520223"></a>**[2025·202(2)·3]** On the stability of multi-dimensional rarefaction waves II: existence of solutions and applications to the Riemann problem, Luo, Yu. https://doi.org/10.4007/annals.2025.202.2.3  
   #33 Domain of dependence and development of initial data for the compressible Euler equations (Partly in code), #50 Lorentzian manifold, time orientation and spacetime (In Tau Ceti), #51 Null (characteristic) hypersurface of a Lorentzian manifold (In Tau Ceti)
+- <a id="202620312"></a>**[2026·203(1)·2]** Arithmetic bigness and a uniform Bogomolov-type result, Yuan. https://doi.org/10.4007/annals.2026.203.1.2  
+  #30 Theta divisor of a Jacobian (Partly in code), #80 The Néron–Tate (canonical) height on an abelian variety (In Tau Ceti), #85 Stable Faltings height of an abelian variety (Partly in code)
 - <a id="202620314"></a>**[2026·203(1)·4]** Symmetric power functoriality for Hilbert modular forms, Newton, Thorne. https://doi.org/10.4007/annals.2026.203.1.4  
-  #7 Discrete series representations of $\mathrm{GL}_2(\mathbb{R})$ (In Tau Ceti), #67 Local components of an automorphic representation (restricted tensor product) (Partly in code), #72 CM automorphic representation (Partly in code), #86 Symmetric power of a Weil--Deligne representation (In Tau Ceti)
+  #7 Discrete series representations of $\mathrm{GL}_2(\mathbb{R})$ (In Tau Ceti), #67 Local components of an automorphic representation (restricted tensor product) (Partly in code), #72 CM automorphic representation (In Tau Ceti), #86 Symmetric power of a Weil--Deligne representation (In Tau Ceti)
 
 ## Bottleneck: merged roadmap
 
-17 papers.
+15 papers.
 
 - <a id="202019121"></a>**[2020·191(2)·1]** A converse to a theorem of Gross, Zagier, and Kolyvagin, Skinner. https://doi.org/10.4007/annals.2020.191.2.1  
   #67 Local components of an automorphic representation (restricted tensor product) (Partly in code), #69 Galois representation attached to a cuspidal Hecke eigenform (Merged roadmap), #71 Abelian variety $A_f$ attached to a weight-2 newform (Merged roadmap), #76 The cuspidal automorphic representation $\pi_f$ attached to a newform (Partly in code), #87 Tate--Shafarevich group of an abelian variety over a number field (In Tau Ceti)
 - <a id="202019131"></a>**[2020·191(3)·1]** A Luna étale slice theorem for algebraic stacks, Alper, Hall, Rydh. https://doi.org/10.4007/annals.2020.191.3.1  
-  #17 Cohomologically affine morphisms of algebraic stacks (Merged roadmap), #28 Points of an algebraic stack (Partly in code), #29 Residual gerbe at a point of an algebraic stack (Merged roadmap)
+  #17 Cohomologically affine morphisms of algebraic stacks (Merged roadmap), #28 Points of an algebraic stack (Partly in code), #29 Residual gerbe at a point of an algebraic stack (Partly in code)
 - <a id="202019134"></a>**[2020·191(3)·4]** A geometric version of the circle method, Browning, Sawin. https://doi.org/10.4007/annals.2020.191.3.4  
   #6 Convergence of a spectral sequence (In Tau Ceti)  
   Extra notions: compactly supported `ℓ`-adic étale cohomology (Merged roadmap; EtaleCohomologyFoundations §F.2.5 and ClassicalAdicEtaleCohomology §1.4); the space `Mor_d` of degree-`d` morphisms inline ([census 006](census/006.md)).
 - <a id="202019221"></a>**[2020·192(2)·1]** Subalgebras of simple AF-algebras, Schafhauser. https://doi.org/10.4007/annals.2020.192.2.1  
   #36 Amenable trace on a C\*-algebra (In Tau Ceti)  
-  Extra notions: the UCT (Merged roadmap; OperatorKTheory K8.3, with Bott periodicity and the index and exponential maps in code, and the KK-theory of K5–K6 not in code); exact C\*-algebras and AF algebras in code ([census 036](census/036.md)).
+  Extra notions: the UCT (Merged roadmap; OperatorKTheory K8.3, with Bott periodicity and the index and exponential maps in code, and the KK-groups of K5–K6, of which only Kasparov cycles are in code); exact C\*-algebras and AF algebras in code ([census 036](census/036.md)).
 - <a id="202019227"></a>**[2020·192(2)·7]** Unitriangular shape of decomposition matrices of unipotent blocks, Brunat, Dudas, Taylor. https://doi.org/10.4007/annals.2020.192.2.7  
   #2 p-block (Brauer block) of a finite group (In Tau Ceti)  
   Extra notions: unipotent characters, the constituents of Deligne–Lusztig characters (Merged roadmap; DeligneLusztigTheory §§1.2, 1.8, on compactly supported `ℓ`-adic cohomology); the decomposition matrix and the rational points of a reductive group over a finite field in code ([census 002](census/002.md#papers)).
 - <a id="202119421"></a>**[2021·194(2)·1]** The threshold conjecture for the energy critical hyperbolic Yang–Mills equation, Oh, Tataru. https://doi.org/10.4007/annals.2021.194.2.1  
-  #37 Caloric gauge and the manifold of caloric connections (Merged roadmap), #48 Topological class (instanton number) of a finite-energy connection on $\mathbb{R}^4$ (Partly in code)
-- <a id="202119425"></a>**[2021·194(2)·5]** Isolation of cuspidal spectrum, with application to the Gan–Gross–Prasad conjecture, Beuzart-Plessis, Liu, Zhang, Zhu. https://doi.org/10.4007/annals.2021.194.2.5  
-  #67 Local components of an automorphic representation (restricted tensor product) (Partly in code), #73 Central character of an automorphic representation (Partly in code), #83 Schwartz (Hecke) algebra of an adelic reductive group (Partly in code), #90 The $\pi$-nearly isotypic cuspidal subspace (Merged roadmap)
+  #37 Caloric gauge and the manifold of caloric connections (Merged roadmap), #48 Topological class (instanton number) of a finite-energy connection on $\mathbb{R}^4$ (In Tau Ceti)
 - <a id="202319713"></a>**[2023·197(1)·3]** Special subvarieties of non-arithmetic ball quotients and Hodge theory, Baldi, Ullmo. https://doi.org/10.4007/annals.2023.197.1.3  
   #15 Ball quotients as quasi-projective varieties (Partly in code), #31 Totally geodesic subvariety of a ball quotient (Merged roadmap), #68 Arithmetic lattice in a semisimple Lie group (In Tau Ceti)
 - <a id="202319813"></a>**[2023·198(1)·3]** Naked singularities for the Einstein vacuum equations: The exterior solution, Rodnianski, Shlapentokh-Rothman. https://doi.org/10.4007/annals.2023.198.1.3  
@@ -160,8 +162,6 @@ Papers are grouped by the least-advanced status among their listed definitions a
   Extra notions: the Kerr family with the coordinates of its interior and the maximal future development (Merged roadmap; EinsteinEvolutionAndBlackHolesDictionary §§3.1–3.3, 4.2); vacuum initial data sets (Merged roadmap; EinsteinConstraintEquations); the vacuum equation and continuous extensions of a Lorentzian metric in code ([census 050](census/050.md#papers)).
 - <a id="202520233"></a>**[2025·202(3)·3]** Independence of $\ell$ for Frobenius conjugacy classes attached to abelian varieties, Kisin, Zhou. https://doi.org/10.4007/annals.2025.202.3.3  
   #12 The Hodge structure on $H^1$ of a complex abelian variety (In Tau Ceti), #13 Mumford--Tate group of a rational Hodge structure (In Tau Ceti), #89 $\ell$-adic Galois representation with values in the Mumford--Tate group (Merged roadmap)
-- <a id="202620312"></a>**[2026·203(1)·2]** Arithmetic bigness and a uniform Bogomolov-type result, Yuan. https://doi.org/10.4007/annals.2026.203.1.2  
-  #30 Theta divisor of a Jacobian (Partly in code), #80 The Néron–Tate (canonical) height on an abelian variety (Merged roadmap), #85 Stable Faltings height of an abelian variety (Merged roadmap)
 - <a id="202620313"></a>**[2026·203(1)·3]** On locally analytic vectors of the completed cohomology of modular curves II, Pan. https://doi.org/10.4007/annals.2026.203.1.3  
   #69 Galois representation attached to a cuspidal Hecke eigenform (Merged roadmap), #77 Emerton's completed cohomology of modular curves (Merged roadmap)
 
